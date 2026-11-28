@@ -1,0 +1,902 @@
+Channel:     farzad-fm
+Title:       How Tesla Figured Out Overheating Batteries
+URL:         https://www.youtube.com/watch?v=1NA2jH4y2fs
+Published:   2026-11-28 11:00 UTC
+Fetched:     2026-11-28 15:01 UTC
+
+────────────────────────────────────────────────────────────
+
+How did Tesla manage to fit thousands of lithium
+-ion battery cells into a
+car without overheating?  Every time an
+electric car accelerates on the highway or
+connects to a fast charger, thousands of
+metal capsules under the floor begin to
+fight their own heat.  For
+decades, the automotive industry
+considered electric vehicles to be just toys
+like golf carts.  The range was
+terrible, the charging network was nonexistent,
+battery packs cost over
+$1,000 per kilowatt-hour, and since 1925,
+no startup has been able to successfully found an
+American automobile company since
+Chrysler.  Anyone who has felt their
+phone heat up while charging knows
+that lithium-ion batteries generate
+heat.  Installing one small
+battery into your phone is simple.  Placing
+over 4,000 cylindrical elements under
+the floor of a car and feeding them the
+enormous power of an Arizona summer day
+is a whole other challenge.  If these
+elements get too hot, they
+wear out quickly.  If the safety limit is crossed
+, one overheated element can
+set fire to its neighbors.  If the same
+cells get very cold in winter snow
+, they lose capacity and can
+be permanently damaged during
+fast charging.  And yet, millions of
+electric cars connect to superchargers every day
+, receive hundreds of kilowatts in a
+matter of minutes, and drive on without a second
+thought.  This immediately raises the question of
+why a battery cell
+heats up when current passes through it
+.  The heat inside a lithium-ion
+cell comes from two separate sources.   The
+first source is the moderate chemical heat
+released as lithium ions move
+between the electrodes.  Depending on the
+charge level, this chemical reaction slightly
+heats or cools the cell.  During a
+leisurely drive on the highway, this
+chemical factor often becomes the main one.
+The second source is electrical friction, which
+is called internal resistance.
+When current passes through the foil,
+liquid electrolyte, and cell junction,
+it overcomes resistance, and resistive heat
+increases in proportion to the square of the current
+.
+Double the charging current—and resistive
+heating will quadruple.  Triple the current
+on a fast charge—and resistive heat
+increases ninefold.
+So, fast charging is a moment when
+the battery is fighting a huge wall of
+resistive heat, and cold weather
+creates an equally dangerous trap
+inside those same cells.  When the
+cell is cold, ions move through
+the electrolyte very slowly.  Peer-reviewed
+studies of commercial cells in the
+Journal of the Electrochemical Society in
+2020 and battery analyses in
+2022 showed what happens when a
+cold cell is rapidly charged at
+temperatures of 10°C and below.  Instead of
+smoothly penetrating the graphite anode
+, lithium ions accumulate on the surface in the
+form of solid lithium metal.  This
+defect is called lithium deposition.  This
+permanently takes away useful lithium, limits
+capacity, and deteriorates at 0°C and -10
+°C, where metal buildup can cause an
+internal short circuit.
+To preserve thousands of cells in the desert
+heat and winter snows, engineers first
+had to study the chain reaction that
+turns one hot cell into a fire
+.
+Understanding how Tesla stopped its
+batteries from overheating starts with
+observing what happens
+inside a single cell when
+the temperature exceeds the limit.  A lithium-ion
+cell does not explode instantly from heat.
+Instead, the overheated cell undergoes a
+five-step chain reaction known
+as thermal runaway, where each stage
+creates heat that triggers the next.
+Imagine a cylindrical cell as a tightly
+rolled up roll in a sealed metal
+can.  One thin metal foil
+holds the negative side,
+called the anode.  The other foil holds the
+positive side, called the
+cathode.  Between them is a
+microscopic plastic sheet
+impregnated with a liquid electrolyte that allows
+ions to pass through, separating the two electrodes
+.  The first step starts with the negative
+side.  The thin protective film on the
+graphite anode is destroyed by heat,
+releasing the first wave of self-heating
+inside the housing.  This heat moves
+the cell into the second stage.  When the inside
+heats up, the plastic
+separator between the anode and cathode
+tries to save the cell
+by melting its pores to block
+the current.   A
+polyethylene separator shuts down at
+around 130°C, while a
+polypropylene separator shuts down at around 160–170°C.
+If the heating stops at this point,
+the cell quietly fails.  But if
+heat arrives faster than the cell can
+stop it, the third stage begins.   The
+plastic separator compresses and
+collapses.  Now the positive and
+negative electrodes touch each
+other, creating a hard internal
+short circuit that converts the
+cell's stored energy into heat.  As
+soon as such a short circuit occurs,
+chemical processes inside the housing
+begin to feed their own flame.  In the
+fourth stage, the liquid electrolyte
+boils and decomposes on the hot
+electrodes.
+The pressure builds until the safety disc
+at the top ruptures, releasing flammable
+solvent gases and hot particles.  When the
+lithium salts in this gas meet
+moisture and heat, they also
+form toxic hydrogen fluoride.
+At the same time, high-performance nickel cathodes
+, such as nickel-cobalt-aluminum and
+nickel-manganese-cobalt, break down and
+release oxygen atoms inside
+the case.
+This means that the nickel cell
+brings its own oxygen to the fire and
+burns from the inside out without the access of
+air.
+Instead, lithium iron phosphate cells
+, known as LFP, hold their oxygen in a
+strong phosphate bond, making
+this stage much weaker.  A
+March 2025 review in ACS Chemical Health
+and Safety summarized the results of
+cylindrical cell calorimetric tests
+.  Thermal runaway begins as early
+as 88°C in the 2170 nickel cell
+, compared to 220°C in the
+18650 LFP cell, while peak
+temperatures reach around 243°C for the
+LFP versus 1258°C for the
+2170 nickel cell. This leads to a fifth
+stage where heat generation exceeds heat
+dissipation.  If one faulty
+cylinder can transfer so much heat
+to its neighbors, how can you place over 4,000 of
+these elements side by side without a chain
+reaction?  When one element
+is transformed into a miniature
+blowtorch, it heats neighboring housings
+through direct contact, jets of gas
+hotter than the melting point of
+aluminum, and flames.  To stop this
+chain reaction before it
+started, a way was needed to simultaneously
+contact thousands of round bodies with liquid
+coolant.
+Keeping thousands of cells from
+overclocking forced Tesla to rethink how
+liquid coolant circulates in the
+battery pack.  Most
+automakers started with flat
+packaged cells or rectangular
+blocks that sit on a flat
+cooling plate at the base of
+the battery.  Bottom cooling is simple to
+assemble, but the heat at the top of the
+tall element has to travel a long
+distance to reach the cold plate
+.  Tesla took the opposite path,
+building blocks from thousands of small
+round cylinders.  Round cases
+leave curved gaps everywhere, so a flat
+plate can't cool their sides.  In
+June 2007, Tesla engineers Weston
+Herman, Scott Cohn, and Gene Berdychevsky
+filed a patent application, granted in
+September 2012, for a serpentine
+cooling tube running between
+rows of cylindrical elements.
+An additional patent in May 2011
+added a soft thermal interface to the
+flat tube and a counterflow path
+within it.  Imagine a flat aluminum
+ribbon, similar to a wavy candy
+ribbon, pressed against the curved sides of
+many elements as it snakes
+through the module.
+Inside this tape, water and
+glycol antifreeze flow through
+tiny channels, absorbing heat through the
+side walls of the cases.  In a 2012 Model S unit,
+disassembly revealed 16 modules
+containing 7,104 18650 cells, with a
+single ribbon passing through 444 cells
+in each module.  Because the coolant
+heats up over such a long path,
+later Model S units split this path
+into two ribbons per module, and the Model S
+Plaid unit introduced a U-shaped ribbon where the
+supply and return fluids travel
+side by side to equalize temperatures.
+Now look at the actual number of
+elements in a modern block to
+understand why the ribbon geometry had to
+become even denser.  When the Model 3 and Model Y long-range units were opened up during
+teardowns by EEVblog TV in 2018 and
+Munro Live in May 2020
+, they found 4,416
+2,170 cells connected in 96
+series blocks of 46 parallel
+cells.
+Hmm, I forgot to say that there are
+96 such blocks in the battery.  So the entire battery
+will have 96 such cells.  And that's what
+connects the 4416 battery cells together
+.
+The block weighs about 1,050 pounds and holds
+approximately 75-80 kilowatt-hours, or 17-18
+watt-hours per cylinder.  The December
+academic model of the Model Y's
+75 kWh battery for 2025
+featured an internal
+cooling system.  28 side cooling
+strips divided into 784 microchannels.
+And this is where the math of fast charging
+shows how hard
+that cooling strip at a
+Supercharger station has to work.  Connect this
+4,416-cell unit to
+250 kilowatt ultra-fast charging.  At a battery bus voltage of
+400 volts,
+625 amperes of direct current are required to transmit 250 kilowatts
+.  Since each block
+distributes this current between 46 parallel
+cells, each one accounts for about
+13.6 amps.  Bench tests of
+2170 cells from scrapped Model 3s
+showed an internal resistance of about 22
+milliohms.  Square 13.6 amps
+and multiply by 22 milliohms—each
+cell generates about 4 watts of
+resistive heat, about the size of a small
+nightlight bulb.  Multiply 4W by all 4416
+cells and the unit generates about 18kW of
+resistive heat, rising to 22kW
+as the voltage drops to 360V or dropping
+to 12kW on newer
+15mOhm cells, plus up to 4kW of chemical heat.
+18 kW of heat is like turning on 12
+household hair dryers at full power in a
+sealed metal suitcase under the
+seats.  To remove 18 kW
+using a 50/50 glycol/water mixture
+with a 9°F temperature rise
+requires about 16 gallons of flow per
+minute, while the 2025 Model Y study
+tested up to 4.2 gallons per
+minute, where 18 kW heats the flow by
+27–36°F. Physical cooling tubes
+can remove a huge amount of
+heat during charging, but
+iron alone won’t stop a driver from plugging in an
+icy battery.
+Equipment can only move heat
+after it has been generated.  So the
+next piece of the puzzle is how Tesla
+uses software and
+valves to control temperature before it's even
+plugged in.  Inside a Model 3 or
+Model Y unit, thin aluminum wire
+connections connect each cell to a
+common collector, acting like miniature
+fuses.  The battery management system
+monitors the voltage of all 96
+blocks and reads the
+temperature sensors in the modules.  If any
+unit deviates from the norm or
+overheats, the computer limits the current
+or opens the high-voltage contactors.
+Because each car is connected to
+the network, engineers can update these
+rules for the entire fleet.  In May
+2019, after a parked
+Model S caught fire, Tesla issued an
+over-the-air update revising
+charging and temperature settings for
+Model S and Model X vehicles. When owners
+petitioned the National
+Highway Traffic Safety Administration,
+known as NHTSA, over the reduced
+range,
+the agency's October 2021 letter
+reviewed about 225,000
+Model S and Model X vehicles, noted the
+voltage-limiting firmware on
+about 62,000 older
+Model S vehicles, and documented how Tesla
+later implemented
+weak
+short-circuit detection software that restored capacity
+while also monitoring
+cell failures.  Voltage monitoring protects
+the battery from malfunctions, but
+fast charging requires an active
+temperature strategy even before
+the car approaches the charging station.
+If you arrive at a Supercharger on a
+frosty morning with a cold battery
+, the computer refuses to provide full current
+because the high current would cause
+lithium metal to deposit on the anodes.
+Instead, a warm battery has lower
+internal resistance, so ions move
+faster and the cells produce less
+resistive heat waste
+during charging.  When a driver maps
+a route to a Supercharger or, starting with a
+2025 software update
+, selects a third-party fast
+charger in the car's navigation, the
+vehicle pre-charges
+the battery while driving.  In October 2025, the
+independent publication B Volt recorded these
+targets on the road.
+While most competing electric vehicles
+warm their batteries to a temperature of
+77 to 86 degrees Fahrenheit
+before fast charging, Tesla heated
+its LFP battery to about 108
+degrees Fahrenheit, and the
+Model 3's nickel battery to 115 to 118 degrees
+Fahrenheit before connecting.
+Wait until you see where Tesla
+gets the heat to warm up that battery without
+wasting the car's range.  Back in
+2016, service diagrams showed how
+the Model S routes waste heat
+from the engine and inverter into the
+battery circuit.  Then in 2020, the Model Y
+featured a Tesla heat pump and a
+valve block called the “octovalve.”
+Instead of burning
+battery energy in a resistive heater, a
+heat pump works like an air conditioner in
+reverse, moving heat from
+one place to another.  At the center
+is an octovalve—a
+stepper motor-driven valve assembly that connects the
+glycol and refrigerant circuits between the battery
+, cabin, engines, and computers.
+So there's another component that's
+installed here, and it's called an
+octovalve.
+Octovalve, "octo" means eight.  This is an
+eight-way coolant switching valve
+.
+And if you look here, at this
+plastic manifold, there are eight
+ports here.
+These ports can be connected together
+vertically, as here, or even side to
+side, depending on the five different positions of
+the octovalve.   It has
+five positions, but
+only four of them are used.
+Tesla's March 2019 patent application for a heat
+pump describes 12
+heating modes and three
+cooling modes.  The system takes
+waste heat from the engines and
+computers to warm the battery before
+the Supercharger, or stores 2.5–3
+kWh of heat in the battery and allows it
+to cool to 50 degrees Fahrenheit
+to heat the cabin in the winter.  Even the
+screen computer joins this
+loop during fast charging.  In
+May 2022, an NHTSA report on
+a recall of about 130,000 vehicles
+noted that when preparing for
+fast charging or Supercharging, the
+infotainment
+system processor could overheat and
+reboot, which Tesla fixed
+through a software update to manage
+the temperature.  If you like this
+video and want to support the channel,
+the quickest thing you can do is click
+"subscribe."  It's completely free
+and helps development a lot.  Thank you very much.
+Moving heat around the car solved the
+cooling problem, but Tesla
+faced a more difficult question: how to make
+the cell not produce so much
+heat in the first place.
+Each cooling strip and valve
+only combats heat after the
+cell releases it.  Therefore, the next
+breakthrough had to happen inside the
+metal can itself.  Scaling
+electric vehicles and grid-connected
+storage has meant creating
+in-house cells to drive
+the cost of a battery pack below the
+$1,000 per kilowatt-hour threshold.  That's
+why Tesla built the Gigafactory in
+Nevada even before the cell shortage in
+2020.  During the ramp-up of
+Model 3 production in Fremont in 2018, the company
+nearly went bankrupt, spending
+$6,500 per minute to run
+high-volume lines.  When the Model 3
+survived, engineers began to think about
+how large the
+cylindrical cell could be made to reduce
+the number of parts and the cost of the unit.
+The answer, presented at Battery Day
+in September 2020, was the 4680 cell,
+measuring approximately 1.8 inches wide
+and 3.1 inches tall.  A wider cylinder
+accommodates longer rolled sheets of foil, and it is
+harder for the heat in the center of the can to escape
+.
+To understand why a larger cell
+usually overheats, imagine what
+metal foil looks like when
+unfolded.  In a traditional 18650
+or 2170 cell, the unrolled ribbon is
+almost 3 feet long in the smaller cell, and
+even longer in the wider one, with only one
+narrow metal plate welded on as the
+only outlet for all the current.
+Imagine a crowded stadium with thousands of
+people, with only one turnstile open in the
+far corner.
+Each electron generated at the
+far end of the foil has to travel
+about 10 inches along the thin sheet
+to squeeze out through that one tiny
+pinhole, concentrating resistance and heat
+directly at the weld.
+So, in a typical cell, there is one lead with
+a piece of metal that goes down and
+connects somewhere in the middle of the "
+roll" itself, taking current from only one
+point.
+The problem is that with such a long
+roll, there is a concentration of heat at this
+point, which can cause
+failure during charge and
+discharge cycles.
+Tesla's solution, detailed in
+a patent filed in November 2019
+and issued in September 2023,
+titled "Cell with a Petal-Free
+Electrode," eliminated the single
+petal entirely.  Tesla used lasers
+to cut the edge of the foil into a spiral of
+dozens of petals, folding them flat
+at the end of the roll like a copper flower—
+an architecture perfected in a
+July 2026 patent application
+using a folded edge of the foil.
+Shortening this internal path
+changes the entire heat equation inside
+the battery pack.  In the
+stadium example, the petal-less design
+opens the exit doors along the entire
+wall.  Instead of traveling 10
+inches along the rolled foil to a single
+petal, the electricity flows straight down the
+height of the foil, shortening the current path from
+about 10 to about 2 inches.
+Reducing this path to 1/5 of the
+previous distance significantly reduces
+internal resistance.
+Um, we actually took an existing foil,
+laser patterned it, and
+provided dozens of connections to the active
+material through this spiral that you
+see.  Thanks to simpler manufacturing,
+fewer parts, and a reduction in the
+current path from 250 mm to 50 mm, we
+get all these thermal benefits.
+Yes, this is important to realize.
+Well, actually, the distance that the electron has to travel is
+just much shorter.
+So in reality, the current path in a large petalless
+cell is shorter than in a
+smaller petal cell.
+In December 2020, a simulation was published in the Journal of the
+Electrochemical Society
+comparing a
+single-petal cell and a
+petal-free cell of size 4680. With
+no active cooling under worst-case
+load conditions, the single-
+petal cell heated up to more than 144°
+F above ambient temperature
+, with collector heat losses
+about five times
+higher, while the petal
+-free cell only increased in temperature by 36
+°F.
+And so, when we put it all together and
+move to our new 80mm length
+, the 4680, we call this a new
+cell design.  We get five times
+more energy at six times the
+power, which provides a
+16% increase in range just due to the form
+factor.
+Reducing the internal heating inside
+each 4680 cell worked in
+bench tests, but
+turning those cells into a structural
+battery pack threw up a surprise
+when engineers removed the lid.
+Even a colder petalless cell is
+still densely packed with
+hundreds of neighbors.  Therefore, how Tesla builds
+and protects the surrounding unit determines
+whether the heat can spread at all.
+When Tesla
+demonstrated the
+4680 structural block concept in September 2020, the company described bonding
+cells between two metal sheets
+using a fire-resistant adhesive,
+transforming the block into a car floor
+, similar to an aerospace sandwich
+panel.
+Instead of simply using a
+filler as a flame retardant, which is currently in the
+3 and Y battery packs, we
+use a filler that is a
+structural adhesive as well as a flame retardant.
+So it effectively bonds the elements to the
+top and bottom sheets,
+allowing for shear
+force transfer between the top and bottom sheets.
+Some analysts have speculated that because the
+contactless design draws heat
+to the ends of the cylinder, Tesla will abandon the
+wavy side cooling
+bands and cool the elements only from
+the top and bottom.  Physical disassembly
+proved this assumption to be false
+.
+We can start to see some
+cooling lines, but they have traditional
+side cooling and you can see
+one of the tubes right there.
+Initially, we were told, and we understood, that
+it would be bottom cooling, but this
+essentially tells me, "I don't think so."
+When Munro Live
+peeled away the hard pink polyurethane
+foam inside the 4680 Model Y unit in July 2022 and
+lifted the lid of the 4680 Cybertruck unit in
+April 2024, which holds approximately
+1,344 cells, the serpentine
+side cooling bands still ran
+between each row of cells;  while a
+June 2024 teardown revealed
+that the 4680 elements of the second-generation
+Cybertruck are welded directly
+through the end cap.  In addition to
+cooling tubes, the unit must
+have a way to survive even if an individual
+element enters a state of thermal throttling
+.  On its
+September 2026 battery development page, Tesla
+writes that the design goal is that
+even if a problem occurs in a
+single cell, leading to a
+thermal reaction, the problem is
+localized within the battery
+pack.  This principle is called passive
+propagation resistance (PPR).
+Think of passive resistance to spread as
+building fire doors and
+exhaust ducts between each apartment in a
+high-rise building.  Each element
+is spaced at a specific distance in
+pink fireproof foam that insulates
+its neighbors, while liquid-filled
+cooling strips act as
+radiators along the rows.  Sheets of
+heat-resistant mica mineral and plastic
+are positioned under the elements as
+ventilation troughs, and the
+vents are directed downwards with
+pressure relief panels that divert superheated
+gas away from the interior and adjacent elements,
+while internal fire
+partitions divide the unit into four
+sections.  On the same page from
+September 2026, Tesla states that it
+voluntarily conducts
+propagation tests at high
+ambient temperatures, 100%
+charge level, and zero
+coolant flow, testing
+passive barriers under more stringent conditions than
+required by certification regulations.  And a
+tour of the factory where the
+Cybertruck battery packs are made showed
+how Tesla is refining the pack design
+for the next wave of vehicles
+.  In early November 2026, as part of a
+Munro Live tour, Tesla engineers
+explored a unit for a two-seat
+autonomous Cybertruck.
+Battery pack 88S 6P.  We have room
+to add a few more cells, as you
+can see there.  And the other thing you don't
+really see is the space, there's
+more space under these modules than we need
+.
+Of course.
+So we made this block adaptable to
+chemistry with even lower energy density so that
+as we scale up, we can implement
+LFP into the platform and anything else we
+want.
+down and out.  Yes, the cells vent
+the gas downwards and outwards.  Aha.
+This unit uses 528 4680 cells in
+88 series groups of six
+parallel cells, providing 47.6
+kilowatt-hours in a steel case, or
+about 90 watt-hours per cell, with
+Elon Musk stating a future
+efficiency target that would eventually allow
+for a 40 kilowatt-hour unit.
+Instead of molding all the cells into
+one solid unit, Tesla placed the
+Cybertruck modules individually inside a
+steel box so that technicians could
+replace one module, leaving free
+space inside the case for future
+LFP cells.  For a deeper look at how
+Tesla's own battery developments
+fit into Elon Musk's broader industrial strategy
+in automobiles,
+energy, and robotics, check out
+the book "Master Plan," linked
+in the description.  All of these physical barriers and
+cooling circuits are impressive when
+disassembled, which brings us back to
+the more difficult question of what the
+real-world fire statistics actually show
+.
+Every layer of cooling and protection
+is tested with one real-world
+test.  How often do
+Tesla batteries actually catch fire on the road?
+On its vehicle fire safety reporting page,
+Tesla notes that between
+2012 and 2024, there was approximately one Tesla vehicle fire for every 140
+million miles driven
+.  Tesla compares this
+figure to data from the National
+Fire Protection Association and the
+U.S. Department of Transportation, which
+indicate one fire per 17 million
+miles for the entire U.S. fleet—a difference of
+about eight times per mile.
+Meanwhile, Tesla's
+July 2026 coverage of its 2025 impact report
+cited 6.6 Tesla fires per billion
+miles, compared to 54 for the US fleet in
+2024.  And on its engineering
+page dated September 1, 2026, Tesla
+writes a specific statement about its newer
+units.  With over 265 billion miles
+of operation as of the end of 2025,
+we have no evidence of even a single
+instance of spontaneous
+battery failure resulting in a
+vehicle fire in a Model 3, Model Y,
+Cybertruck, or Semi.  These headline figures
+require a closer look at what
+they include and what they don't.  First, these
+per-mile figures are taken from
+Tesla's own reporting without publishing
+raw data on the number of fires.
+Tesla's count includes arson,
+building fires, and wildfires with a one-year
+reporting lag, and the Tesla fleet is
+younger than the average car in the US.
+Secondly, comparing the number of fires per
+vehicle gives a different ratio
+across the US.  In October 2026, a Plug in
+America report on the number of fires per 100,000
+vehicles showed
+a rate of 19 for gasoline and diesel
+cars in the United States compared to 12 for electric cars, a
+ratio of 1.6, although data from Norway
+, Sweden, and London indicated that
+electric cars were 5–19 times less likely to catch fire
+.  Third, Tesla’s wording about
+spontaneous battery failure applies to the
+Model 3, Model Y, Cybertruck, and Semi,
+bypassing early Model
+S and Model X battery packs. The National
+Transportation Safety Board’s notes on the
+Model S fire in West Hollywood in June
+2018 noted thermal runaway in
+module 14 and mentioned
+Tesla’s discussion of known early fires,
+two of which were caused by
+cooling system failures.  When a
+Tesla battery fire occurs, federal investigations
+reveal what exactly causes it and why
+firefighters act differently than they would in the case of a
+gas tank.  In federal
+NTSB investigations into crashes, including the April 2021 crash
+in Spring, Texas, where a Model S
+crashed into a tree at about
+57 mph, and a high-speed crash
+in Coral Gables, Florida, the fire started
+when strong impacts punctured the body
+and damaged battery modules.  When
+the module breaks through in an accident, the
+protective shell that protects against water
+during daily travel also blocks the
+access of water from fire hoses.  That's why
+Tesla's emergency response manual for the Model Y
+urges rescuers in large letters
+to use water to extinguish a
+high-voltage battery, requiring
+about 3,000 gallons of water, an hour of
+thermal imaging surveillance, and
+warning tow trucks about the risk of
+re-ignition.  When a Tesla Semi
+crashed into a tree near Emigrant Gap
+in August 2024, NTSB investigators
+found that it took about 50,000 gallons of water to put out the fire after
+the crash
+, and the highway was closed for up to
+15 hours.  Although the Semi fire on the highway in
+Hayward in October 2026 was not
+accompanied by an accident and remains the
+subject of an investigation after
+Tesla's deadline of the
+end of 2025.  In the
+2025 and 2026 recall reports, NHTSA did
+not issue any
+vehicle recalls due to
+battery thermal runaway.  In October 2025,
+during a recall of nearly 13,000
+Model 3 and Model Y vehicles, a
+battery pack contactor switch was replaced that
+could open and cut off power to
+the engine without causing a fire.  However, in November
+2025, the US Consumer Product Safety Commission
+recalled about 10,500
+Powerwall 2 stationary home batteries sold between November
+2020 and December 2022, after 22
+reports of overheating, six cases
+of smoke, and five fires with minor
+property damage but no injuries,
+with Tesla remotely discharging the online
+devices until they were replaced.  The
+safety story shows why thermal engineering
+never stands still, and the latest
+factory figures reveal where
+Tesla and its competitors are taking
+battery technology next.
+Solving battery heating problems in
+modern cars is just the foundation for the
+much higher charging speeds and
+networked systems being built now.  In its
+third-quarter 2026 shareholder report
+, published in October
+2026, Tesla noted that
+battery availability continues to be a limiting
+factor for ramping up
+car production this quarter.
+Even with nearly half a million
+cars produced per quarter,
+battery supply remains a bottleneck
+.  To overcome this limitation, Tesla's
+Austin 4680 production plant has reached over
+40 gigawatt hours of installed capacity
+for the Model Y, Cybertruck, Cybercab, and
+Nevada Semi line, while in Berlin, the
+4680 line is under
+construction, with German reports from
+November 2026 indicating a planned
+launch in mid-2027.  In September
+2026, Cybertruck chief engineer
+West Morrell reported that improved
+proprietary 4680 cells and thermal
+firmware enabled a peak
+charging power of 500 kW and reduced
+charging time from 10 to 80% by a few minutes
+, while in May 2026,
+documents mentioned an 822 kWh long-range
+battery for the Semi with a
+target peak charging power of
+1.2 megawatts.  When any
+automaker announces a
+battery plant opening date, a milestone with “dry”
+electrodes, or a goal for
+next-generation batteries, “Elon time” comes into play
+.  Take the target date and add
+at least two years, maybe five, to
+see when it actually scales
+.  While Tesla scales up its cylindrical
+cells, competitors are solving the thermal
+puzzle with completely different
+chemistries.  In China, BYD
+uses long, flat,
+blade-type LFP cells, which, during BYD's
+April 2021 nail-piercing tests,
+held up between 30 and 60 degrees
+Celsius without igniting.  And the disassembly of the
+second-generation battery pack in May
+2026 showed the use of a
+direct refrigerant cooling plate
+instead of a coolant pump
+.  Meanwhile, CATL reported in November 2026
+that its sodium-ion
+cells for Changan cars
+provide about 400 km of range while
+retaining over 90% capacity at
+-40 degrees Celsius, along
+with an order for 60 GWh for
+grid storage and a target of a
+small batch of solid-state
+batteries in 2027.  Remember those
+4,000 tiny heaters under the floor
+from the opening question?  By combining
+glycol tapes, battery
+health prediction software
+, an eight-way heat
+pump valve, 2-inch 4680 current path tablets,
+and passive fire barriers into a
+single thermal package, Tesla
+has turned the problem of unstable chemistry
+into an infrastructure that is invisible to drivers.
+And this same thermal control now
+extends far beyond automobiles.
+Tesla ships Megapacks built
+with LFP cells from Nevada, operates
+40 GWh Megapack plants
+in California, 20 GWh in Shanghai, and 50
+GWh in Texas, and in
+Q3 2026 alone deployed 13.7 GWh of
+storage to absorb off-peak
+energy
+and support
+utilities, homes, and Supercharger stations.
+Solving how a battery dissipates
+heat has done more than just
+save electric cars, because this quiet
+thermal foundation allows batteries
+to scale to power almost anything
+.  YouTube has a crazy new algorithm
+that, thanks to artificial intelligence and
+all your viewing actions, knows exactly
+what video you'll want to watch next
+.  And the algorithm says this video is the
+perfect choice for you.  It's different for
+everyone watching it now.
+Watch this video, I'm sure you'll
+like it.  Thank you very much for watching.
+I hope this video was useful and
+informative, see you in the next one.
+See you all.  See you later.
