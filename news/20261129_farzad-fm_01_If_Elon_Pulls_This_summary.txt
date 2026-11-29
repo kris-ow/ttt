@@ -1,0 +1,52 @@
+Channel:     farzad-fm
+Title:       If Elon Pulls This Off, Every AI Lab Is In Trouble
+URL:         https://www.youtube.com/watch?v=TB-q2fvY0Yg
+Published:   2026-11-29 11:00 UTC
+Summarized:  2026-11-29 13:02:10 UTC
+Model:       claude-sonnet-5-5 [cli]
+Cost:        $0.00000 (24407 in / 5540 out tokens, subscription)
+Relevance:   core — The video examines xAI's (now within SpaceX) rewrite of Grok's training, RL and inference stack and SpaceX's AI compute buildout and cost economics, which bear directly on SpaceX's AI compute business.
+Topic:       spacex
+Categories:  SpaceX — AI & Compute
+────────────────────────────────────────────────────────────
+
+Farzad examines Elon Musk's two-word reply, "You'll see," to a viral November 26, 2026 X post asking whether xAI's ground-up rewrite of Grok's software stack in C and C++ was worth it. His thesis is that once models are good enough, AI becomes a race on cost and speed. On that view, SpaceX's combination of its own hardware, power and close-to-the-metal code could undercut independent labs that rent cloud infrastructure. He concedes that as of November 27, 2026 the bet is unproven: Grok 4.8 is still in beta and no speed figures have been published.
+
+## SpaceX — AI & Compute
+1. **The viral challenge and Musk's reply:** An X user's post compared rival labs running standard frameworks (PyTorch and Triton for Claude and GPT, JAX for Gemini) with Grok 4.8's custom C/C++ RL and inference stack. It asked what performance and cost gains this would actually deliver and drew over 1.5 million views. More than seven hours later Musk replied "You'll see." About 13 hours before that, Musk had written that SpaceX wasn't even on the bronze-medal podium for digital superintelligence. The host frames this as an admission that SpaceX's AI is not in the top three.
+
+2. **Why xAI abandoned off-the-shelf frameworks:** At the TomorrowX Summit in Austin on November 18, Musk said xAI rewrote its entire training, RL and inference stack from scratch over about six to eight months. The new stack is written mostly in C with some C++, instead of using JAX or other free Google software. He said the goal was to get as close to the hardware as possible and avoid "black box" abstraction layers. Musk's earlier posts on X:
+   - May 28: JAX is mostly optimized for small-to-medium runs on Google TPUs, while xAI runs massive jobs on Nvidia GPUs.
+   - June 29: most software layers would be removed, with assembly used for operations executed trillions of times per second.
+   - November 10: "Real men control their own memory."
+
+3. **Starlink engineers and the networking problem:** Musk said training across hundreds of thousands of GPUs is essentially a network software problem, which is what Starlink solves. He said former Starlink and Starship software leads now run the new AI software. He also posted that the new Grok stack came directly from Starlink work, down to SpaceX writing its own clock math, including leap seconds. The target hardware is about 220,000 Nvidia GB300 chips linked by 800-gigabit network cards. Each GB300 rack holds 72 Blackwell Ultra GPUs and 36 Grace CPUs. Musk said on May 28 that the first version of the training stack was nearly complete. The host recalls that the first Colossus cluster was built in 122 days and doubled to 200,000 GPUs about three months later.
+
+4. **Why Grok 4.8 slipped:** Musk wrote on September 14 that Grok 4.8, a 2.5-trillion-parameter model, would finish pre-training that week on the new Starlink-derived stack. In a second post he said the RL stack was still a legacy patchwork of third-party software. The host explains that agentic RL runs inference and training simultaneously, so handoffs between separate tools such as JAX and the open-source SGLang inference engine leave GPUs idle. Key dates:
+   - October 30: Musk wrote that the model "took longer than expected" but "will not disappoint."
+   - November 10: he said xAI had dropped JAX and SGLang and "rewrote the entire RL stack and inference from scratch."
+   - November 17: limited rollout to some Grok users.
+   - November 19: Musk described Grok 4.8 as several model variants in beta.
+
+5. **No hard evidence yet:** xAI has published no measured speedups or cost savings. Musk's May 28 post (over 30 million views) called the speed gain over JAX "potential" orders of magnitude. When former xAI pre-training engineer Zeeshan Patel asked how much tokens-per-second per GPU improved, Musk replied only with a "100" emoji. SpaceX's developer documentation, last updated November 25, still recommends Grok 4.7 for code and calls it the most powerful model; Grok 4.8 is not listed. Musk acknowledged on November 10 that Anthropic's Opus 5.5 is a masterpiece and said Grok 5 should surpass it in two to three months. Outside opinion is split:
+   - An outside engineer argued that only about 100 places in the code really need low-level C++.
+   - Windows Task Manager creator Dave Plummer pushed back on Musk's post.
+   - A Google DeepMind engineer said custom kernels in existing compilers could narrow the gap, but "I still think its C stack is faster."
+
+6. **Usefulness over benchmarks:** At the summit, Musk said Grok 4.8 is in its RL phase and that xAI is not trying to maximize benchmarks, calling that futile. He described RL reasoning traces on flawed test questions as looking like "human torment." xAI does periodic soft releases of different Grok variants to users, measures whether user problems get solved, and feeds the failures back into training. He likened this to Tesla's approach with FSD: fixing real-world errors by correcting the training data rather than passing a test.
+
+7. **Token pricing and the margin argument:** The host says GPT-4-class pricing fell from about $36 per million tokens in early 2023 to under $1 by 2025. Grok 4.7 is still listed at $2 per million input tokens and $6 per million output tokens. In his view, independent labs earn 80–90% gross margins on top of rented infrastructure. A vertically integrated owner of power and hardware could instead serve its own models near cost. He bets SpaceX could recoup equipment costs in roughly 6–12 months by renting compute to third parties. He invokes the Jevons paradox to argue that cheaper tokens expand demand. He forecasts a 10x rise in token use per account and 10–100x more accounts by 2028, calling that likely conservative. He says Musk's "timelines are almost always wrong, but the direction is always right."
+
+8. **Compute buildout pace and capital efficiency:** At the summit, Musk said SpaceX is adding about half a gigawatt of AI compute per month, roughly 220,000 GB200s plus networking and cooling. He said this would accelerate to over a gigawatt per month next year. He added that he doubted any other organization adds half a gigawatt per month. Asked about Wall Street's worries over funding 10 gigawatts of compute, he said most cost estimates are wrong by a factor of two or more. He suggested SpaceX's cost is somewhere around 60% of the industry consensus forecast and called himself possibly the best at capital efficiency.
+
+Notable quotes and data:
+- Musk's reply to the viral post: "You'll see." The post drew over 1.5 million views.
+- Musk: "I think we have perhaps the best training software in the world, and you'll see the results of that."
+- Musk: "I would be very surprised if anyone had better training software than us at this point. Now we need to prove it by releasing models that are compelling."
+- Musk (November 10, on X): "Real men control their own memory."
+- Musk (November 10, on X): "this time the foundation is built right, so I expect it to be something special."
+- Musk: "our focus with Grok 4.8 is not to try to maximize benchmarks, because I think that's a futile endeavor."
+- Grok 4.8 has 2.5 trillion parameters; the stack rewrite took about six to eight months.
+- SpaceX adds about 500 MW (~220,000 GB200s) of AI compute per month, targeting over 1 GW per month next year.
+- Musk says compute cost estimates are off by 2x or more, with SpaceX at around 60% of the consensus forecast.
+- Grok 4.7 API pricing: $2 per million input tokens and $6 per million output tokens.

@@ -1,0 +1,809 @@
+Channel:     farzad-fm
+Title:       If Elon Pulls This Off, Every AI Lab Is In Trouble
+URL:         https://www.youtube.com/watch?v=TB-q2fvY0Yg
+Published:   2026-11-29 11:00 UTC
+Fetched:     2026-11-29 13:01 UTC
+
+────────────────────────────────────────────────────────────
+
+Two words from Elon Musk just garnered
+over a million and a half views on X, and
+they contain a six-month adventure
+that could determine how much you
+pay for AI for the next decade.   On
+November 26, 2026, an X user
+named Miles BSI wrote a post in
+Chinese that garnered over one and a half
+million views, asking
+in English: why did X AI choose this
+path?  He compared competing
+labs using
+standard tools to Grok 4.8,
+which rewrites its
+reinforcement learning and inference systems in C and C++,
+asking what performance gains
+and computational cost advantages this would
+actually yield?  Is it worth it?  So
+everyone was waiting to see what Elon would say, especially
+after the Grok bot intervened in less
+than 30 seconds with a long technical
+defense and zero concrete numbers
+.  More than 7 hours later, Elon Musk
+posted a response in X with just two
+words.  You'll see.  I quoted this
+post in X and wrote that it was very serious
+.  But here's a crazy contradiction that has
+everyone confused, because about
+13 hours earlier, Musk had written in X that
+SpaceX wasn't even on the
+bronze medal pedestal when it comes to
+digital superintelligence.  So why is a person
+who just admitted that their AI isn't even in
+third place responding to a huge
+public challenge with the phrase "we'll see"?
+Because this fight hits your wallet
+through a so-called token, which is essentially
+a unit of intelligence, a small piece of
+text that the AI ​​reads or writes every time it
+works for you.  Think about what is
+already happening to the price of intelligence.
+Chat GPT 4 class intelligence has already fallen from
+around $36 per million tokens
+in early 2023 to less than
+$1 by 2025.  However, on
+SpaceX's pricing page, Grok 4.7 is still listed at
+$2 per million input
+tokens.  Initial tokens cost
+$6 per million.  And now independent
+model labs are still making
+80% gross margin on top of the leased
+infrastructure.  So, whoever reduces the
+hidden production costs of creating
+each token will decide whether
+ordinary people can afford constantly
+active AI agents.
+By the end of this video, you'll learn what
+exactly xAI pulled out of Grok's hood, how "
+reinforced concrete" code turns hundreds of
+thousands of chips into a faster and cheaper
+intelligence factory, and whether Musk's six-month
+adventure has any real evidence
+.
+So if off-the-shelf
+software allows all competitors
+to work faster, why the hell did Elon
+throw these tools in the trash?  If
+standard AI frameworks allow all the
+big labs to move quickly, what
+really breaks when xAI
+tries to run Google Jax on
+its own huge hardware?  Before
+we take a look under the hood, let me
+explain briefly so you don't get confused when SpaceX
+, Starlink, and xAI appear together in this
+story.  Musk's companies
+share top engineers and
+computing infrastructure, which is why
+Starlink and Starship software veterans have created a new foundation
+for Grok, and why Musk often says "
+SpaceX" when talking about his AI
+clusters.  Now, before we get into
+what exactly was removed from xAI, I'm
+looking for great sponsors to collaborate with—
+brands that match the theme of my
+content.  If this is you, please contact
+farzad@mail.grokbot.com.  So, what is an AI framework
+like PyTorch or Jax?
+Let me explain.  Think of a framework as a
+ready-made toolkit
+consisting of translation layers between
+the programmer and the silicon chip that
+allow researchers to quickly build
+AI models without worrying about how
+memory is moved.  Imagine a
+general-purpose restaurant kitchen capable of
+preparing any dish in the world.
+If you want to bake bread on an
+industrial scale, half the stations
+will be idle, taking up space, so you
+throw away excess equipment until there are
+lots of ovens and no
+fryers left.  That's why Elon Musk took
+to the stage at the Tomorrow X Summit in Austin on
+November 18, 2026, and explained why xAI
+abandoned the old software
+stack and started from scratch.
+And what I realized is that
+we actually really need to rewrite the entire
+software framework to be able to
+evolve quickly and make our AI smarter.
+And that meant rewriting the entire
+training, RL, and inference stack from scratch,
+instead of using JAX or some
+kind of freeware from Google—
+maybe not quite the same, but nowhere near as
+good as what they have
+internally.
+So you simply can't create
+world-class AI using
+mediocre free software, that's obvious.
+So we rewrote the entire training stack
+.  When I say "the whole learning stack," I
+mean everything,
+using, you know, mostly C and a
+little bit of C++, because we want to be
+as close to the "hardware" as possible to get the
+highest performance out of the
+hardware.
+The more layers of software abstraction
+, the less productive your code will be, and
+it also becomes a "black box" where you are
+not entirely sure what is happening
+inside the third-party software.
+So, this is happening very quickly by
+normal standards.  This happens
+over a period of about six or six to
+eight months.
+And now I feel like we've really made
+the software
+very good.  I think we have
+perhaps the best
+training software in the world, and you'll see
+the results of that, the fruits of that in the models
+that will emerge.
+So there is an initial period when you have to
+rewrite everything.  So progress seems
+slow, because it is, but we're
+rewriting the foundation so that it's very
+solid, so that we can build on it
+, you know, the Empire State Building.
+And I'm really optimistic
+about where things are going.  We have a
+lot of people from SpaceX itself, um, we
+have, you know, we have people who
+used to lead the
+Starlink and Starship software, now leading,
+you know, leading the new
+AI software.
+So let's break down what he just
+said, because that's where the real
+mechanics lie.  Remember that the list of
+four labs in
+Miles' viral BSI post, which mentioned PyTorch for
+Claude, PyTorch and Triton for GPT, and JAX
+for Gemini, was the author's own summary.
+Although the Google Gemini 4 Argon model card
+from October 13, 2026 confirms that
+Gemini runs on Google's dedicated tensor
+processors, or TPUs, training
+was performed using JAX and ML
+pathways.  Since Google built JAX
+and its machine learning system for
+Google's own chips, running it on
+Nvidia hardware poses real
+challenges.  Back on May 28, 2026, Musk
+wrote on X that the open-source JAX is
+mostly optimized for small
+to medium training runs on
+Google's TPUs, while XAI runs massive
+tasks on Nvidia's GPUs or GPUs
+.  So what actually happens
+inside the chip when you leave these
+translator layers in versus
+removing them?  Suppose a researcher writes
+convenient high-level code that has to
+go through compilers and
+execution managers before touching the GPU, which
+burns up extra memory and adds
+scheduling latency, turning
+the hardware into a “black box.”  That's why
+XAI removed these intermediate levels and
+wrote its new stack in C and a little bit of
+C++, "pure-
+hardware" programming languages ​​that communicate directly with
+the hardware along with assembly code,
+which is the lowest set of instructions
+understood by the chip and readable by a human
+.  On June 29, 2026, Musk wrote in X
+that most software layers would be
+completely removed and that they would
+use assembler for operations
+that are executed trillions of times per
+second, meaning that engineers would
+manually control every byte instead of
+hoping that a generic
+compiler would guess correctly.  On
+November 10, Musk summed it up in one
+straightforward post on X, writing: “
+Real men control their own
+memory.”
+Because eliminating pauses between calculations
+allows the same GPU to issue faster
+and cheaper tokens.  But this raises a
+huge question.  If eliminating
+middleware squeezes significantly more
+work out of each chip, why hasn't every
+competing AI lab rewritten
+its stack in C too?  And why did Musk
+pull engineers from
+Starlink satellites to build this?  Now
+let me ask you a quick question
+to see if you can
+guess.  When you connect 220,000 AI
+chips into one supercomputer, what
+actually slows down the whole machine?
+Performing calculations inside each
+chip or transferring data between them?
+Think about this for a second and remember
+your answer, because we'll come back to
+this in a minute.  First, let's look at the
+physical hardware that xAI is targeting
+.  The Nvidia GB 300 server rack is a
+fully liquid-cooled cabinet that
+houses 72
+Blackwell Ultra GPUs and 36
+Grace CPUs in a single
+chassis.
+So, on May 28, 2026, Musk wrote in
+X that SpaceX had nearly completed the first
+version of its own training stack,
+designed to be precisely adapted to
+220,000 GB 300 chips connected by 800-
+gigabit network cards,
+getting as close to “pure iron”
+as possible.  As this
+team moves at a crazy
+industrial speed with
+hardware, remember how they
+built their first
+Colossus supercluster in 122 days.  After about 3
+months, they had already doubled it to 200,000
+GPUs.  Now let's go back to the
+assumption we made a moment ago.
+Imagine 220,000 musicians spread across a
+huge stadium trying
+to play one song with
+millisecond precision, where a tiny delay
+in even one section brings the entire orchestra to a standstill
+while everyone else waits.  That's why
+data transfer between chips becomes a real monster
+on this scale.  And at the Tomorrow
+X event, Musk explained how connecting hundreds of
+thousands of GPUs turns AI training into a
+completely different type of problem.
+And they are extremely good.
+And the interesting thing about AI training is
+that when you do training, you
+need a large number of GPUs
+working together in concert, well, hundreds of
+thousands of them.
+And this, oddly enough, becomes a problem of
+network interaction.
+It's like getting all these GPUs to communicate
+with each other in the most efficient way.
+And so this is essentially a
+network software problem, which
+is Starlink itself.
+Also, you know, when you're rebuilding the
+entire internet in space, it's obviously a
+network problem.
+So, we found that these technologies and
+skills are very easily transferable to
+AI training.
+Again, I don't want to be
+cocky or complacent, but
+let's just say I would be very surprised
+if anyone had better
+training software than
+us at this point.  Now we need to prove it by
+releasing models that are compelling.
+Well, building great AI isn't just about a
+software stack for training.
+Um, because you need great data, and you
+need tools to process that
+data and make sure that you're
+only adding high-quality data to the training set
+, and that that set is properly
+tokenized, which is how that data
+is prepared.
+So what's really going on
+inside those data halls when
+hundreds of thousands of chips are supposed to think as
+one brain?  On September 14, 2026, Musk
+wrote in X that Grok 4.8 is a model with
+2.5 trillion parameters, and these parameters
+are tiny adjustable numbers inside the
+AI ​​that store everything it learns.
+Because such a gigantic model doesn't
+fit on a single
+GPU or even a single rack,
+engineers divide it among tens or
+hundreds of thousands of chips connected by fiber
+-optic cables.  At each stage of
+training, these chips pass huge
+batches of numbers down a chain in a setup
+called pipelined parallelism
+, which Musk wrote in X outperforms
+older methods of partitioning data at
+NVIDIA’s scale.  But if there's even the
+slightest delay in how packets
+are routed or synchronized,
+entire racks of incredibly expensive
+GPUs sit idle, waiting for the
+slowest cable to catch up with the rest.
+Here's why Starlink's engineering culture
+changes the equation: Starlink engineers already
+keep thousands of satellites in orbit,
+directing internet traffic in real
+time with microsecond precision.  So on
+November 10, Musk wrote in X: At SpaceX, we
+write our own headlines and calculate
+our own time, adding that their
+clock math even takes into account leap
+seconds, and wrote that the new Grok stack
+came directly from the work done
+to create Starlink.  You can't
+add more engineers to a chip factory
+to make silicon appear overnight, but you
+can direct elite systems
+engineers to software development
+, and SpaceX already had that team
+on staff.  But if the
+Starlink team had a new pre-
+training stack in C and C++ already up and running in
+September, why didn't Grok 4.8 meet its
+own deadlines and get delayed by another two
+months?  If the previous training
+was already working on bare metal back in
+September, what actually broke between
+the completion of this step and the release of Grok
+4.8?  Most people think of
+building an AI model as one big step
+where you “feed” it to the internet and
+hit “publish,” but in reality, the
+modern AI factory goes through three
+separate stages.  First, pre-
+learning builds basic knowledge, then
+reinforcement learning teaches how
+to solve complex tasks, and finally
+, inference provides answers to users
+in real time.  Imagine training as a
+surgeon.  Prior learning is to read
+every medical textbook once.
+Reinforcement learning, or RL, is the practice of
+running thousands of training operations
+over time with feedback so that the model
+improves through trial and error
+, and the output is a living mechanism that
+works in the ICU, helping
+real patients.  So, on September 14,
+2026, Musk wrote in X that
+Grok 4.8 training would end this week and
+reinforcement learning (
+RL) would begin.  A few hours later, he acknowledged the
+weak link in a second post on X,
+writing that while the pre-training
+was done on the new Starlink stack, our
+reinforcement learning stack is still an
+outdated set of many different
+third-party software systems.  This will be
+fixed, but not yet.  So why
+couldn't xAI just leave this outdated
+set alone and release Grok 4.8 on
+schedule?
+Because in the era of autonomous AI agents, RL
+and inference work simultaneously.  If
+you like this video and want to
+support the channel, the quickest thing you
+can do is click "
+subscribe".  It's completely free and
+helps development a lot.  Thank you very much.
+Recall how xAI described Grok
+4.5 training on their news page on July 16,
+2026, explaining that RL spanned
+hundreds of thousands of tasks, where agents worked for
+many hours while training
+continued on tens of thousands of GPUs,
+meaning the cluster had to perform
+inference in real time, generating
+long chains of thoughts while simultaneously evaluating
+the results and updating the model.  Because
+the combination of separate third-party tools
+, such as Google's JAX for training
+and SGLang, an open-source engine for
+inference, slows down the cluster with each
+data transfer, the GPUs are idle
+waiting for the agents to finish.
+So xAI had to change the timeline, and on
+October 30, Musk wrote in X: "I know this
+took longer than expected,
+but Grok 4.8 will not disappoint."  Almost
+two months after that September
+update, on November 10th, Musk wrote in
+X that they had finally abandoned JAX
+and SGLang and, quote, "rewrote the entire
+RL stack and inference from scratch."  He acknowledged
+that the model still has room to grow before
+it becomes incredible, writing, “
+this time the foundation is built
+right, so I expect it to be
+something special,” meaning that all
+three stages now sit on a single “bare”
+iron foundation, built for faster
+learning cycles and faster
+real-time responses.  But stop for a moment and
+ask the most difficult question in this whole
+story.  After six to eight months of
+manually writing code in C, C++, and
+assembly, how much faster is Grok
+4.8 now?  And where are the numbers that prove that
+this bet actually worked?  After
+six to eight months spent by elite system
+developers on a complete rebuild
+, is there any hard data to prove
+that the “bare” xAI stack truly outperforms
+the rest of the industry?  Let's be frank
+about what has been proven as of
+November 27, 2026, and what is still
+just a promise.  xAI has
+not yet released any measured
+speedups or proven
+cost savings for the new stack, as
+Musk wrote in a viral post on May 28 with over 30 million views
+that the potential
+speed jump over Jax for large
+training runs was
+orders of magnitude.  Note the word "
+potential", which is just a target without any
+measured numbers since then.  You can clearly
+see this missing number in a
+November 10th correspondence in X with Zeeshan Patel
+, a former
+xAI pre-training engineer who also worked at
+Nvidia and Apple.  Patel asked
+how much this replacement improved the number of
+tokens per second on the GPU, noting
+that Jax's throughput was already forcing
+engineers to throw out its compiler and
+rewrite the chip cores.  And in response,
+Musk posted only the emoji "100",
+agreeing, but without giving any
+speed figures.  However, the clearest indication of the
+state of affairs is contained directly in the public
+documentation for SpaceX developers,
+last updated on November 25, 2026
+, which says: for everything else,
+including code, use Grok 4.7.
+This is the most powerful model we have created
+.  Grok 4.8 isn't even listed there yet,
+because after confirming a limited
+launch for some Grokbot users on
+November 17th, Musk wrote in X on
+November 19th that Grok 4.8 currently
+consists of several different variants of the
+model in beta.  Even Musk admitted
+at X on November 10 that
+Anthropic's competing Opus 5.5 model is a masterpiece,
+adding that the Grok 5 should surpass it in
+two or three months.
+Meanwhile, experienced engineers
+outside of xAI are divided on
+whether it makes sense to rewrite the
+entire stack in C at all. On June 29, engineer Mark
+Essen spoke out in X, arguing that C
+++ is not needed everywhere when only about
+100 places really matter.  And on
+September 15, 40-year C++ veteran Dave
+Plummer, who created the Windows Task Manager
+, responded to Musk's "
+people only" statement by writing in X that he
+loves C++ but calls it nonsense
+.  However, an insider from a competing
+lab saw real
+speed there.  Patrick Tuomi, a Google
+DeepMind engineer who previously worked on
+specialized AI chips at Meta and
+Amazon, wrote in X on November 10 that
+writing custom low-level
+code in existing compilers could
+get the result closer, but added, “I
+still think its C stack is faster
+.”  So why didn't Musk panic about
+not making it to the November podium
+and refuse to publish
+benchmark charts?  At the
+Tomorrow X event, he directly explained why he
+refuses to chase
+benchmarks and why these beta versions are already
+available to Grokbot users.
+When you do this and look at the
+Grok thought traces, it, it, it looks, it
+looks like torture.  Because, I
+mean, imagine that you, you're kind of stuck
+in a box, and someone asks you a question
+.  You give the correct answer, and they
+say: no, that's wrong.  And then
+the model starts to go crazy.  I say: well,
+that's the right answer.  So,
+the question then becomes: what exactly is the wrong
+answer that the user might want?  I
+have to guess what wrong
+answer you want to pass this test
+.  Uh, and it looks...you read the traces of
+thought, they look like human torment.  This is
+terrible.
+And honestly, even though it's a machine, you
+feel empathy for it.  You think: oh
+my god, we're just torturing her with these
+horrible questions and wrong
+answers.
+So in all of this, we are achieving very
+good results.
+Uh, our focus with Grok 4.8 is not to
+try to maximize benchmarks,
+because I think that's a futile endeavor.  Uh, what
+we want to do is maximize the
+utility of this thing.
+And that's what we do at Tesla, at Tesla
+AI, for example, with full autopilot.
+We're not trying to pass some stupid
+driving test.
+We, you know, detect any interference
+that's happening and figure out how
+to fix it, which usually
+means tracking back to the original data
+that's either wrong,
+or where the distribution of the data, the mix of the data is too
+skewed in one direction or the other, or that data is
+missing.
+And then we correct the data and run the
+training process again.
+And, of course, with Tesla AI, our goal is not
+to achieve a certain percentage of correct
+results.  Our goal is to do everything
+perfectly to avoid accidents.
+So this is kind of a long, well, it's a pretty
+long answer, but
+we're working on Grok 4.8 right now.  He is
+currently in the reinforcement learning
+(RL) stage.
+And we periodically do kind of "
+soft" releases for Grok bot.
+So
+, what you experience from time to time
+in the Grok bot are actually different versions of
+Grok "under the hood" that we are testing to
+determine their usefulness.
+For example, does this solve the
+user's problem?
+And then, using this data, where
+the problem hasn't been solved, we
+improve Grok.
+So we have a good
+data feedback system to make Grok bot better and
+better.
+This is the kind of thinking that almost everyone in the
+AI ​​field lacks.
+That's why I quoted Musk's two words as
+something super important: when AI models become
+smart enough for everyday
+work, the whole race will become a game of
+cost and speed.  Think about
+booking a plane ticket.  Almost everyone
+chooses a reliable 5-hour commercial
+flight for $300, paying
+ten times more and waiting twice as long for a
+slightly better seat.
+I look at AI through a simple formula:
+intelligence divided by cost
+multiplied by speed.
+Imagine choosing between an answer with an
+IQ of 140 and an IQ of 180. Over 90% of people
+will choose the slightly easier answer every time if
+it works 10 times faster for 1/10
+the cost.  I experienced this firsthand when Grok
+4.5 produced responses fast enough
+that I didn't fall out of the workflow and could
+n't keep up with the growing score.  Both the
+AI ​​model and the software stack underneath it are
+extremely complex, and programming in
+C is not some magical moat in
+itself.  So the real win is
+combining a model that outperforms 80% of
+people on 80% of tasks with proprietary
+hardware and optimized code to make
+each token run faster and cheaper.
+Musk's timelines are almost always
+wrong, but the direction is always
+right.  But wait a minute.  If
+low-level code drives down the cost
+of creating each token, won't the
+cheapening of intelligence lead to a decline in
+AI business instead of enriching SpaceX?
+If the cost of each token
+drops dramatically, how does a six-month software rewrite
+turn into a multi-billion dollar
+profit engine for SpaceX and what
+difference will it make in your life?  Because in
+technology, a radical reduction in the unit
+cost of something large-scale never
+narrows the market.  Economists call this the
+Jevons paradox, and you've seen it in
+coal, airplanes, and
+container shipping, where the dramatic
+reduction in the cost of each flight has caused
+entire industries to boom and
+use it much more.  Now
+apply this to autonomous AI agents
+working for hours, not just
+responding to a quick chat request.   As
+we approach 2028, I expect
+token usage per account
+to increase 10x.  In addition, the total
+number of accounts could increase by 10–100
+times, and, to be honest, this is probably a
+conservative forecast.  Owning the entire
+stack under massive technology is exactly the
+industrial plan that I discuss in detail
+in my book “The Master Plan,
+” which is linked in the description below.  So
+what happens to money when demand
+grows faster than the world's
+chip factories can produce the equipment?  This
+creates a crazy gap where the market
+price of a token can stay high or
+skyrocket while the internal costs
+of generating it fall, meaning
+that every ounce of efficiency
+squeezed out of the stack saves a ton of
+money when you’re operating at
+multi-gigawatt scale.
+At the Tomorrow X event, Musk was asked about
+Wall Street's doubts about paying for 10
+gigawatts of computing power, and
+he strongly criticized Wall
+Street's calculations.
+But I just thought maybe you could
+tell me.  You know, there's a lot of concern on Wall Street
+about how you're
+going to pay for 10 gigawatts of
+computing.  And obviously, I think
+you have a much lower cost per gigawatt
+than people assume.  But I think
+people are also
+much, much lower.  I mean,
+I see these estimates of what we're going to
+need for 10 gigawatts of computing, and I
+mean, I think they're wrong by a factor of
+two, most of them, and sometimes
+more than twice that.
+Yes.  So you build it for half the
+cost that people expect, and you
+monetize it.
+We have the value that some
+people expect.
+When I look at the industry consensus forecast
+, I, you know, think we're somewhere
+around 60% of that number.
+That would probably be reasonable, I think.
+Um, and, you know, if you look at my
+background, I have a track record of being extremely
+efficient with capital
+expenditures.
+So, I think maybe I'm the best at
+capital efficiency, but
+if not, I'm pretty good at it.
+Think about what it takes to achieve
+that kind of capital efficiency when you're
+deploying energy at the scale of a
+power plant, where 1 gigawatt is
+1,000 megawatts of electricity.  Every
+percent you save on
+chip usage means millions of
+dollars saved on servers and
+cooling equipment.  And a
+moment later, on the same stage, Musk told
+investors how quickly SpaceX and XAI are
+actually putting new
+computing power into service every month.
+They're putting in about half a gigawatt of
+AI computing power per
+month, which is, you know, about 220,000
+GB200, plus the associated processors, networking
+, cooling, and everything else.
+And when I say energy, I
+mean energy at the power plant level,
+because that's really the limiting factor—the
+power plant level.  So that's about
+220 thousand GB.  Probably a little over
+500 megawatts, when you consider that some of
+the capacity will be unavailable due to failures on
+some turbines, and you have to
+deal with peak
+cooling loads and things like that.
+So I think that, I'm not sure if there's any
+other organization that's putting in half a
+gigawatt of advanced AI computing
+power per month.   Is
+there?
+No.
+OK.
+I mean, you study
+this sector pretty well.  So, I mean, what does that
+mean, at least for now, and we'll
+accelerate that next year to over a
+gigawatt per month for AI, or maybe
+at that point, it's fair to call it
+superintelligence computing power
+.
+monthly.
+Stop and think about this pace of
+construction for a second.  Adding
+roughly 220,000 GB200 chips each month, with
+a plan to reach one full gigawatt per
+month by the end of next year,
+turns even a modest gain in
+hardware into billions of dollars in
+chip and electricity savings.
+So how does a multi-gigawatt factory actually
+disrupt the business model of independent AI
+labs?
+Independent labs rent someone else's
+cloud and add 80-90% gross margin to
+each token you buy, while a
+vertically integrated owner that
+controls its own energy and hardware
+plays a completely different game.  Since SpaceX
+can rent out massive amounts of
+computing power to third-party
+customers and recoup the cost of the equipment in
+about 6-12 months, I can
+bet a big amount that
+it will be able to service its own
+models and Grok at close to cost after that.
+Why pay someone a huge premium
+for intelligence when SpaceX can provide you with the
+same intelligence faster and cheaper.
+And this directly affects your
+career and business, because when AI agents
+become very cheap to operate,
+the cost of completing tasks will drop rapidly
+, and the price of original ideas will
+skyrocket.
+If your competitor implements fast and
+affordable AI agents and you don't—it's the end of you
+.
+You are finished.  So let's go back to
+November 26th and those two words from Elon
+Musk.  Is xAI's 6-month
+C and C++ rework proven today?  No, it is
+not, because as of November 27,
+2026, Grok 4.8 is still in
+beta.  xAI has not published any
+speed figures, and Musk himself
+said on camera that they have yet to prove
+it with convincing models.
+However, when you move away from a single
+November leaderboard to a
+multi-gigawatt intelligence factory, you
+understand why Elon answered the call
+with a million and a half views of “you’ll
+see” and why I called it a huge
+deal.  When models become
+good enough, whoever has the hardware and
+code that works at the hardware level
+wins the whole game.  And now we'll soon
+find out if Grok 4.8 and Grok
+5 really live up to that bet.  YouTube has a
+crazy new algorithm that
+knows exactly what video you'll want to watch
+next, based on AI and your entire
+viewing history.  And the algorithm says
+this video is the perfect choice for you.  It's
+different for everyone watching this right
+now.  Watch this video and I'm
+sure you'll like it.
+Thank you very much for watching.  I hope this video
+was informative and useful, and
+I'll see you in the next one.  Don't
+overexert yourself, goodbye everyone.  See you later.
