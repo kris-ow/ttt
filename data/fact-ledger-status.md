@@ -3,7 +3,7 @@ from the new Weekly Brief and any new official Tesla/SpaceX releases. Hand edits
 welcome: the refresh keeps a line unless a newer source supersedes it.
 Official quarterly figures, merger odds and interview statements are NOT kept here;
 scripts/pipeline/fact-ledger.js builds those from the data files on every run. -->
-Refreshed: 2026-11-23
+Refreshed: 2026-11-30
 
 ### Management guidance (official calls and releases)
 - Tesla Q3 2026 call (2026-10-21): Cybercab line capacity over 125,000/year; customer Cybercab ownership to start by end of 2026, small at first; robotaxi target cost $0.30 per paid mile, not yet reached; Optimus AI5 integration ~April 2027, external Optimus deliveries ~end of 2027; FY2026 capex ~$20B; Musk "surprised if it takes longer than Q1" for EU-wide FSD approval; first customer vehicles to join robotaxi fleet ~Q2 2027.
