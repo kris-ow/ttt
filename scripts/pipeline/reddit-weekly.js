@@ -227,6 +227,17 @@ function main() {
   }
   console.log(`Source: ${brief.filename}`);
 
+  // Only format this week's brief. When weekly-summary.js refuses to write one
+  // (invalid model answer, added 2026-11-30), the latest file is last week's,
+  // and a post built from it under today's date would be stale.
+  const monday = new Date();
+  monday.setUTCDate(monday.getUTCDate() - ((monday.getUTCDay() + 6) % 7));
+  const mondaySlug = monday.toISOString().slice(0, 10).replaceAll('-', '');
+  if (brief.filename.slice(0, 8) < mondaySlug) {
+    console.log(`::warning::reddit-weekly: latest brief ${brief.filename} predates this week (${mondaySlug}) — no post written`);
+    process.exit(0);
+  }
+
   const { title, body } = splitHeaderAndBody(brief.content);
   if (!title || !body) {
     console.error('ERROR: could not parse title or body from source brief.');

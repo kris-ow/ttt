@@ -175,6 +175,22 @@ function normalizeSeparators(brief) {
   return out.join('\n');
 }
 
+// 2026-11-30: the API run spent all 16,000 max_tokens without emitting a text
+// block, and the script wrote a header-only brief anyway. It went live, broke
+// reddit-weekly.js and fed the ledger refresh an empty week. Refuse to write
+// anything that isn't a brief. No file means the Monday cron fallback retries,
+// reddit-weekly.js skips, and ledger-refresh.js sees nothing new.
+function briefProblem(brief) {
+  if (!brief.trim()) return 'empty answer';
+  if (!/^## Brief\s*$/m.test(brief)) return 'no "## Brief" section';
+  return null;
+}
+
+function failBrief(problem, detail) {
+  console.error(`::error::weekly-summary: ${problem} (${detail}) — no brief written. The Monday cron fallback retries; or rerun locally with --backend cli.`);
+  process.exit(1);
+}
+
 // ── File Writing ─────────────────────────────────────────
 
 function writeWeeklyBrief(targetDate, weekStart, weekEnd, parsed, { inputTokens, outputTokens, cost, sourceCount, backend = 'direct' }) {
@@ -248,7 +264,10 @@ async function main() {
   if (backendIdx !== -1 && process.argv[backendIdx + 1] === 'cli') {
     const r = await completeViaCli(prompt, { model: MODEL });
     console.log(`  CLI: ${r.inputTokens} in / ${r.outputTokens} out (thinking ${r.thinkingTokens}; subscription, not billed; API equivalent $${r.listCostUsd.toFixed(4)})`);
-    writeWeeklyBrief(targetDate, weekStart, weekEnd, parseResult(r.text), {
+    const cliParsed = parseResult(r.text);
+    const cliProblem = briefProblem(cliParsed.brief);
+    if (cliProblem) failBrief(cliProblem, `CLI, ${r.outputTokens} out, ${r.thinkingTokens} thinking`);
+    writeWeeklyBrief(targetDate, weekStart, weekEnd, cliParsed, {
       inputTokens: r.inputTokens, outputTokens: r.outputTokens, cost: r.listCostUsd,
       sourceCount: dailyBriefs.length, backend: 'cli',
     });
@@ -295,10 +314,7 @@ async function main() {
   const { input_tokens: inputTokens, output_tokens: outputTokens } = msg.usage;
   const cost = (inputTokens / 1_000_000) * PRICING_DIRECT.input + (outputTokens / 1_000_000) * PRICING_DIRECT.output;
 
-  writeWeeklyBrief(targetDate, weekStart, weekEnd, parsed, {
-    inputTokens, outputTokens, cost, sourceCount: dailyBriefs.length,
-  });
-
+  // Log before validating: the call is billed whether or not it yields a brief.
   logCost({
     date: new Date().toISOString(),
     filename: `${slug(targetDate)}_ttt_99_weekly_brief_summary.txt`,
@@ -308,6 +324,16 @@ async function main() {
     inputTokens,
     outputTokens,
     cost,
+  });
+
+  const problem = briefProblem(parsed.brief);
+  if (problem) {
+    const blocks = msg.content.map(c => c.type).join(',') || 'none';
+    failBrief(problem, `stop_reason ${msg.stop_reason}, ${outputTokens} out, content blocks: ${blocks}`);
+  }
+
+  writeWeeklyBrief(targetDate, weekStart, weekEnd, parsed, {
+    inputTokens, outputTokens, cost, sourceCount: dailyBriefs.length,
   });
 
   console.log('\n=== Weekly brief complete ===');
