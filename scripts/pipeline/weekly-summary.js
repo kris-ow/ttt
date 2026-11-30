@@ -3,6 +3,7 @@ import path from 'path';
 import Anthropic from '@anthropic-ai/sdk';
 import { MODEL, PRICING_DIRECT } from './config.js';
 import { createMessage, textOf } from './llm-api.js';
+import { completeViaCli } from './llm-cli.js';
 import { formatCanonicalTrackerBlock } from './kb-tracker.js';
 
 // ── Configuration ────────────────────────────────────────
@@ -176,7 +177,7 @@ function normalizeSeparators(brief) {
 
 // ── File Writing ─────────────────────────────────────────
 
-function writeWeeklyBrief(targetDate, weekStart, weekEnd, parsed, { inputTokens, outputTokens, cost, sourceCount }) {
+function writeWeeklyBrief(targetDate, weekStart, weekEnd, parsed, { inputTokens, outputTokens, cost, sourceCount, backend = 'direct' }) {
   const filename = `${slug(targetDate)}_ttt_99_weekly_brief_summary.txt`;
   const now = new Date().toISOString().replace('T', ' ').replace(/\.\d+Z/, ' UTC');
   const weekRange = weekRangeLabel(weekStart, weekEnd);
@@ -186,8 +187,10 @@ function writeWeeklyBrief(targetDate, weekStart, weekEnd, parsed, { inputTokens,
     `Title:       Weekly Tesla Brief (${weekRange})`,
     `Published:   ${targetDate} 00:00 UTC`,
     `Summarized:  ${now}`,
-    `Model:       ${MODEL} [direct]`,
-    `Cost:        $${cost.toFixed(5)} (${inputTokens} in / ${outputTokens} out tokens)`,
+    `Model:       ${MODEL} [${backend}]`,
+    backend === 'cli'
+      ? `Cost:        $0 subscription (API equivalent $${cost.toFixed(5)}; ${inputTokens} in / ${outputTokens} out tokens)`
+      : `Cost:        $${cost.toFixed(5)} (${inputTokens} in / ${outputTokens} out tokens)`,
     `Sources:     ${sourceCount}`,
     `Categories:  Weekly Brief`,
     '─'.repeat(60),
@@ -236,6 +239,23 @@ async function main() {
   const prevWeeklyBriefs = collectPreviousWeeklyBriefs(targetDate, PREV_WEEKLY_COUNT);
   console.log(`Found ${prevWeeklyBriefs.length} previous weekly brief(s) for context`);
 
+  const prompt = buildPrompt(weekStart, weekEnd, dailyBriefs, prevWeeklyBriefs);
+
+  // --backend cli: run through the local Claude subscription (llm-cli.js), $0.
+  // Like interview-summary.js, nothing goes to costs.json; the header records
+  // the API-equivalent price instead.
+  const backendIdx = process.argv.indexOf('--backend');
+  if (backendIdx !== -1 && process.argv[backendIdx + 1] === 'cli') {
+    const r = await completeViaCli(prompt, { model: MODEL });
+    console.log(`  CLI: ${r.inputTokens} in / ${r.outputTokens} out (thinking ${r.thinkingTokens}; subscription, not billed; API equivalent $${r.listCostUsd.toFixed(4)})`);
+    writeWeeklyBrief(targetDate, weekStart, weekEnd, parseResult(r.text), {
+      inputTokens: r.inputTokens, outputTokens: r.outputTokens, cost: r.listCostUsd,
+      sourceCount: dailyBriefs.length, backend: 'cli',
+    });
+    console.log('\n=== Weekly brief complete ===');
+    return;
+  }
+
   const apiKey = process.env.ANTHROPIC_API_KEY;
   if (!apiKey) {
     console.error('ANTHROPIC_API_KEY not set — aborting.');
@@ -243,7 +263,6 @@ async function main() {
   }
 
   const client = new Anthropic({ apiKey });
-  const prompt = buildPrompt(weekStart, weekEnd, dailyBriefs, prevWeeklyBriefs);
 
   const MAX_RETRIES = 3;
   const RETRY_DELAYS = [15_000, 30_000, 60_000];
