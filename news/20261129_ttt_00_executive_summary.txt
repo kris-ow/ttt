@@ -1,0 +1,75 @@
+Channel:     ttt
+Title:       Daily Tesla Brief (2026-11-29)
+Published:   2026-11-29 00:00 UTC
+Summarized:  2026-11-30 08:17:28 UTC
+Model:       claude-sonnet-5-5 [direct]
+Cost:        $0.07438 (21145 in / 3209 out tokens)
+Sources:     7
+Categories:  Executive Summary
+────────────────────────────────────────────────────────────
+## Brief
+
+- Tesla files to acquire EMAG assets in Germany
+- Dutch RDW reports no relevant FSD incidents since April approval
+- FSD V15 destination-pointing update due in 1-2 weeks
+- Tesla holds $400 as shareholder meeting nears December 3
+- Musk says average SpaceX GPU rental price is rising
+- Cybercab tracker shows about 620 deployed
+
+## Humanoid Bots
+- Tesla filed with Germany's antitrust regulator to acquire assets of EMAG, a machine-tool maker founded in 1867 whose equipment makes precision actuator parts. Per Cern Basher on Herbert's channel, the initial review takes about a month, and a secondary review could push approval to mid-2027. A shell entity, Tesla Machining Technologies Management SE, was entered in the Munich commercial register on November 9. German media report about 220 EMAG employees could move to Tesla. Price and exact assets are unknown.
+- Basher's scale math: 1M robots per year needs about 400M precision parts (he cites 416M). His 10M-robot machine count rests on about 450,000 parts per machine per year. His own per-robot assumption implies roughly 4B parts at that scale, versus the 800M in his scenario table. Actuators are estimated at 30–60% of humanoid cost.
+- Basher doubts the deal improves the odds of a 1M-per-year rate by end of 2027, since early Optimus production will likely lean on external, probably Chinese, suppliers. Herbert sees EMAG fitting the mass-production V4, which awaits AI5.
+- Per Herbert, Musk told the November 18 TomorrowX Summit that all humanoid demos are staged. He cited John Carmack's toy-car test, which no robot can pass, as one of Tesla's Optimus tests. Herbert scores Optimus 0 of 4 on his scorecard, noting no price, no verifiable real work and no Carmack demo. Musk has promised an unscripted demo in a month or two. Per Jo Bhakdi, Musk tweeted that an Optimus release or demo would come in December or January.
+- Tesla's Q3 report said Optimus production began on Fremont lines. Per Herbert, on the call Musk said reaching 20,000 per week would take at least a year, with company deliveries near end of 2027. Optimus 3, due Q1 2026 per Herbert, has not been shown.
+- Figure's Brett Adcock posted a 41-second clip on November 23 of Figure 3 re-grabbing an apple after the table moved, calling it zero-shot and fully autonomous. The clip is unverified, and Herbert says Tesla will now be judged against it.
+
+## Autonomous Driving
+- Dutch regulator RDW said no relevant incidents have been reported since it approved FSD (Supervised) in early April 2026, per Sawyer Merritt. The system has been renamed Tesla Assisted Driving, and RDW has monitored it almost in real time.
+- Sawyer reports an FSD V15 update in 1-2 weeks that lets drivers point to a spot on screen for the car to drive to. His speculation that it adds parking-spot selection is unconfirmed.
+- V15 availability is murky. Randy Kirk believes it launched a month or more ago, while Brian says it appears limited to the refreshed Model Y and he remains on 14.3.13.
+- Bhakdi says it is unclear whether the December 15 EU FSD vote will happen, since it was postponed before.
+
+## Robotaxi
+- Per the Pioneer Lands tracker cited by Bhakdi, Tesla has about 620 Cybercabs deployed and 1,000 registered. Registrations roughly doubled in a week, from about 280 to 560. Bhakdi still expects more than 2,000 registered by December 31 and 10,000 in Q1 2027, which he calls "basically on time."
+- Bhakdi says Tesla has not filed for the NHTSA exemption, so no volume cap applies. In his account, Tesla is currently under investigation in a federal audit.
+- Sawyer reads signs that public Cybercab rides could launch in Florida soon. This is his inference, not a Tesla announcement.
+- Kirk projects 500,000 to 1M robotaxis, Cybercabs and customer cars combined, by end of 2027, versus a third-party scenario estimate of about 125,000. Brian disputes that scale.
+
+## Electric Vehicles
+- Kirk argues FSD v15 will drive a wave of new Tesla purchases and claims stores saw walk-ins asking about FSD, offering no figures.
+
+## Financials
+- TSLA closed at $400.00 on November 27, per Bhakdi. The host of Investing Against the Grain says the stock has broken a downtrend line running since December 2025. He targets all-time highs by year-end and calls $500 "extremely realistic."
+- Bhakdi says the market has stopped rewarding earnings growth, so even 2,000 Cybercabs no longer guarantees his earlier $600 target.
+
+## Market & Competition
+- Herbert's China scorecard found none of ten widely shared Chinese humanoids passes the Carmack test. Unitree listed August 19 at about $9B and was worth about $42B last week. Its filing shows about 1.7B yuan 2025 revenue and about 5,500 humanoids shipped, with over 70% going to research and education.
+- XPeng pushed serial production of its Iron robot to January 2027 from a year-end 2026 target. At full capacity its line will produce one every 2.5 minutes. UBTECH cut its 2026 U1 delivery goal from 10,000 to 1,500–2,000 despite about 13,000 orders.
+- Seasonal setup per the Investing Against the Grain host: since 1951, December has closed higher every time October and November were both negative, averaging +3.8%. Michael Burry says he is temporarily almost entirely long.
+- Bhakdi says Nasdaq touched about 20% below its highs. He calls Micron the benchmark mispricing, with about $740B of projected three-year net earnings against a market cap of roughly $820B.
+
+## SpaceX — AI & Compute
+- Musk replied "You'll see" to a viral post on xAI's C/C++ rewrite of its Grok stack. Farzad notes no speed or cost figures are published, and Grok 4.8 is still in beta. SpaceX's developer docs, updated November 25, still recommend Grok 4.7.
+- At the November 18 summit, Musk said xAI rewrote its training, RL and inference stack over six to eight months, led by former Starlink and Starship software leads. He said SpaceX adds about half a gigawatt of AI compute per month, rising to over a gigawatt monthly next year. He put SpaceX's compute cost at around 60% of consensus.
+- Musk says the average rental price per GPU for SpaceX compute is rising, per Sawyer. The Investing Against the Grain host says spot prices for H200 and Blackwell-generation GPUs have fallen and expects critics to read that as weak demand. He argues small-cluster pricing is diverging from large coherent clusters.
+- Per an Aschenbrenner letter cited by Bhakdi, SpaceX leased Anthropic about 325,000 GPUs in May for $1.25B per month. The deal, cancellable on 90 days' notice, was repriced in October from about $30B to about $50B per gigawatt per year.
+- Terafab construction in Grimes County, Texas is visibly advancing, per Sawyer. Bhakdi shows a 444-acre Texas compute campus that went from dirt field to GPU and Megapack site in under 90 days. The Investing Against the Grain host cites $74B of planned campuses in Texas and Arizona.
+
+## SpaceX — Starlink
+- Starlink is offering early-access invites for the new Mini 2 to customers who sign up for the Residential Max plan, 50% off for six months through November 30, per Sawyer.
+
+## SpaceX — Corporate & Valuation
+- Tesla's shareholder meeting is December 3. The Investing Against the Grain host understands the special committees have finished and board members are negotiating merger share terms, with a decision expected by end of December. This is his understanding, not a confirmed report.
+- Bhakdi expects a 20–30% premium for Tesla shareholders, with 30% his main call. His valuation math is 13 GW leased at $50B per gigawatt per year, a $650B revenue run rate by end of 2027. He assumes about $300B earnings against a market cap he puts below $2T.
+
+## Energy
+- Tesla doubled its solar referral reward to $500 in Tesla Credits per qualifying referred install, through December 31, 2026.
+
+Notable quotes and data:
+- EMAG: about $0.5B revenue, about 450 job cuts announced a year ago, about 220 employees could move to Tesla.
+- Musk on staged demos: "The humanoid robot demonstrations you see are staged and programmed in advance. They are not real."
+- Musk on Grok software: "I would be very surprised if anyone had better training software than us at this point. Now we need to prove it by releasing models that are compelling."
+- Grok 4.7 API pricing: $2 per million input tokens, $6 per million output tokens.
+- Unitree: about 170x revenue at roughly $42B, about 60% gross margin.
+- Tesla shareholder meeting December 3. Jensen Huang Senate Banking hearing December 3 at 10:00 a.m. ET.
