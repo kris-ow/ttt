@@ -1,0 +1,466 @@
+Channel:     farzad-fm
+Title:       Google Built a Giant AI Machine That Reshapes Itself
+URL:         https://www.youtube.com/watch?v=d42FrImNEEQ
+Published:   2026-11-30 12:00 UTC
+Fetched:     2026-11-30 13:01 UTC
+
+────────────────────────────────────────────────────────────
+
+Google just did something with its AI
+chips it had never done before. On
+November 9th, 2026 its blog said this is
+the first time we have introduced four
+TPU systems in a single year. A TPU is
+Google's own chip built just for AI. So
+why is that a big deal? Because chips
+are slow to make. TPU V3 arrived in 2018
+and TPU V4 in 2020. Now it's four new
+systems in one year. Now how is Google
+moving this fast? A big part of it is
+the shape of thousands of these chips
+inside its data centers and how they're
+wired using light and tiny mirrors. Then
+there's Titans, a Google paper about an
+AI that writes new memories while you
+use it. By the end of this you'll
+understand the chip, the cube, the
+mirrors and the memory and how those
+pieces together let Google move this
+fast. So let's go back to 2013. Google
+ran the numbers on voice search where AI
+turns your speech into text. If people
+use it for just 3 minutes a day, Google
+would need to double its data centers.
+Think about that. 3 minutes of talking a
+day and twice the buildings. [music]
+That's why Google rushed to build its
+own chip. The team designed it, built it
+and had it running in Google's data
+centers in just 15 months for a brand
+new chip that's lightning fast [music]
+and it was easy to drop in. This card
+fits where a server normally holds a
+hard drive in the SATA disk slot so it
+went straight into servers Google
+already had. Those first TPUs went to
+work in 2015. The world heard about them
+in May 2016 when Google's CEO Sundar
+Pichai took the stage at Google I/O.
+&gt;&gt; For machine learning, the scale at which
+we need to do computing is incredible
+and so we have started building
+specialized custom hardware. We call
+these tensor processing units or TPUs.
+TPUs deliver an order of magnitude
+higher performance watt than all
+commercially available.
+&gt;&gt; So, how does one chip get that far
+ahead? Running AI is mostly one tiny
+step repeated an insane number of times.
+Multiply two numbers and add the result
+to a running total. Google's answer was
+a grid of 65,536
+tiny multipliers laid out 256 by 256
+like a checkerboard. Now, here's the
+catch. The math is cheap. Pulling
+numbers out of memory is what burns the
+power. Picture a bucket brigade at a
+fire. The water leaves the well once and
+gets [music] passed hand-to-hand down
+the line. The TPU does that with
+numbers. Each number leaves memory once
+and gets passed across the grid, and
+every multiplier it touches uses it.
+Engineers call this systolic, like a
+heartbeat, because the numbers pulse
+through in waves. [music] Control, the
+part of a chip that decides what to do
+next, is just 2% of the TPU, way less
+than on a regular processor. [music] So,
+it's almost all bucket brigade and
+almost no bosses. So, did it work? The
+TPU was 15 to 30 times faster at running
+AI than the GPU and CPU Google was using
+at the time, and it got 30 to 80 times
+more work out of every watt. But one
+chip was never the point. Training the
+biggest AI models takes thousands of
+chips acting like one machine. By 2020,
+Google's TPU v4 tied 4,096 of them into
+one supercomputer wired with light and
+mirrors. So, how do you wire 4,096 chips
+to act like one giant computer, and what
+happens when one breaks? That's where
+the shape comes in, and the shape is a
+cube.
+Quick thing before we open up that cube.
+I'm looking for great sponsors to
+partner with, brands that fit the kind
+of content I make. If that's you, reach
+out at farzad@mail.grokbot.com.
+So, back to the question. How do you get
+4,096 chips to act like one giant
+computer? Training a big AI model is way
+too much math for one chip, so the work
+gets split across thousands of them. And
+over and over during training, every
+chip has to share its results with the
+others before the next step can [music]
+start. Think about the bucket brigade
+again. Now there are thousands of lines
+and the buckets have to cross from line
+to line all the time. If one line is
+slow to pass its bucket over, every
+other line stands there waiting. So how
+the chips are wired to each other
+matters just as much as the chips
+themselves. [music]
+That's why every TPU since 2017 has had
+its own built-in router, basically a
+little traffic cop right on the chip
+with direct links to the chips next to
+it. Chips talk straight to their
+neighbors without a big switch sitting
+in the middle. Now here's the building
+block. A TPU V4 board holds four chips.
+Google puts 16 of those boards in one
+rack and that's 64 chips. Plain copper
+cables wire them into a cube with four
+chips along every edge. Picture a
+Rubik's cube just with four pieces along
+each side instead of three. So every
+chip holds hands with the chips around
+it up to six neighbors. But the chips on
+the outside of the cube have nobody on
+one side. They're stuck at the end of
+the line. So Google closes the loop. The
+chip on the far left edge gets a link to
+the chip on the far right edge and the
+same goes for top and bottom and front
+and back. Engineers call that shape a
+torus. Think of a donut. Walk around a
+donut and you never hit an end. You just
+come back to where you started. So in a
+torus, no chip is ever at the end of the
+line and closing the loop is worth a
+lot. Those wrap around links double how
+fast the chips can share their results
+compared to leaving the edges open. But
+here's the problem. A cube is only 64
+chips and Google wanted 4,096.
+That's 64 cubes spread across rows of
+racks. Wire all of them straight
+together and the wrap around links get
+really long. Back on TPU V3, some of
+those links were already too too for
+copper, so they had to be optical,
+sending the data as light. And an
+optical link costs more than 10 times as
+much as a copper one. And there's a
+bigger problem. With [music] TPU V3, the
+whole machine was one fixed piece. It
+wasn't usable until all 1,024 chips and
+every cable were installed and tested. A
+delay on any one part held up the entire
+supercomputer. So Google did something
+that sounds backwards. It stopped wiring
+the cubes straight to each other. Every
+cube plugs into a switch instead, and
+that switch is made of tiny mirrors. So
+how does a mirror connect two computers?
+Google calls this switch Palamar. It's
+an optical circuit switch, which is
+basically a box that takes in light from
+one fiber and aims it into another one.
+Inside are MEMS mirrors, tiny moving
+parts built right onto a chip. Each
+mirror tilts to bounce a beam of light
+from the fiber it came in on to the
+fiber you wanted to leave on, and it can
+switch to a new connection in
+milliseconds. Think of an old telephone
+switchboard where an operator pulls a
+cable and plugs your call into someone
+else's line. Google's own engineers
+describe the switch as a plugboard,
+except here the plugging is done by
+mirrors and nobody has to touch a cable.
+So every cube sends its outside links as
+light over fiber to these switches.
+Google uses 48 of them to wire all 64
+cubes into one machine. Now here's a
+detail that matters later. The light
+never gets turned back into electricity
+inside the switch. It goes in as light,
+bounces off a mirror, and comes out as
+light. So the mirror doesn't care how
+fast the data riding on that light is
+moving. Hold on to that one. We'll come
+back to it. So what does a mirror switch
+actually buy you? Start with breakdowns.
+Every four chips are run by a regular
+computer called a host. So one
+supercomputer has about 1,000 hosts.
+Without the mirrors, those hosts would
+have to almost never break for the big
+jobs to keep running. With them, the
+switch just routes around the broken
+host like a plugboard skipping a dead
+line. So now think about sharing the
+machine. Most jobs don't need all 4,096
+chips. Let's say a team wants 192 of
+them. With TPUv3, the scheduler had to
+find a block of idle chips all sitting
+right next to each other. With TPUv4, it
+just grabs three cubes from anywhere in
+the supercomputer and the mirrors wire
+them up like they're side by side. And
+the mirrors can even change the shape.
+Some jobs run faster on what Google
+calls a twisted torus [music]
+where some of the wrap around links get
+shifted over to a different spot like a
+donut with a twist in it. The switch
+rewires that without anyone touching a
+single cable. It also changed how fast
+Google could build. Remember, the TPUv3
+machine sat useless until every last
+chip was in. With the mirrors, each rack
+stands on its own. So every cube went to
+work as soon as its 64 chips and its
+cables were installed and tested. So
+what does all of that cost? The switches
+and the optics come to less than 5% of
+the whole system's cost and they use
+less than 3% of its power. That's a
+small price for a supercomputer you can
+rewire on the fly. And the results
+showed it. TPUv4 was about twice as fast
+as TPUv3 and it got almost three times
+more work out of every watt. Next to
+Nvidia's AY100 chip, a similar size
+TPUv4 system was 20 to 70% faster while
+using as little as about half the power.
+If you're enjoying this video so far and
+want to support the channel, the
+quickest thing you can do is clicking
+subscribe. It's completely free and goes
+a very long way. Thanks so much. Now
+remember that detail you were holding
+onto. The mirrors don't care how fast
+the light is. So once the cube and the
+switch work, the chip inside the cube
+can change and the shape around it stays
+the same. That's exactly what Google
+started doing again and again. So if the
+shape is the secret, what did Google
+build on top of it?
+It split the family in two because
+training an AI model and running it for
+millions of people are very different
+jobs. Training is like one gigantic fire
+that needs every brigade in town working
+together. Running the model, which
+engineers call inference, is more like
+millions of small fires all day long.
+Each one only needs a few lines, and it
+has to be cheap because it never stops.
+So in 2023, Google made TPU V5E for the
+cheap side, which it called its most
+cost-efficient TPU yet. Its pods hold
+256 chips wired as a flat grid with the
+edges wrapped around a 2D torus. Think
+of an old arcade game where you walk off
+the right side of the screen and pop
+back in on the left. And for the giant
+side, it made TPU V5P. One V5P pod holds
+8,960
+chips, more than double the 4,096 in TPU
+V4. And it uses the same recipe, cubes
+of 64 chips in a 3D torus joined by
+optical circuit switches. Google says
+V5P trains large language models almost
+three times faster than TPU V4. But the
+big jump came in 2025 with Ironwood,
+Google's seventh generation TPU, the
+first one Google designed specifically
+for inference. Each Ironwood chip
+carries 192 GB of its own high-speed
+memory, six times as much as the chip
+before it.
+&gt;&gt; It's the most powerful chip we have ever
+built and will enable the next frontier
+of AI models.
+[applause]
+Compared to our first publicly available
+TPU, Ironwood achieves 3,600 times
+better performance.
+&gt;&gt; And the full Ironwood Superpod ties
+9,216
+chips together. That's 144 of those same
+64-chip cubes [music] connected by
+optical circuit switches. If a cube or a
+link fails, Google says the switches
+bypass it and swap in a spare. It's the
+same shape and the same mirrors, just
+with way more chips. And that brings us
+back to where we started. In April 2026,
+Google introduced TPU 8T for training
+and TPU 8 I for reasoning. Then in
+November, it added TPU 8TX and TPU 8 I
+Max, which puts two 8 I chips on one
+package. That's the four TPU systems in
+a single year. So how do you ship four
+systems in one year when going from TPU
+V3 to V4 took two? Because the hard part
+is already built. From V4 to V5P to
+Ironwood, the big machines kept the same
+recipe. [music] Cubes of chips wrapped
+into a torus, wired together with
+mirrors. [music] A new chip drops into a
+shape Google already knows how to build
+and fix. So that's the machine. But
+Google also writes the AI models that
+run on it. And a Google research paper
+from the last day of 2024 called Titans
+[music] goes after one of the biggest
+weak spots in today's AI, which is
+memory. Most AI chatbots today run on a
+design called the Transformer. [music]
+It reads text in small pieces called
+tokens, and it compares every token in
+its window against every other one.
+That's what makes it so accurate, but
+it's also the catch because the work
+grows with the square of the length.
+Double the text and it's four times the
+work. So every model like that has a
+fixed window, and anything outside that
+window is out of reach. The Titans paper
+calls that window short-term memory.
+It's sharp, but it's small. [music] So
+Titans adds a second kind of memory, a
+long-term one. And here's the wild part.
+That memory is its own little neural
+network, and it keeps learning while
+you're using it. [music] Engineers call
+that learning at test time. The rest of
+the model stays fixed after training,
+[music] but this memory keeps writing
+new things into its own internal numbers
+on the job. So how does it decide what
+to keep? Surprise, [music]
+every time new text comes in, the memory
+checks how far off its own recall was.
+The more different the new text is from
+what it's seen before, the bigger the
+surprise and the harder it gets written
+in. Back to the Bucket Brigade, picture
+the line keeping a notebook and only
+writing down the buckets that look
+different from all the others. say
+you're reading a long mystery novel.
+Pages of the detective walking around
+town don't stick. Then the butler turns
+out to be the killer and that [music]
+sticks and you read the next few pages
+way more carefully too. And Titans
+copies that second part too. The paper
+calls it past surprise. [music]
+One big surprise keeps the memory paying
+attention for a while so it doesn't miss
+what comes right after the twist [music]
+and it can forget. A forgetting gate
+lets the memory clear out old stuff it
+doesn't need anymore so it doesn't fill
+up when the text runs into the millions
+of tokens. [music] So how far does it
+go? The paper says Titan scales past 2
+million tokens of context with better
+accuracy than the models it was tested
+against at finding a needle in a
+haystack, [music] one fact buried in a
+mountain of text. And on a harder test
+called Babylon, where the model has to
+reason across facts spread [music]
+through huge documents, Titans beat
+every model it was compared with, GPT-4
+included, while using way fewer [music]
+parameters. Now if you want the bigger
+picture of where AI that keeps learning
+takes jobs and the economy, that's what
+my book Abundance or Collapse is about.
+It's linked in the description. But a
+memory that learns on the job has a
+cost. Learning is the heavy math in AI.
+So how do you get a model to keep
+training itself while it's answering you
+without grinding to a halt? The Titans
+authors answer that in the paper and
+they name the hardware. They wrote that
+to fully take advantage of chips like
+TPUs and GPUs, we need to tensorize the
+process and use more mat muls. A mat mul
+is a matrix multiply, one big grid of
+numbers multiplied by another grid of
+numbers. That's exactly the math the
+very first TPU's grid of 65,536
+multipliers was built for, the Bucket
+Brigade from the start of the story. So
+the authors chop the text into chunks.
+Instead of updating the memory one token
+at a time, single file, they work out a
+whole chunk of updates at once using
+only big matrix multiplies and sums.
+[music] So the notebook gets written by
+the same bucket brigade that does
+everything else. And that's where the
+model and the hardware start to stack on
+top of each other. The memory turns into
+grid math. Grid math is what the chip
+does best, and the cube and the mirrors
+let Google point thousands of those
+chips at one job in whatever shape that
+job needs. So let's go back to the
+question from the start. How is Google
+moving this fast? [music] It starts with
+that 2013 problem. Google could double
+its data centers or build something
+[music] new. It built a chip that does
+almost nothing but grid math. Then it
+learned to snap those chips into cubes,
+[music]
+wrap the cubes into a torus, and wire
+them together with mirrors that route
+around broken parts [music] and carve
+out a slice for any job. So each new TPU
+doesn't start from zero. It drops into a
+shape that already works. That's a big
+part of how you go from one new system
+every couple of years to four in a
+single year. And on the model side,
+ideas like Titans take memory, one of
+AI's biggest limits, and turn it into
+the same grid math the chips were built
+for. [music] The chips make grid math
+cheap, and the models get reshaped into
+grid math. Each one makes the other more
+valuable. Now here's what to watch for.
+Watch how fast the TPU 8 machines go to
+work and how big their pods get. And
+watch for AI that remembers what you
+told it last week because that's the
+kind of memory Titans is going [music]
+after. YouTube has this new crazy
+algorithm where it knows exactly what
+video you would like to watch next based
+on AI and all of your viewing behavior.
+And the algorithm says that this video
+is the perfect video for you. It's
+different for everybody watching right
+now. Check this video out and I bet you
+might love it. Thank you so much for
+watching. I hope this video was
+informative and helpful, and we'll see
+you on the next one. Take it easy,
+everybody.
