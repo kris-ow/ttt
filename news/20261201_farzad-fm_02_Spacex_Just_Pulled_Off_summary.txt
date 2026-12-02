@@ -1,0 +1,38 @@
+Channel:     farzad-fm
+Title:       SpaceX Just Pulled Off a 60-Year Rocket First
+URL:         https://www.youtube.com/watch?v=LGXAx8D-PP0
+Published:   2026-12-01 19:49 UTC
+Summarized:  2026-12-02 19:01:54 UTC
+Model:       claude-sonnet-5-5 [cli]
+Cost:        $0.00000 (21397 in / 2966 out tokens, subscription)
+Relevance:   core — The video is a technical deep-dive into SpaceX's Raptor engine and its role in Starship's flight progress, including the Flight 15 ship tower catch.
+Topic:       spacex
+Categories:  SpaceX — Starship, SpaceX — Starlink
+────────────────────────────────────────────────────────────
+
+The video explains why SpaceX chose a full-flow staged combustion methane engine for Starship, walking through how the Raptor works and how it evolved from Raptor 1 to Raptor 3. It argues that the engine architecture, together with hardware simplification and extensive ground testing, underpins Starship's 2026 flight progress, culminating in the first tower catch of an orbital ship on Flight 15.
+
+## SpaceX — Starship
+1. **Flight 15 milestone:** Super Heavy launched Starship into orbit on November 13–14, 2026. The ship spent more than 22 hours in space, relit a Raptor for the return, and relit three Raptors after emerging from the clouds before being caught by the tower, which the video calls the first time an orbital craft was caught this way. Super Heavy's 33 engines produce about 18 million pounds of thrust, more than double the Saturn V.
+2. **Why full-flow staged combustion:** Open-cycle engines like Merlin are simple and reliable but waste propellant and limit chamber pressure. Raptor sends all fuel and oxygen through two separate preburners (fuel-rich and oxygen-rich) that spin separate turbopumps, so both propellants enter the main chamber as hot gas. Because the full mass flow drives the turbines, they run at a much lower temperature than in a conventional closed-cycle engine, reducing wear and supporting reuse. Keeping fuel and oxygen turbines separate also removes the dangerous shaft barrier seal. Elon Musk is quoted saying the architecture is the best that can be done and that you would have to invent new physics to do better. The concept dates to Glushko's RD-270 in the 1960s and a 2006 NASA/Air Force test facility, but it never flew.
+3. **Materials and fuel choice:** Oxygen-rich gas at about 12,000 psi turns almost any metal into a torch, so SpaceX developed the SX 500 superalloy, per Musk. Methane was chosen over kerosene (soot) and hydrogen (extreme cryogenic needs). Methane and oxygen have close boiling points, so Starship's tanks can share a common thin dome, and methane can be made on Mars via the Sabatier reaction.
+4. **Chamber pressure:** Raptor 2 operates at 300 bar, which Musk says is the highest of any operating rocket engine (the RD-180 is about 267 bar by his recollection). Higher pressure lets 33 engines fit under one booster. A Raptor 3 test article exceeded 5,000 psi, producing about 590,000 pounds of thrust in May 2023.
+5. **Raptor 1 to 3 simplification:** Raptor 1 made about 408,000 lbf at about 4,600 lb dry, roughly 8,000 lb installed with shielding. Raptor 2 made 507,000 lbf at about 3,600 lb dry. Raptor 3 has about 3,400 lb dry weight and under 3,800 lb installed, with internal 3D-printed passages and no need for a heat shield, per Musk. That cuts installed mass by more than half versus Raptor 1 and about a ton per engine versus Raptor 2. A May 12, 2026 SpaceX update said sensors now sit inside the thermal protection system, eliminating engine shrouds and the CO2 fire suppression system. The simplification followed leak-driven fires in the tail section on the April 20, 2023 first flight.
+6. **Production and testing:** Raptor production passed 600 units as of October 30, 2025. Super Heavy gets full 33-engine static fires, unlike the Soviet N-1, which was never tested as a full stage and failed on all four flights. SpaceX logged more than 260,000 seconds on Raptor 2 and 3. Some engines on Super Heavy moved from hydraulic to all-electric actuation.
+7. **2026 flight record and spec gap:** On Flight 12 (May 22, 2026) Raptor 3 flew and the vehicle compensated for a vacuum engine shutting down at liftoff. On Flight 14 (September 28, 2026) the ship reached orbit for the first time despite another early engine shutdown, deploying 26 Starlink satellites and performing a Raptor braking pulse. Raptor 3 was unveiled at 280 tons (about 617,000 lb) of thrust, but SpaceX estimated working thrust at 250 tons (about 551,000 lb) when V3 began flying in May 2026. The early shutdowns suggest hardware is still being refined in flight.
+8. **What's next:** Musk has said Raptor 4 should reach 300 tons (about 660,000 lb) at sea level at the same weight, taking booster thrust to nearly 22 million pounds. On November 16, 2026 he wrote that Starship V4 would be about 40% longer with nine engines rather than six, including three high-thrust vacuum Raptors.
+
+## SpaceX — Starlink
+1. **Flight 14 payload:** The orbital Flight 14 deployed 26 Starlink satellites, which is the video's only Starlink content.
+
+Notable quotes and data:
+- Super Heavy: 33 engines, about 18 million lbf thrust, more than double the Saturn V.
+- Musk: "you'd have to invent new physics to do anything better than that" (on full-flow staged combustion).
+- Raptor 2 chamber pressure: 300 bar, the highest among operating rocket engines per Musk.
+- Raptor 3 dry weight about 3,400 lb; installed under 3,800 lb.
+- Raptor production: over 600 units as of October 30, 2025.
+- Flight 14 (September 28, 2026): first orbital flight, 26 Starlink satellites deployed.
+- Flight 15 (November 13–14, 2026): ship spent more than 22 hours in orbit before the tower catch.
+- Raptor 3 thrust: 280 tons unveiled vs 250 tons working estimate at V3 debut.
+- Raptor 4 target: 300 tons at sea level; booster thrust near 22 million lbf.
+- Starship V4: about 40% longer, nine engines (per Musk, November 16, 2026).
