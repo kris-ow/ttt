@@ -1,0 +1,34 @@
+Channel:     farzad-fm
+Title:       Samsung's Texas AI Plan Breaks Every Rule
+URL:         https://www.youtube.com/watch?v=x26YmFPwkOE
+Published:   2026-12-02 12:00 UTC
+Summarized:  2026-12-03 09:07:48 UTC
+Model:       claude-sonnet-5-5 [cli]
+Cost:        $0.00000 (20704 in / 2089 out tokens, subscription)
+Relevance:   off-topic — The video covers a Samsung Heavy Industries floating AI data center project in Texas for an unnamed hyperscaler, with no discussion of Tesla or SpaceX and no direct implication for either company's thesis.
+Topic:       none
+Categories:  SpaceX — AI & Compute
+────────────────────────────────────────────────────────────
+
+The video examines a reported plan by Samsung Heavy Industries and Dallas developer Mustarian to build floating 50 megawatt AI data centers for a Texas river, explaining the hull, cooling, mooring and grid-connection engineering. It argues the concept is partly real but premature: no final order is signed, and the tenant, river and price are undisclosed. The core thesis is that moving compute onto water turns a land-and-permitting fight into a shipyard assembly line.
+
+## SpaceX — AI & Compute
+1. **Deal status is overstated online:** A Disclose TV post on X ran ahead of the Bloomberg report behind it. Samsung Heavy EVP Kim Kyung-hee said the company expects to win an order, not that one is signed. An engineering contract with Mustarian was signed on July 22, 2026, and basic design is nearly done for two 50 megawatt hulls aimed at an unnamed U.S. hyperscaler. The order still depends on a signed tenant, and Mustarian targets move-in for the first half of 2028.
+2. **Why go onto water:** Data Center Watch reported local opposition blocked or delayed at least 75 U.S. projects worth about $130 billion in Q1 2026. In Texas, Governor Greg Abbott ordered penalties on September 14, 2026 for sites skipping mandatory water surveys. Samsung Heavy says Korean yards can deliver a unit in as little as 12 months, roughly a year faster than a U.S. land build.
+3. **Scale of the compute:** The host estimates one 50 megawatt unit holds roughly 400 NVIDIA GB200 NVL72-class racks, each drawing around 120 kilowatts. Two barges would hold about 800 racks and nearly 60,000 Blackwell GPUs, and Mustarian targets future racks above 200 kilowatts. ERCOT's estimate of 200 to 250 homes per megawatt implies the pair could power over 20,000 Texas homes.
+4. **Shipyard construction and class approval:** The hull would be built at Samsung Heavy's Geoje yard, which previously built Shell's Prelude floating gas facility. On August 4, 2026, the American Bureau of Shipping announced a design review for the 50 megawatt hull under marine class rules, with early approval for a 200 megawatt version. The plan is to build and test the hull, cooling plant and electrical rooms in Korea, tow it over, then moor it and load the GPUs on site. The Panama Canal's width limit of about 168 feet may force a longer route.
+5. **Inland river and mooring:** Samsung Heavy chose an inland river to stay behind land and out of direct hurricane waves. The host describes steel mooring dolphins or spud piles in guide wells, which let the barge rise in floods and settle in droughts, with hinged shore links for power and fiber.
+6. **Two-loop river cooling:** Glycol-water coolant runs through cold plates on the GPUs into plate heat exchangers, while screened river water flows on the other side, so no river water touches the servers. The partners say the design uses zero drinking water and eliminates noisy chillers. Jensen Huang said in January 2026 that 45 °C coolant needs no chillers. A Hanbat National University professor, Cho Jin-kyun, said such cooling can cut cooling power by more than half and total electricity use by about 10%. Federal intake-screen rules and Texas return-water temperature caps (5°F on freshwater streams, 3°F on lakes, 1.5°F on tidal stretches in summer) remain permitting hurdles.
+7. **Grid hookup strategy:** ERCOT received 225 large-load requests in 2025 alone, and its preliminary 2032 forecast exceeds 360,000 megawatts. Senate Bill 6, signed June 20, 2025, covers sites of 75 megawatts or more, triggering a $100,000 study fee and giving ERCOT power to order backup generators on or cut load in emergencies. The partners target sites beside existing power plants to tap stranded capacity, using an on-shore substation and a hinged cable bridge.
+8. **Precedents and risks:** Nautilus commissioned a 6.5 megawatt floating data center in Stockton in 2021 and put the barge up for sale in 2024. Microsoft's Project Natick reported one-eighth the failure rate of land servers. China reportedly switched on a 24 megawatt underwater data center off Shanghai in May 2026, and Keppel, Hanwha Ocean and HD Hyundai are pursuing floating designs. No 100 megawatt floating facility has run commercially, and Kim noted the market is at a very early stage.
+
+Notable quotes and data:
+- Disclose TV post on X dated November 30, 2026, claiming Samsung Heavy would build the world's first large floating data center on an undisclosed Texas river.
+- Contract signed July 22, 2026; two 50 megawatt hulls; move-in targeted for the first half of 2028.
+- Units deliverable in as little as 12 months, about a year faster than a U.S. land build.
+- About 400 racks and nearly 60,000 Blackwell GPUs per 50 megawatt unit (host's estimate).
+- Jensen Huang: "With 45 degrees C, no water chillers are necessary for data centers."
+- ERCOT: 225 large-load requests in 2025; 2032 forecast above 360,000 MW versus a record peak of about 85,500 MW.
+- Nautilus's Stockton barge: 6.5 MW, about 4,500 gallons of river water per minute.
+- Project Natick: one-eighth the failure rate versus land.
+- Data Center Watch: at least 75 U.S. projects worth about $130 billion blocked or delayed in Q1 2026.

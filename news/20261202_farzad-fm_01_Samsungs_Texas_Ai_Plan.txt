@@ -1,0 +1,269 @@
+Channel:     farzad-fm
+Title:       Samsung's Texas AI Plan Breaks Every Rule
+URL:         https://www.youtube.com/watch?v=x26YmFPwkOE
+Published:   2026-12-02 12:00 UTC
+Fetched:     2026-12-03 09:07 UTC
+
+────────────────────────────────────────────────────────────
+
+Picture a steel hull the size of a ship sliding up a dark Texas river at night.
+Glowing white server hulls packed with tens of thousands of AI chips are floating right past the banks.
+On November 30th, 2026, a post on X by Disclose TV wrote,
+South Korean ship builder Samsung Heavy Industries is set to build the world's first large floating data center on an undisclosed river in Texas.
+Wait a second, how would you even build something like that?
+Because once you put 100 megawatts of AI chips on moving water, every normal data center rule breaks.
+By the end of this, you'll know how the hull, the river cooling loop, the flood mooring and the Texas grid hookup work, plus what's real versus hype.
+So start with an honest fact check, because that ex-post jumped ahead of the deal.
+In the Bloomberg report behind it, Samsung Heavy Executive Vice President Kim Kyung-hee did not say a final order is signed.
+He said the ship builder expects to win an order.
+But plenty of this is real.
+Samsung Heavy teamed up with Dallas developer Muestarian, signing an engineering contract on July 22nd, 2026 for moored 50 megawatt units.
+Basic design is nearly done for two 50 megawatt holes aimed at an unnamed U.S. high per scaler, meaning a giant cloud company.
+Still, the order waits on a signed tenant and the river, the site, the customer and the price are all undisclosed.
+Now, Samsung Heavy hasn't published its internal blueprints yet, so we won't invent a river or guest specs.
+Instead, we'll walk through how engineers actually build this using confirmed targets, marine rules, Texas water law and real floating data centers.
+So first, why put a supercomputer on a river at all?
+Because land builds in America are smashing into a wall, a massive wall.
+According to a data center watch report, local opposition blocked or delayed at least 75 U.S. projects worth about $130 billion in the first quarter of 2026 alone.
+And Texas is right in that fight.
+In rural Hood County, developers proposed eight sites across over 7,600 acres, with one asking for 95 million gallons of water just to fill up.
+On September 14th, 2026, Governor Greg Abbott ordered penalties for sites skipping mandatory water surveys after a Texas Tribune report showed as few as 28 percent responded.
+That's why water is a shortcut for speed.
+Samsung Heavy says South Korean shipyards can deliver a unit in as little as 12 months, roughly a year faster than a U.S. land build because crews prepped the Texas berth while the hull gets built overseas.
+Now, let me ask you a quick question before we open that hole.
+Once the barge ties up, what's harder, bringing 100 megawatts of power onto the boat or dumping 100 megawatts of heat back off it?
+Hold that guess, we'll come back to it.
+Quick thing before we crack open that hole.
+I'm looking for great sponsors to partner with, brands that fit the kind of content I make.
+If that's you, reach out at farzod at mail.grokbot.com.
+So before you design a hull, picture what actually lives inside it.
+Step through the interior of a modern hyperscale data center.
+And what is 50 megawatts of AI compute?
+ERCOT, the Texas grid operator, estimates one megawatt powers about 200 to 250 homes at summer peak.
+That means two floating barges pull enough juice for over 20,000 Texas homes.
+Now walk down an aisle of modern AI hardware, and you're looking at racks like the NVIDIA GB200 NVL72.
+Each cabinet packs 72 Blackwell GPUs with dozens of Grace CPUs, drawing around 120 kilowatts nonstop.
+Think of a standard portable space heater, which runs on 1,500 watts.
+One cabinet the size of a tall refrigerator burns as much power as 80 space heaters on full blast 24-7.
+So do the math for one 50 megawatt unit.
+You're cramming roughly 400 of those cabinets inside a single floating hull.
+Tie two barges side by side, and you've got around 800 racks and nearly 60,000 Blackwell GPUs humming over the water.
+And Mustarian's website targets future racks pushing past 200 kilowatts each.
+Now here's the problem with all that power.
+Almost every watt entering a GPU leaves as heat, and air fans can't cool 80 space heaters stuffed in one cabinet.
+That's why modern AI racks use direct liquid cooling.
+Copper cold plates bolted straight to the chips, wired into manifolds and pump cabinets called coolant distribution units.
+Now on land, where does a normal data center dump that heat?
+Usually into giant evaporative cooling towers that boil clean fresh water straight into the air.
+According to the Environmental and Energy Study Institute,
+one large land facility can drink up to 5 million gallons of water a day, about what a whole town uses.
+So to pack 400 liquid cooled AI racks onto water and deliver in a year, you build the data center like a ship.
+How do you construct a hull that big in South Korea and haul it across the Pacific?
+Because floating only beats land inside a factory built for giant steel hulls.
+That brings us to Samsung Heavy Industries Gojia Island shipyard in South Korea,
+an 800 acre complex turning out around 70 ships a year.
+Its largest dry dock stretches 2,100 feet long and 320 feet wide,
+spanned by giant orange Goliath cranes.
+And bolting a whole industrial plant onto steel is what this yard already does.
+Right at Gojia, Samsung Heavy built Shell's prelude floating natural gas facility,
+a 1,600 foot hull made with over 280,000 tons of steel that displaces more than five times a US aircraft carrier.
+Next to an open ocean gas plant, a 50 megawatt data center barge is a way simpler box.
+So crews weld steel blocks indoors, crane them into dry dock and stack multi-story server hulls onto the deck.
+Because it floats, city codes aren't enough.
+On August 4th, 2026, the American Bureau of Shipping announced in a press release a design review deal
+for Samsung Heavy's 50 megawatt hull under marine class rules, plus early approval for a 200 megawatt version.
+But once that hull floats out, it has to cross half the globe to Texas.
+Mustarian's website explains the order.
+Build and test the empty hull, cooling plant and electrical rooms in Korea, ship it over,
+lock in the mooring, and load the GPUs on site.
+And the Panama Canal's wider locks cap ship width around 168 feet,
+so anything wider takes the long ocean tow around South America or Africa.
+Now, once that barge enters the Gulf of America,
+why pull it up an inland Texas river instead of parking offshore?
+One word, hurricanes.
+In 2008, Hurricane Ike drove a 15 to 20 foot wall of storm surge onto the Texas coast.
+According to the Bloomberg report,
+Samsung Heavy picked an inland river specifically to stay behind land and out of direct hurricane waves.
+Except inland Texas rivers aren't calm either.
+During Hurricane Harvey in 2017,
+more than 60 inches of rain fell near Nederland, Texas,
+turning quiet channels into fast-moving floods.
+Even busy corridors like the Houston Ship Channel
+deal with shifting water levels and heavy barge traffic.
+So how do you lock a floating AI factory to a river that floods one year
+and drops in a drought the next?
+Because normal anchor ropes would snap the first time floodwater surges downstream.
+In river engineering, you hold a permanent barge with steel mooring dolphins,
+which are thick steel piles driven deep into the riverbed,
+or vertical steel spud piles sliding through guide wells built into the hull.
+Think of a shower curtain ring gliding up and down a pole.
+Those steel guides block sideways current and flood debris
+while letting the whole barge rise freely in a flood and settle down in a drought.
+Every shore link from the crew walkway to the power bridge rides on hinged joints
+so nothing rips loose when the river moves.
+Now remember that question you held onto earlier.
+What's harder, bringing 100 megawatts of power onto the boat
+or dumping 100 megawatts of heat back off it?
+Let's trace the heat first because cooling is the whole reason this machine floats
+and it obeys one strict rule.
+Dirty river water never touches a single server.
+If you're enjoying this video so far and want to support the channel,
+the quickest thing you can do is clicking subscribe.
+It's completely free and goes a very long way.
+Thanks so much.
+Picture the radiator under the hood of your car.
+Coolant flows past the hot engine,
+carries heat into thin metal fins,
+and dumps it into outside air without the wind ever entering the engine.
+A floating data center uses that exact two-loop trick.
+The AI chips are the engine,
+and the Texas River is the wind rushing past the radiator.
+So follow the heat right through the cutaway.
+Inside each rack, clean water mixed with glycol
+runs through copper cold plates bolted straight to the GPUs.
+That hot fluid flows out the rack manifold through a coolant distribution unit
+and straight into a gasketed plate heat exchanger,
+basically a tight accordion of corrugated stainless steel sheets.
+On one side of each thin steel sheet flows the warm sealed server coolant
+while screened river water pumped from the hull bottom flows on the other.
+Heat jumps straight across the metal,
+cooling the server loop while the river water returns downstream.
+Nothing mixes and nothing boils off, not a single drop.
+That's why Samsung Heavy and Moostarians stated in their joint press release
+that the design consumes zero drinking water and cuts out noisy chillers.
+Wait a second.
+Texas rivers get pretty warm in August.
+So how can warm river water possibly cool modern AI chips?
+Because liquid-cooled AI hardware doesn't actually need ice-cold water anymore.
+And that changes the entire cooling equation.
+On stage in January 2026, NVIDIA CEO Jensen Huang
+explained just how hot the cooling water inside modern AI supercomputers can run.
+And very importantly, the water that goes into it is the same temperature, 45 degrees C.
+With 45 degrees C, no water chillers are necessary for data centers.
+We're basically cooling this supercomputer with hot water.
+It is so incredibly efficient.
+Think about what you just heard.
+That's over 110 degrees Fahrenheit.
+So even a Texas river baking in August stays way cooler than the chips need,
+letting you ditch giant mechanical chillers.
+According to the Bloomberg report,
+Hanbatt National University professor Cho Jin-kyun said
+water cooling like this can cut cooling power by more than half,
+trimming total electricity use by about 10%.
+But dumping 100 megawatts of waste heat into a public river
+is where Professor Cho raised a real warning.
+Federal Clean Water Act rules require fine intake screens
+to keep fish and larvae out of the pumps.
+And Texas rules cap how much warmer your return water can make the river,
+five degrees Fahrenheit on a freshwater stream or three degrees on a lake.
+On tidal river stretches in summer,
+that cap tightens to just 1.5 degrees Fahrenheit.
+So to keep that temperature rise tiny,
+you pump huge volumes of river water slowly across wide heat exchangers
+and clear, real environmental permits.
+Still, cooling is only half the umbilical cord
+keeping this floating machine alive.
+How do you plug 100 megawatts of power and fiber into a floating steel hull
+without waiting five years in the Texas grid queue?
+Because right now getting power in Texas is tougher than building the hull.
+ERCOT built its large load queue for roughly 50 projects,
+yet in 2025 alone it got hit with 225 new requests.
+By April 2026, a Texas Tribune report noted,
+ERCOT's preliminary 2032 demand forecast soared past 360,000 megawatts
+over four times Texas's all-time peak record of about 85,500 megawatts.
+And Texas lawmakers put teeth on giant hookups.
+On June 20th, 2025, Governor Abbott signed Senate Bill 6 into law,
+setting strict rules for any site drawing 75 megawatts or more.
+Two 50 megawatt barges hit 100 megawatts, triggering a $100,000 study fee
+and giving ERCOT power to order backup generators on
+or cut load during grid emergencies.
+So how do Samsung Heavy and Moosterion try to cut years off that line?
+Look at where Legacy, Texas power plants already sit.
+Old coal and natural gas plants were built along rivers decades ago
+because steam turbines needed cooling water too.
+So high voltage power lines and substation gear already wait right on the riverbank.
+In their joint press release, Moosterion and Samsung Heavy
+say they target sites next to existing power plants to tap stranded capacity.
+Physically, you put a compact substation on shore to step voltage down,
+then carry armored power cables and dual redundant fiber lines
+across a hinged cable bridge onto the deck.
+With backup power ready if a shore link ever gets clipped.
+If you want the bigger picture of where this massive AI build out takes power, jobs, and the economy,
+the book Abundance or Collapse breaks it down.
+It's linked in the description.
+Now that answers our earlier guess.
+Grid queues and river heat permits are both tough bottlenecks
+and parking beside an existing river power plant hits both at once.
+So has anyone actually built a floating or underwater data center in the real world
+and what happened when they turned it on?
+Turns out the real world test run already floated in California
+and it links straight to this Texas deal.
+On April 21st, 2021, Nautilus Data Technologies commission
+the first commercial floating data center in the United States
+built on a refurbished 1969 steel deck barge moored at the port of Stockton.
+That 230 foot barge carried a 700 ton steel data hall.
+It pumped roughly 4,500 gallons of river water a minute
+through closed loop heat exchangers to cool 6.5 megawatts of servers
+with zero water consumed.
+And one of Mustarian's co-founders was an early senior engineer on that Stockton team.
+Nautilus CEO James Canaughton explained why pairing natural water cooling
+with a floating hall changes where you can build.
+And so the core advantage to what we do is the natural water cooling
+compared to chilled air systems.
+And then the floating version of this provides some additional flexibility advantages.
+So what's important really from a maritime sector perspective
+is that we can be floating beside the land
+or it can be on the land beside the water.
+So the cooling physics worked while the business scale proved way tougher.
+Stockton was 6.5 megawatts tiny next to modern AI clusters.
+And in 2024, Nautilus put that barge up for sale
+as it pivoted to selling cooling systems on land.
+Jumping to 50 megawatts per hall means scaling the whole machine up nearly eight times.
+And Nautilus wasn't the only big water test.
+In 2018, Microsoft's project Natick sank a sealed steel cylinder
+holding 864 servers 117 feet down off Scotland's Orkney Islands
+for a two year ocean deployment.
+When crews hauled that barnacle cover tube back up in 2020,
+project Natick led Ben Cutler shared a reliability result nobody saw coming.
+And so we had this theory that if we're in a really stable environment,
+we're in this cylinder, we've taken all the oxygen out,
+we've controlled the humidity.
+No one's walking around, there's nobody bumping things
+or causing any additional failures that we'd see better reliability.
+And so far as we've been monitoring this
+and the data center that we have on land
+that are using the same components,
+we see one eighth the failure rate in the ocean data center than we do on land.
+One eighth the failure rate on the seabed is wild.
+Still, you can't swap a dead GPU 117 feet under water,
+so floating barges keep crews above the surface.
+Remember Google's mysterious barges in 2013?
+People guessed data centers until Google admitted they were planned showrooms.
+But today, the waterborne race is real.
+In May, 2026, the Guardian reported China turned on a 24 megawatt underwater data center off Shanghai,
+powered by offshore wind.
+Singapore's Kepel started building a floating data center in 2026,
+while Korean rivals Hanwha Ocean and HD Hyundai are developing floating designs too.
+So what could still stop this Texas project before steel gets cut?
+First, Mustarian still needs a signed lease with that unnamed US hyperscaler.
+Second, federal intake screens and Texas summer thermal permits take real review.
+And the calendar leaves almost zero cushion.
+Mustarian's website targets move-in for the first half of 2028,
+and nobody has proved 100 megawatt floating economics in commercial operation yet.
+Even Samsung heavy executive Kim Kyung-hee noted in the Bloomberg report
+that the market is still in its very early stages,
+and nobody knows how big it will grow.
+Yet step back and see what shifts if this works.
+Right now, building an AI campus on land means fighting for years over rural acreage,
+zoning, local water, and scarce electricians.
+If Korean shipyards stamp out standardized 50 megawatt data centers in dry dock
+and tow them to river power plants,
+you turn a real estate fight into a factory assembly line.
+You float the compute straight to wherever the electricity already lives.
+Now here's what to watch for next.
+Watch whether Mustarian announces a signed hyperscaler tenant
+because that signature turns a blueprint into a real shipyard order.
+And watch Texas river permits and ERCOT filings
+because if two holes packed with tens of thousands of AI chips
+really slide up a dark Texas river by 2028,
+it will be the first time a shipyard ever delivered an AI data center.
