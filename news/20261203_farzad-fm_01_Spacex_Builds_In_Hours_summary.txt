@@ -1,0 +1,36 @@
+Channel:     farzad-fm
+Title:       SpaceX Builds in Hours What Used to Take a Year
+URL:         https://www.youtube.com/watch?v=_L6ZKnsnMx4
+Published:   2026-12-03 12:00 UTC
+Summarized:  2026-12-03 13:07:23 UTC
+Model:       claude-sonnet-5-5 [cli]
+Cost:        $0.00000 (20187 in / 4419 out tokens, subscription)
+Relevance:   core — The video is a detailed look at SpaceX's Starlink satellite and terminal manufacturing economics, built around its S-1 and quarterly filings, which bear directly on the SpaceX thesis.
+Topic:       spacex
+Categories:  SpaceX — Starlink, SpaceX — Starship
+────────────────────────────────────────────────────────────
+
+The video walks through how SpaceX built a car-style production line for Starlink satellites in Redmond, Washington (about 70 per week) and a terminal plant in Bastrop, Texas (about 200,000 dishes per week). Its argument is that low-Earth-orbit broadband only works economically if satellites are mass-manufactured, because the constellation must be replaced every few years. It closes with competitors copying the playbook and the collision-avoidance and attrition risks of a crowded sky.
+
+## SpaceX — Starlink
+1. **Redmond production rate:** SpaceX's May 2026 S-1 says Redmond averaged about 70 satellites per week from December 2025 to April 2026 (roughly 10 a day, about 3,600 a year). The host contrasts this with Airbus's figure of 12 to 18 months to build one traditional satellite. Redmond reached 700,000+ square feet after a Woodinville campus was added in 2025, and more than 3,000 V2 Mini-class satellites launched that year. It started with its first 60 flat-panel satellites in May 2019, and SpaceX told the FCC in July 2020 it was building 120 a month.
+2. **The replacement treadmill:** The S-1 estimates a five-year useful life for broadband satellites and three years for first-generation mobile units. The host cites over 11,000 working Starlinks on December 1, 2026 and says holding that fleet flat takes more than 2,000 new satellites a year. He argues hand-built spacecraft would bankrupt a constellation, citing a Gwynne Shotwell remark that deployment would cost about $10 billion or more.
+3. **Design for manufacturing:** The flat-sat design stacks satellites like trays in a Falcon 9 fairing, with no dispenser frame. A V2 Mini weighs about 1,760 pounds, versus roughly 500 pounds for 2019 satellites. It has 100-foot solar wings spanning about 1,250 sq ft, phased-array antennas, an argon thruster and three laser links. SpaceX's 2025 report counts over 24,000 lasers in orbit, and PCMag reported links of up to 200 Gbps. Redmond makes bus structures, phased arrays, propulsion, solar arrays, lasers and circuit boards in-house. The host says SpaceX does not publish station layout, yields or per-satellite cost, so his explanation of the line's speed (automated parallel testing, modular assembly) is inferred from industry practice.
+4. **Dish economics and Bastrop:** The terminal, not the satellite, was the cash drain. Per Business Insider in 2021, each terminal cost SpaceX about $3,000 against a $499 customer price, and Elon Musk said at Mobile World Congress 2021 that it cost more than a thousand dollars. SpaceX built a Bastrop plant (opened 2023 at 700,000 sq ft, 1 million kits in its first 10 months), and by September 2023 it stopped subsidizing terminals, with costs under $600. A 2025 expansion added 1 million sq ft and over 1,300 jobs and insourced board fabrication, assembly, injection molding and die casting. Output reached 15,000 dishes a day in March 2025 and about 200,000 terminals a week by the S-1, with kit costs down about 59% since 2022. SpaceX plans to more than double Bastrop again in 2026, adding solar cells and orbital AI compute satellites.
+5. **Scale and new markets:** SpaceX has launched over 13,000 Starlinks, with nearly 2,000 already down, mostly planned disposals plus early de-orbits and failures. Its October 22, 2026 filing puts consumer subscribers at nearly 14 million. Connectivity revenue was past $11 billion in 2025 and nearly $13 billion in the first nine months of 2026. Direct-to-cell has about 650 satellites with carriers like T-Mobile, covering over 500,000 sq miles of US dead zones and reaching over 7 million monthly phones. SpaceX agreed to buy EchoStar spectrum for nearly $20 billion. The S-1 flags hybrid orbital AI compute satellites planned for Bastrop, potentially deploying by 2028 at the earliest.
+6. **Competitors:** The Airbus/OneWeb line in Florida built over 600 first-generation satellites at a peak of two a day, and OneWeb has about 650 working. Amazon Leo (formerly Project Kuiper) opened a Kirkland factory in April 2024 targeting up to five satellites a day. Amazon announced over 1,000 satellites built on October 8, 2026, with over 400 working by December.
+7. **Orbital risks:** A February 2022 solar storm destroyed up to 40 of 49 newly launched satellites. Per a July 2026 Space.com report on an FCC filing, Starlinks made over 207,000 collision-avoidance maneuvers in six months, pushing the yearly total past 355,000, about 1,000 a day. The host calls this almost once a week per satellite, but 355,000 maneuvers across 11,000+ working satellites works out to roughly one every 11 days each. SpaceX reports zero losses from failed maneuvers and designs V2 Mini to burn up over open ocean.
+
+## SpaceX — Starship
+1. **V3 satellites on Starship:** The S-1 says vertical integration cut satellite cost per gigabit of downlink about 3x from V1 to V2 Mini, with a target of 9x by V3. Each V3 targets more than one terabit per second of downlink. Per Jonathan McDowell's tracker, 72 V3 satellites had launched across three Starship flights by December 1, 2026. An early mission lost 20, and the host says 51 are working. The original V2 was designed for Starship, and the V2 Mini was an interim design that fits on Falcon 9.
+
+Notable quotes and data:
+- Redmond averaged about 70 satellites a week from December 2025 to April 2026 (S-1).
+- Traditional satellite build time is 12 to 18 months per spacecraft (Airbus).
+- Over 11,000 working Starlinks in orbit as of December 1, 2026, which implies more than 2,000 replacements a year on a five-year life.
+- Bastrop output is about 200,000 terminals a week, and kit costs are down about 59% since 2022.
+- Terminal cost was about $3,000 against a $499 customer price in 2021 (Business Insider, citing Gwynne Shotwell).
+- Musk, 2021: "selling terminals for half price is not super compelling at scale."
+- Consumer subscribers are nearly 14 million, and connectivity revenue was past $11 billion in 2025.
+- Starlinks made over 355,000 collision-avoidance maneuvers in a year, about 1,000 a day.
+- 72 V3 satellites have launched on Starship, with a target of more than 1 Tbps downlink each.
