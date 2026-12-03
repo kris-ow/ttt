@@ -1,0 +1,604 @@
+Channel:     electrified
+Title:       Former Tesla Exec: Next Phase of Robotaxi / SpaceX & Nvidia Announce Kyber Galaxy ⚡️
+URL:         https://www.youtube.com/watch?v=zzF5DkrO2WE
+Published:   2026-12-02 00:14 UTC
+Fetched:     2026-12-03 04:05 UTC
+
+────────────────────────────────────────────────────────────
+
+Welcome back to Electrified. It's your
+host, Dylan Lumis. Quick shout out to my
+newest patrons, Dan S and John H. Thank
+you guys for choosing to support the
+channel. In a new press release today,
+Nvidia announced a new space compute
+platform in partnership with SpaceX.
+They're calling it the Nvidia Kyber
+Galaxy infrastructure. Nvidia and SpaceX
+are bringing together their expertise in
+accelerated computing and space
+engineering to co-design Kyber Galaxy
+for the next frontier of computing.
+Kyber Galaxy brings Nvidia's Vera Rubin
+NVL72 rack compute into a spacequalified
+dense compact design. Each one connects
+72 Nvidia Rubin GPUs and 36 Nvidia Vera
+CPUs as one accelerated system with
+Nvidia Nvlink interconnect technology.
+Kyber Galaxy combines radiation
+tolerance single event upset recovery
+and low out gas materials in a compact
+cableless design. It delivers the same
+compute density of its terrestrial
+counterpart in onethird the size. And
+importantly, Nvidia said it's also
+expanding the CUDA software ecosystem
+from Earth to orbit, giving developers
+across the space industry familiar
+software and tools to build orbital
+compute applications. As Elon said on
+this partnership, by co-designing Kyber
+Galaxy with Nvidia, we're bringing
+together the world's most advanced
+spacecraft engineering and accelerated
+computing to lay the foundation for
+space-based compute at massive scale.
+Elon shared the news saying,
+"Performance is significantly higher
+than a standard Vera Rubin rack. How
+much higher? You will see." Do you
+remember how last year Elon said, and
+I'm paraphrasing here, but if you don't
+believe that Tesla would solve autonomy,
+then you really shouldn't be invested in
+Tesla stock? Well, I think it's a
+similar situation for orbital compute
+and SpaceX. I can tell not very many
+people actually seem to care about news
+like this. And maybe it's just too far
+into the future before we hit scale, and
+I totally understand that. But it's
+going to be crucial to understand this
+space. I guess pun intended to
+continually understand SpaceX's modes.
+And remember, we still have a lot of air
+quote smart people saying that this will
+never happen. To whom I, like Elon,
+would say you'll see. Today, Nvidia gave
+a brief talk on this Kyber Galaxy. And
+what you're looking at on screen right
+now is an NVL72 rack. And watch how it
+compares to one of these Kyber Galaxy
+units.
+This is Nvidia's Kyber Galaxy. A full
+Vera Rubin NVL72 entirely engineered for
+orbital computing. The engineers, this
+actually is the compute board for the
+Kyber Galaxy platform. As you can see,
+we completely redesigned the the the
+compute tray itself. We put every single
+piece of silicon. We packed it in
+together, including we completely
+redesigned the power of distribution and
+that's why we call it Kyber. It's a it's
+a new technology stack that made it all
+possible. It's also amazingly beautiful
+and incredibly capable of platform. This
+is one of 18 trays that's inside of the
+Kyber Galaxy orbital computing platform
+and it it's just one part of how we
+redesigned the entire stack. It's using
+actually a new cableless compact design.
+Um we've eliminated the cable
+cartridges. The back of fair ribbon, the
+rack itself would have four cable
+cartridges. They're very heavy. They
+have 5,200 wires in them. And each one
+of them takes two, it's a twoerson heavy
+lift. Kyber actually uses a new PCB
+midplane. It puts all the same ambulink
+connections on a single PCB board
+instead of a cable cartridge that you
+can carry under your arm. It has fully
+space qualified materials. They're
+radiation tolerant. We've added new
+software resilency capabilities. We've
+you we've actually have conformal
+coatings that are that are appropriate
+and and the right ones for space and
+orbital computing and of course to have
+low gassing materials. We have to make
+sure that these things can operate and
+in a space and vacuum environment. And
+the best part about it that this will be
+launching next year in 2027.
+&gt;&gt; So to start these Kyber Galaxy units
+will be paired with SpaceX's Star Mind
+A1 satellite. They'll be loaded into
+Starship and then hopefully sent into
+orbit as soon as next year. Now, yes,
+Nvidia has said this is a reference
+platform, this Kyber Galaxy that other
+companies will also be able to use. And
+why would SpaceX be okay with this?
+Well, think about it. Any of the
+competition would also need the power
+and the cooling, aka the satellite
+itself, in addition to the spacecraft
+and the launch capability. And as we
+know, outside of SpaceX, there's not an
+abundance of any of that out there. And
+remember, it's a reference architecture.
+So any of SpaceX's competition that uses
+the Kyber Galaxy platform, they might
+want to optimize it for their
+satellites. And like I said, SpaceX
+knows these other companies will have to
+figure out their own form of
+communications and they'll have to do
+their own regulatory approvals, not just
+for the satellites, but for their own
+launch cadence. And so, as I've been
+saying, zooming out, the primary
+limiting factor is still mass to orbit,
+which yes, even SpaceX still needs to
+solve. And for SpaceX to power one of
+these Kyber Galaxy units, they would
+need roughly three tennis courts worth
+of solar panels for the energy and about
+one tennis court worth of radiators to
+dissipate the heat. And a phrase we're
+all seeing more and more, Ian from
+Nvidia during that presentation said,
+"An orbital data center is effectively
+taking photons in through the solar
+panels and then ultimately its photons
+out through the radiator." Sound
+familiar? SpaceX said the most
+economically compelling place to put
+compute will be space. And to briefly
+explain that single event upset in
+space, we have these fastm moving
+charged particles that can hit these
+chips directly. And when one of those
+strikes a memory cell or a logic
+circuit, it can flip a stored bit from 0
+to one. That is what's called a single
+event upset. So, the Kyber Galaxy system
+is designed to detect those flips and
+recover them rather than crash or give a
+wrong answer. Now, look, the little bit
+of information we've been given about
+Kyber Galaxy does seem like some pretty
+incredible engineering. However, we
+still have serious questions about the
+economics of this whole design. So,
+still an open question as to how long
+it's going to take these orbital data
+centers to be more coste effective than
+those on the ground. And you may have
+seen the news recently that some lenders
+are now hesitant to lend to companies
+that are planning to use that money for
+orbital data centers. The main reason
+being that hardware could not be
+repossessed after a default. But no
+worries, I have plenty of deep dives in
+the works for this project I'm working
+on hopefully that I can talk about
+toward the end of this year. And
+importantly, Elon shared this clip from
+Gavin Baker saying accurate. I will just
+say having spent a lot of time at
+Starbase, the SpaceX engineers, you
+know, all of these experts online are
+very skeptical about orbital compute and
+oh the cooling and oh this um and you
+know to the SpaceX engineers they have
+solved those problems. They're operating
+11,000 satellites today. Um Starling V3
+actually consumes a significant we'll
+call it maybe 10 to 15% the power of
+like an orbital compute satellite. It
+has to be cooled. um the compute isn't
+as densely packed but you can do things
+different things in space. They res
+regard the design of the orbital compute
+satellite that in their mind I think
+they've figured that out. What they're
+actually stressed about is Starship and
+um reusability.
+&gt;&gt; A few more SpaceX notes as we work back
+into the swing of things today. Elon did
+say Google has expressed interest in
+renting more compute from SpaceX. But
+most importantly, Elon said the rental
+price for large coherent blocks of
+compute configured for high bandwidth
+training is increasing, sometimes very
+significantly, but the price for small
+amounts of compute below around 5,000
+GPUs is decreasing. Overall, the average
+rental price per GPU for SpaceX compute
+is rising. So, as I hinted at last week,
+a lot of those rumors were best left
+completely overlooked. There was news
+yesterday SpaceX was looking to bring
+about 4.3 gawatts of on-site power using
+Bloom Energy's fuel cells at Starbase.
+But more importantly, Elon replied to
+that saying total power generation for
+Starbase compute probably reaches 8 to
+10 gawatt. For some context, there are
+some other entities we will call them
+that have on the order of 10 gawatt of
+power generation capacity installed.
+Those being North Korea, Syria, how
+about New Zealand? So yes, we are
+talking country level power generation.
+And this will all be at Starbase
+primarily for AI compute. And good to
+know that Bloom's fuel cells do generate
+electricity from NAT gas through an
+electrochemical process rather than via
+combustion, which of course means lower
+air emissions, a lot less noise, and
+much less water use compared to
+traditional gas turbines. And as the
+reporting said, Bloom's fuel cells
+should be used for about half of the
+power capacity at Starbase. And
+important to note based on some
+regulatory filings, there seems to be a
+dichotomy of sorts forming for the
+Starbase project. On one hand, we have
+terrestrial compute and how SpaceX
+powers those data centers. And now, on
+the other hand, we have SpaceX's orbital
+compute with Star Mind, and they might
+be looking to power a separate facility
+to train AI models specifically for Star
+Mind. So, these fuel cells from Bloom
+Energy aren't going to completely
+replace these traditional natural gas
+turbines that SpaceX will still be
+using, but they'll be complimentary to
+them. And perhaps the fuel cells will be
+focused on the Star Mind compute side of
+the project. And check it out, direct
+from a Bloom Energy blog post. Bloom
+fuel cells generate continuous 800vt DC
+power natively. And hopefully you've
+been able to catch every video I've been
+uploading because I recently talked
+about the new data center architecture
+that will be based on 800vt DC natively.
+And in short, at scale, not having to
+convert electricity from AC to DC,
+oftent times numerous times and not
+needing the hardware and software
+required can save companies billions of
+dollars. And of course, it just makes
+the whole process that much more
+efficient. So, look, I know this stuff
+isn't nearly as exciting and tangible as
+robo taxis, but I'm telling you, this is
+the game going forward, especially for
+SpaceX. As we know, what's the main
+bottleneck right now? Power. So, where
+is the game being played and the moves
+being made on the power front? And one
+last quick one, Elon did say we cannot
+scale a negative gross margin business.
+Talking about Grockbot, he said that's
+just impossible. So, yes, it does sound
+like we will be getting some higher
+usage tiers for Grockbot, but the main
+reason I'm sharing this is as a reminder
+and an encouragement to do what you can
+to token max if you're in that game.
+Because the ROI people like you and I
+are getting right now by using Grockbot
+is not going to stay that good forever.
+As I explained in the past, if you spend
+$200 on a Grockbot Ultra plan and you
+max it out, you're likely getting
+thousands of dollars of actual token
+usage, but that model is not sustainable
+for companies like SpaceX. So, enjoy it
+while you can. The merger chatter is
+heating up. We're still not getting any
+real reporting on the matter in my
+opinion. We might get an announcement
+before the end of the year. Who knows?
+Maybe they announced something at the
+shareholder meeting this week. I would
+say that's doubtful, but I wanted to
+clarify. It sounds like people think
+Tesla and SpaceX boards are the one that
+are negotiating this deal, but that is
+not the case. Both companies have
+created these special committees. So,
+it's only specific board members,
+meaning a majority of board members from
+both Tesla and SpaceX have effectively
+recused themselves from the
+negotiations. At Tesla, it's only Robin
+Denm, Kathleen Wilson Thompson, and Jack
+Hartung. And on the SpaceX side, it's
+only Rolof Botha and Randy Glin. And
+part of the reasons the companies did
+this is because they need to be
+independent. We remember the headaches
+that Tesla had to go through in Delaware
+because cosplaying Judge McCormick said
+that Tesla's board was not independent.
+So all of these people with personal
+close ties to Elon, they just can't be
+involved. But here's the thing. When you
+actually think about things like this
+from first principles, it becomes a bit
+ridiculous. For example, they took Ira
+Aaron Price off the negotiations because
+he's on both boards. But wouldn't you
+want somebody who has vested interests
+in both companies to be part of the
+negotiations? Someone that has vested
+interests in both companies would
+seemingly be more likely to argue what's
+in the best interest of shareholders at
+both companies. But I digress. Just had
+to clear that up. And when it comes to
+the premium, there is so much chatter
+around this right now. The one thing I
+want to say before this deal is even
+announced, just do not lose sight of the
+forest for the trees. I think everybody
+is hanging on the premium and the share
+conversion. And I understand it's
+important. However, the real and only
+question you should be asking yourself
+when it comes to voting is long-term,
+will these companies be better off
+together or separate? So my point, even
+if SpaceX's offer for Tesla isn't as
+strong as you would want it to be, over
+the long term, the potential synergies
+between these two companies working
+together, those are likely to dwarf even
+the best offer SpaceX could make. But of
+course, as I said, we will dive in much
+further when we get an actual offer.
+Shifting to Tesla, said, "I love how V15
+saw someone pulling out of a spot and
+then grabbed it as soon as they were
+out." to which Phil Dwan from Tesla
+said, "More parking improvements coming
+in the next release." Checking the
+Teslaomy tracker, we now have 1,17 cyber
+cabs registered in Texas. And we're up
+to 1,841
+vehicles in Texas total. And listen,
+nothing personal, but I want you all to
+think long and hard about everybody this
+year that has said Tesla's going to have
+10,000, 20,000, 30,000 robo taxis by the
+end of 2026. There have been many
+prominent voices saying that would be
+the case. And yes, of course, we're all
+human. We will all get things wrong all
+the time, especially things like
+impossible predictions like this. Just
+be careful about who you listen to,
+especially when it comes setting your
+own expectations. Elon said, "The
+ability to point at a spot on the screen
+in reality view and have the car go
+there is coming out in a point release
+in a week or two." I'm going to read you
+a comment from James Dma about if Tesla
+still has a lead when it comes to FSD.
+So, if you don't want to take it from
+me, you can take it from him. He said,
+"I do not expect FSD to be rapidly
+commoditized by new AI. Tesla has at a
+minimum a multi-year lead on the only
+approach that can ramp quickly. To take
+market share, a competitor needs to grow
+faster than Roboaxi, and the longer they
+take to start, the faster they have to
+be." Tesla was able to overtake Whimo's
+10-year lead in a year by growing 10
+times faster. But it's not possible for
+a competitor to grow 10 times faster
+than Cyber Cap can ramp. Probably not
+even two times. So, I don't expect
+anyone to close the gap. There will be
+competition in places that Tesla is
+blocked, but where it's allowed, Tesla
+is on track to dominate. Cyber Cab with
+its production method and its factory
+are not incidental to robo taxi. Tesla
+saw the AI tsunami coming and part of
+the response was this ultra fast to ramp
+ultra- lowcost platform. It makes ramp
+speed at low operational cost the
+critical factor and in that respect
+cyber cab has no pier and none will soon
+be forthcoming because the gap is huge.
+Also Tesla is not standing still. They
+can use new AI as well or better than
+almost anyone. So that gap is not going
+to close either. And Martin Viea, former
+Tesla exec, his new company, Physical AI
+Data, just put out this article. And the
+short of it, robo taxi deployment may be
+increasingly constrained by a shortage
+of depots for charging, cleaning,
+servicing, and secure parking. The next
+bottleneck to mass deployment will be,
+in our view, the buildout of robo taxi
+depots. And we've talked about this on
+the channel this year. Tesla does not
+want thousands of cyber cabs clogging up
+public supercharger sites. Nor do they
+want thousands of cyber cabs at Tesla
+service centers backing up things for
+normal customers. And so just don't
+forget part of the reason Tesla's
+rollout of robo taxi has been seemingly
+painfully slow is because of this
+required infrastructure buildout. SpaceX
+was hosting a live stream today of
+Gromus playing the new season of Diablo.
+And Grotimus is of course a combination
+of Grock and digital Optimus. Ashoke
+shared that saying Grotimus uses the
+same techniques as Tesla self-driving
+and Optimus to control a computer end to
+end. It takes in streaming video input
+and produces mouse and keyboard actions
+just like a person. And many of you will
+know this year I have been shouting into
+the abyss seemingly about the importance
+of digital optimus. A few months ago, I
+did a whole video breaking it down in
+depth. And I think it was one of my
+worst performing videos around that
+time. And in that video, I took around
+20 minutes trying to explain how Digital
+Optimus was going to be very different
+than something like Grockbot. But the
+short of it, Grockbot is not taking
+photons in and outputting controls.
+There are a bunch of other steps in
+between. And guys, yes, gaming is going
+to be used to train this model for
+Grotimus, but it is not where it stops.
+The long-term plan is any task that you
+and I do on a computer, Grocimus will be
+able to do as well and far better and
+faster and more accurately and so on.
+So, respectfully, if you can't see how
+that could be incredibly transformative
+to the world as we know it, then I'm not
+really sure what to tell you. And a
+quick note, I've seen SpaceX
+shareholders out there saying we should
+pay no premium for Tesla. Tesla needs us
+more than we need Tesla, which I could
+definitely do an entire video on. But
+how about one thing like what you're
+seeing here from Tesla? It's photons in
+to controls out model. Tesla has been
+developing this software and this
+learning and this expertise now for
+probably a decade plus. And based on
+what we've seen from Tesla's FSD
+performance and from its simulated
+environments and its world models,
+there's good reason to believe it's the
+best in the world. And guess what? All
+of that IP is Tesla's. And now we have
+SpaceX using that to train Grotimus. And
+that's just one example. Tesla SI said,
+"Gromus is a real-time computer use
+model jointly developed by the SpaceX
+and Tesla teams. This model takes in
+real-time video pixels as input and
+produces raw mouse and keyboard actions
+as output end to end. In this live
+stream, it's playing the new season of
+Diablo I alongside its human friends.
+Like Elon, all actions you see are
+produced by the model using the same
+interface as humans. Elon said, Grotimus
+uses only video inputs and keyboard and
+mouse outputs. Next year, Optimus will
+be able to play video games in real time
+while using Grock for overall character
+build, optimization, and strategy. Now,
+look, it's a fair question. Did he mean
+digital Optimus here, or does he mean
+physical Optimus playing video games? My
+interpretation would be physical
+Optimus, but we'll see what happens. And
+many power users of Grockbot have been
+requesting this one for a while. Elon
+was asked if model selection was ever
+coming, to which Elon said yes. Now,
+it's unclear if this will be for
+enterprise only or if retail users like
+you and I will also have that option.
+And yes, I know there are currently
+workarounds if you use the terminal
+where you can use any model you want to
+through the Grockbot UI, but obviously
+to have it natively would be nice, too.
+The latest reporting when it comes to
+Tesla's assisted driving across the EU
+is that the vote could now happen at the
+December 15th TCMV meeting in just over
+2 weeks. I would add it's not a
+guarantee, but it seems likely there
+will be a vote finally in 2 weeks.
+Today, Ford announced it will cease car
+production in Germany mid 2028, cutting
+about 2,300 jobs. They cited high cost,
+competition from Chinese rivals, and EU
+regulations pushing automakers toward
+EVs. So, a sign of the change of the
+times as Ford had been producing cars in
+Cologne since 1931. They said, "We just
+have not been able to find a truly
+viable path for the site. Even with
+rising EV demand, the products we're
+currently producing in Neil can't cover
+the labor cost to produce them." Germany
+is now the most expensive place in the
+world to build a car. And I know this is
+old news at this point, but just so no
+one misses it, Elon did say, "I will be
+donating another share of SpaceX to all
+kids in America every year."
+Translation, if all of those eligible
+children took advantage of this, that
+would be around 70 million shares every
+year. So Elon didn't say how many years
+he plans to do this. But even if it was
+only 5 years, that would be 350 million
+shares. And of course, it depends on
+growth rates and timing. But point
+being, over the next 20 years, this
+could easily be north of a trillion
+dollar economic gift given directly to
+children, which should not be
+overlooked. And with some sad late
+breaking news today, Warren Buffett has
+passed away at the age of 96. Many of
+you guys know I was a financial adviser
+for over 5 years in a earlier lifetime.
+And there were a couple of strategies
+from Buffett that I will definitely
+carry with me for life. One of them was
+that temperament always will beat IQ in
+the end. So you have to remember to stay
+calm, always stay patient. And one of my
+favorites was him saying, "Don't get
+cute." I think about that all the time.
+Another one he used to say was that time
+would do the heavy lifting. So, as
+you've heard before, time in the market
+will always beat timing the market. And
+sadly, those will never be sexy topics
+or viral things in our culture, but man,
+are they effective. So, shout out to the
+legend. May he rest in peace. Tesla
+stock closed the day at $4246,
+up 2.59%.
+And SpaceX closed at $137.50,
+50s down.3% all while the NDX was up
+1.69%.
+Hope you all have a wonderful day and a
+huge thank you to all of my Patreon
+supporters.
