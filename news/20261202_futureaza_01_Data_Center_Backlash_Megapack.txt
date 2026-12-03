@@ -1,0 +1,405 @@
+Channel:     futureaza
+Title:       Data Center Backlash, Megapack Demand and Grid Bottlenecks
+URL:         https://www.youtube.com/watch?v=DQmnn0sZ8vA
+Published:   2026-12-02 13:00 UTC
+Fetched:     2026-12-03 09:16 UTC
+
+────────────────────────────────────────────────────────────
+
+Data centers are critical, but also the devil. I don't know.
+I think maybe the reality is somewhere in between,
+but I'm leaning closer towards essential.
+They do a lot of things behind the scenes that people,
+even those who say I don't need or want AI involved in my life,
+have no idea just how much these things are actually doing to make your life
+better and more affordable.
+So how does the grid handle all this electrical demand?
+How do Megapacks and other energy products fit into it,
+especially with intermittent production? Well,
+we've got some thoughts here from Matt Smith from Rebellioner who I've been
+having on the show for years now. One of my earliest guests, really,
+he's got a background in all of these things, especially the grid side.
+And then we're going to discuss how on earth we can get people to understand
+what data centers do. If there's a way to communicate it better,
+uh, so people aren't so up in arms all the time. Let's have a chat.
+I'm Brian. Welcome to future.
+So Matt,
+yeah, of course, of course. It's always great to hear from you. Uh,
+give us a real quick, uh, your background in energy.
+Yeah, sure. Uh, so I worked in the energy industry for about seven years,
+um, started on the utility side,
+wanted to like pull my hair out because it was just so slow.
+And so tedious and, uh,
+eventually moved to the non-regulated side. Um,
+and there I was managing wind farms. I was doing some, you know,
+new development. I was, um,
+working a lot with even natural gas power plants. Um,
+so I spent a lot of time like actually physically in, uh,
+power plants and as an asset manager was essentially responsible for all the
+economics of those, uh, power plants. So, um, I've actually, you know,
+done some interconnection approvals and I've done some, um,
+you know, PPA negotiations and regulatory filings,
+as well as all the kind of economic, uh, side of the house for, um, you know,
+how an actual power plant owner makes money.
+So spent a good amount of time, you know, kind of digging into all that stuff. Um,
+when I left the industry in like 2019, 2020,
+didn't really think it would ever be a growth industry in the way that we're
+seeing it now. So it is pretty fun to see this kind of sleepy old industry
+become the kind of hot topic du jour. Um,
+and, and so critical to the, the kind of build out of all this AI. Uh,
+so that's, it's both a good thing cause of how exciting it is,
+but like a bad thing because we really don't have the muscle memory in this
+country of building out grid infrastructure. I mean,
+honestly our grandparent's generation really built out, you know,
+the grid and, you know, was having a lot of fast growth,
+but over the last 60 years or so, um, it's been just extremely, you know,
+pretty much just for placement of old, you know,
+components as opposed to really building out new and heavy infrastructure.
+So it's a huge need,
+something I'm tracking very closely and you're happy to get into it.
+Well, one thing that I've noticed is the transformer shortage is limited to North
+America and really Western markets. When it comes to the rest of the world,
+they were still building their first generation of grid and maybe their second
+generation of grid when these new power demands came out.
+So ramping existing production of things like transformers,
+all the equipment you need is a whole lot easier than saying, okay,
+for the first time in 30 years,
+we're going to stand up a new factory or a new product.
+And it's given them a distinct advantage in terms of scaling. Uh, in Nepal,
+I asked about the transformer shortage and they had literally no idea what I
+was talking about. Uh, they thought that was the craziest thing, uh,
+because they don't buy Western ones.
+They have a choice of Chinese or Indian ones, uh,
+of which there is no shortage. Uh, when it comes to things like intermittent,
+uh, power sources, solar and wind,
+there's a lot of mitigation that has to go on from the, from the,
+from the grid side, uh, from the actual distribution,
+are mega packs making a big difference on that and how big, uh,
+we'll get into the mega packs for data centers. We know how big that is,
+but on the grid side, uh,
+how much of that is having an impact and how's the cost coming down?
+Yeah. So I think there's not very much of that being used at the moment.
+So, um, the way I try to like to help people think about it is I'd imagine you
+bought this, um, like solar plant, solar plant, you've got, you know,
+a hundred megawatts or whatever. Um,
+it's obviously something a huge amount of space. Um,
+do you want to just sell that into the grid? Like basically just get a grid
+connection, take whatever price the grid pays you and be done.
+Or do you want to somehow use that to power something that you've got going on?
+And if you want to do that, then you basically have to have huge amounts of
+battery backup, like you said, or other types of backup, maybe some, you know,
+natural gas or something like that. Um, you know, but solar,
+it's just if you have a hundred megawatt name plate, um,
+plant on average, you're probably only generating about 23 megawatts.
+And so then you've got to figure out how to smooth that, um,
+and try to match, trying to match your demand. If you're,
+if you're to use it internally, um, to this, you know, big hump.
+And what happens if a cloud comes over and like all that stuff. Um, it's just,
+it's very difficult and very expensive.
+So I think more often what you see is, you know,
+like maybe people might put a small amount on like a factory ceiling or
+sorry, factory roof, the way that you see Tesla doing to offset some small
+amount of their usage,
+but really not using it as your primary source of power. Um, so I think for,
+you know, those really big, uh, solar fields that you're seeing,
+those are, are pretty much just selling a merchant pricing into the grid as
+opposed to really trying to power something directly off grid.
+And with the intermittency storage is expensive relative
+to how much it holds. It's not like you're going to,
+there are places I've seen redwood energy, uh,
+the division of redwood materials that, uh, does off grid storage,
+uh, off grid, uh,
+data centers where they will hold the entire night's worth of power.
+But that's only financially feasible because the batteries cost them
+effectively nothing. In some cases, they were even paid,
+paid to take the batteries. Uh, when it comes to building something from scratch,
+obviously that's going to be a whole different set of math. Uh,
+when it comes to the data centers, though,
+we're seeing huge build out with mega packs and similar products.
+Uh, what do you know about the competition between the various companies?
+Tesla's not the cheapest on the market. Why are people still buying it?
+Yeah. So it's, it's not necessarily the cheapest, but it is, I would say, um,
+the most performant, but also, um, is very underwritable.
+So, you know, if you're a developer of these projects, you know,
+you're typically, it depends on, on what type of developer you are.
+But for many of them, you know, they're not just using cash on their balance
+sheet to, um, you know, put this, uh, project in the ground.
+They're using some debt, some project level debt. Um,
+and those, uh, credit lenders, they are not just going to take any, you know,
+kind of brand new startup that has some promising technology. Um,
+and that is maybe 20% cheaper than a Powerwall or, uh, sorry,
+than a mega pack. Uh, and say, yeah, you can just, you know,
+stick this on the data center. Cause if it doesn't work, then, you know,
+the, that lender is taking the downside risk. So, um, they're actually, um,
+you know, the mega packs are very underwritable,
+which means like the banks are very familiar with their characteristics,
+their failure rates, um, their performance specs, their useful life,
+all that stuff.
+And so they feel very comfortable with the technical risk around them.
+And so therefore they're willing to, you know, lend, um, you know,
+financing to a project that's using mega packs. Um, you know, also,
+I think something that's maybe not a understood, you know,
+quite enough is there are kind of like guarantees, uh,
+that Tesla and these other OEMs provide in terms of the,
+the performance of the batteries. And so, you know, let's say a year from now,
+you find out that there's some huge issue, uh,
+with one of these other battery providers,
+they may not like actually have the balance sheet to be able to stand
+behind their warranties. Uh, and so that can become a pretty big issue. Um,
+so while, you know, price is obviously an important, um, characteristic, it's,
+it's definitely not the only one. Um, and especially when you get into batteries,
+you know, you can pay a pretty big premium to have two hour, uh,
+duration versus four. And some of these other companies are, you know,
+we'll, we'll go up to, you know, eight or 12. Um, and a lot of times,
+I like, I hear some of the bulls for some of these,
+these, uh, long duration companies talk about like what a benefit it is to
+have a, uh, like a 12 hour duration battery. And I'm like, no,
+that just means you don't have the inverter capacity to drain it more
+aggressively. So if you have like, you know, a big spike,
+you're not able to meet that need. Like a, you know, a two hour battery can also
+drain over 12 hours if you need it to, you know, but the reverse is not true. Um,
+so, you know, there's, there's just a huge, um, variance in performance and
+specifications as well as the financial resilience of the OEMs that are
+actually making these
+in the case of redwood. The reason they're doing eight hour,
+10 hour batteries is because they don't require thermal management at those
+speeds, which presents a new cost advantage at the
+tremendous downside of a lack of flexibility.
+Tesla's looking to get into making gas turbines. What, uh, what's going on there?
+Is that, is that feasible? Is that something they're going to be able to do?
+So I, I'm obviously a very, very big Tesla bowl, but yeah,
+I guess maybe color me skeptical here a little bit. Um, you know,
+I think space X meeting, making the blades and veins, you know,
+that kind of makes sense given their casting technology. Um, but you know,
+GE, I mean, I, I literally worked with GE on, um, you know,
+turbine maintenance and all that stuff. And they,
+we talk about in the age of AI, like how important it is to have data, you know,
+and GE actually has, you know, GE and not only GE, but you know,
+Siemens and a lot of the other manufacturers,
+they've got the operational history, um, for, you know,
+thousands of these turbines and, uh, you know, going back decades. Um,
+and so they know, you know, uh, when to monitor like, you know,
+which particular blades might be at risk, you know,
+at certain, you know, levels of time. So could Tesla, you know,
+figure it out and alleviate the issue? Yeah.
+I just think it's probably, um,
+not going to be at the same and maybe quality level, at least initially, um,
+until they, you know, put in some of that, you know, time and, um,
+just understand where these failure rates come from. Cause it's, uh, it's,
+let me, it's like extraordinarily expensive. If you have a failure in the
+field, um, you like you, so I had, um,
+I worked with some, some colleagues that were at a site where, um,
+one of the turbine blades came loose. And so this thing is running at 3,600 RPM.
+And if you've got a blade that, you know, gets disjointed from the rotor,
+it will literally shear off every other blade going all the way down the rotor.
+And, and, uh, it's, it's almost like an explosion light,
+like just debris everywhere. It's like extremely dangerous. Um,
+and on top of that, then like that is like that entire turbine is basically
+just cooked at that point. Um, and so you're,
+you're dealing with two costs. One,
+the replacement costs of that turbine, um,
+and any other damage that it may have caused, but you know, two, also the
+downtime, uh, which in many cases could actually be more expensive depending on,
+you know, if you've got a, a very lucrative, you know, say, uh, you know,
+data center workload, um, you know, and all of a sudden you're, uh,
+you lose some of that power that you're using to power that.
+And it might take 18 months to you don't get a replacement turbine
+potentially. That is a very, very costly mistake. So it's just, um,
+like the, the enthusiasts, the Tesla enthusiasts in me wants to just say like,
+yeah, it's going to be great. But, um, having seen how difficult this is, um,
+I just, I wouldn't just assume it's going to be a walk in the park and you
+know, uh, Tesla is going to eat cheese lunch or anything like that.
+I understand. By the way, guys, if you enjoy Matt Smith's insights,
+he is on X at nerd alert, uh, where, you know,
+I come in with a lot of jokes.
+He comes in with a lot of real quality, uh, in terms of actual analytics,
+by the way, this solar panel one cracks me up every year.
+We've got fresh material because every year they go perfect.
+We've plateaued and now we're guys, it's still going to grow it.
+I don't know why it would stop, but,
+and to be so consistently wrong and never,
+never come back around on that is bizarre to me.
+I would also say, Hey, uh, while you're here, uh, consider subscribing.
+I, uh, try to bring on smart folks to make us even smarter, uh,
+on the solar rollout, obviously that's going to continue.
+If anything, it will accelerate.
+I'm not familiar with a lot of solar plants with serious capacity shutting
+down, and I am aware of new ones coming online, which suggests to me,
+unless I'm greatly mistaken that it will continue to grow.
+Yeah, I think that's right. Um, you know,
+the thing with solar is like the marginal cost,
+like the variable cost operated is like very low. Um, I mean,
+even with wind, um, you're not paying for fuel, but like there's,
+you need to keep like a team of technicians on staff all the time.
+There's like routine maintenance.
+It's literally millions of dollars a year to maintain a wind plant. Um, solar,
+you've got some maintenance, but it's, it's way less frequent. Um, so, um,
+yeah, you certainly don't hear very many stories of, you know,
+solar plants shutting down. Um,
+I would say though, like I think the huge need for solar is,
+you know, I think terrestrial solar is going to continue to grow for a while,
+but I think, um, when you look at the, you led with this,
+how much public opposition there is to data centers and how hard it's getting
+to, to cite them right now and to power them. Like the,
+the natural answer is just to go to space. And so I think when Elon is
+talking about, you know, bringing a gig of a solar panel manufacturing,
+you know, for Tesla and space X each, um, I think it's,
+it's really on the recognition that that is the, you know,
+kind of new use cases space based solar to power these, you know,
+data centers in space.
+So I think that's going to be driving a lot more of the growth going forward
+than, you know, maybe what we've seen. Uh, and so, yeah,
+I'll be looking forward to IEA having embarrassing projections yet again for
+many more decades to come.
+And it's crazy when you look at some of the opposition, I understand,
+if you're in a very dry area and there's no water consumption mitigation plan in
+place, I get it. Uh,
+if it's going to be noisy and close to residences, I get it.
+But just wholesale opposition to data at all data farms at all,
+uh, is a little crazy. Uh,
+what can we do to streamline the permitting process to get those bottlenecks
+loosened up on the ground? Yeah.
+So I was actually at a, uh,
+a kind of data center slash energy conference a couple months ago. Um,
+because I think we're trying to really keep a close eye on exactly like what's
+going on. What are the people actually building these things on the ground
+saying? Um, you know,
+I try to keep track of it by on X and all that. But, um, when you can actually,
+you know, sit, sit down over lunch with people who are literally building the
+projects, you get a different sense of like what their headaches are and the
+overwhelming, you know,
+kind of feedback that I got at that conference was, um,
+people really hate us, like really, really, really hate us. Um,
+but a lot of them actually said that it was kind of partially deserved. Um,
+because they were, you know,
+there was such a rush over the last two, three years to build these out. Um,
+that to be frank, I think the industry cut some corners, um,
+and a big one of those being community engagement. Um, and so, you know,
+I think your, your question really focused around, you know, what,
+what can we do to streamline the process to get these approved more quickly?
+Um, and I think that's what they were trying to do that kind of caused all
+the issues of like public backlash. So, you know, one example they gave was,
+you know, there were, uh,
+these developers would come in and sign, um, at force the, you know,
+kind of city commissioners or town clerks or whatever to sign non-disclosure
+agreements. Um, and then basically, you know, like kind of use the loom,
+looming threat of a lawsuit,
+if they like said anything about what they were doing to their constituents,
+um, to, to hide some stuff that, you know, um,
+should have been just brought out to the light and said, Hey,
+we are using more, you know, water, but here's why. And you know,
+we're like paying all these taxes instead of, you know,
+being open about it that way.
+They were very kind of closed about it in a way that understandably upset a
+lot of the residents.
+So what I heard a lot of the industry participants say is we just need to
+actually invest more time upfront, um, engaging with the community,
+um, telling them what we're doing,
+but more importantly actually listening to what their concerns are and making
+sure we address those. Um, so, you know, as much as I,
+I wish there was kind of a, like a silver bullet of, um, yeah, you know,
+people hate data centers, but, um, you know,
+you just help pay their, their utility bills a little bit and
+show them how good property taxes are.
+You debunk the water myth and then like, it'll all be good. And we can just,
+you know, keep putting the pedal to the metal in terms of, uh, uh,
+rolling these out. I just don't think that's, uh, realistic. Unfortunately,
+I think they, you know,
+if people are going to need to like spend the time on the ground, um,
+you know, explaining what they're doing and why and kind of working through
+the, the concerns, um, and that's not a super satisfying answer,
+but I think it's, it's the right approach here. And honestly,
+it's pretty similar to my experience managing wind farms. Like, you know,
+we were, we had these like massive cranes that were lifting, you know, these,
+these components, uh, up onto the, um, you know,
+onto these towers that were, uh, that were being built. And like,
+I had to actually like sit down and talk with the farmers and they would
+say, Hey, listen, like the crane went over here.
+It was only supposed to go over once, but it went over twice.
+And now you can see what that's doing to my crop yields cause they're
+going down. And it's like, yeah, you know, you're right. We,
+we did do that. And so we're going to, you know,
+make you whole by the amount of the crops that you've lost plus 10% or
+something like that. Um, but like that's not something you can really just
+speed run through. Like you literally have to be on the farm, you know,
+talking with the, with the people about what their issues are, um,
+in order to, and you have to actually respond, um, in order to, you know,
+have a better outcome. So, um, yeah, long winded answer,
+but I don't think there's an easy, you know, kind of fix for this.
+I think that I know there've been community meetings where the data center
+reps come in and say, this could lower your power costs,
+but they won't put it in writing. They won't make it binding. And that will,
+uh, you know, I can see why the community would not, uh,
+words are cheap. So same with, uh, noise levels,
+same with pollution levels. Um, you know,
+put it in writing and then communicate it, make sure that people know.
+And another one I see a lot, uh, Google was famous for this in Moses Lake,
+Washington. Google came and said, I want to put in a data center.
+This is the old kind, the one that's just like cloud storage and, and search.
+And they said, we're going to spend this many millions of dollars and we're going
+to produce this many jobs. But what they didn't say is, uh,
+all that money that's being spent is spent on hardware from other countries.
+And the jobs are all temporary and not for locals.
+These are contractors we bring in to build it.
+And then we bring in three, four people to run it. And you know,
+the community's like, wait, we got nothing out of this. Absolutely nothing.
+And I don't know if they got a tax break.
+I think they chose Moses Lake because of the cheap hydro power.
+They have great, great rates out there. Uh, so I,
+I think a lot of the pushback is,
+is deserved because early movers were not always the most honest or ethical
+in their, in their sales pitch and the NDAs. I hadn't considered that,
+but that definitely plays into it.
+One point of clarification on the turbine blades.
+Is that something Tesla's doing or SpaceX? SpaceX. Okay.
+So thank you for that because I did have that backwards in my head. Uh,
+any, any closing thoughts on that,
+on this whole topic on grid management or the data centers?
+Um, yeah. So one last thought, you know, since we were,
+we started off talking about mega packs. Um, and we, we, you know,
+kind of spoke about how, you know,
+you could use those to kind of level the load of, you know,
+the supply and solar, but when you start pairing them with data centers,
+you know, in the way that, you know, the colossus is doing, um,
+what that's doing is really more responding to the load, um,
+coming out of the data center. So especially for training runs, you know,
+you can be running at, you know, close to full capacity for a while.
+You get to the end of the training run and your,
+and your load might drop, you know, 40%, which, you know, for a instantaneously,
+like, you know, just milliseconds. Um, a gas turbine cannot handle that.
+I mean, a gas turbine can ramp up and down over a minute or two. Um, you know,
+and it can handle some micro swings much more rapidly than that,
+but to have like a 40% swing, you know,
+in a very short period of time is, um,
+it's actually like wildly damaging, uh, to, to the equipment. Um,
+so you really need the mega packs in order to smooth the kind of demand side of
+the equation more so than on the supply side, uh,
+when it comes to kind of behind the meter power generation,
+coupled at a data center.
+Is it a few minutes enough to ramp or do we need 10, 20 minutes?
+So yeah, no, a few minutes is enough, but, um, you also,
+there's, there's a cost to that. So like ramping up and down, um, you know,
+does like, it literally costs you more money in maintenance. Um,
+GE will like specify, okay, you know,
+if you're running at this level versus this level,
+and if you're cycling once a day versus twice a day, there's,
+there's different rates. Um, and then the other cost is the efficiency.
+So, you know, gas turbines are very efficient within, you know,
+maybe like an 80% window on max capacity versus, you know,
+max minus 20% or so. Like it's reasonably efficient.
+If you start dropping down to like 60, 50, 40, uh,
+it can run there for a little bit,
+but it's not happy and it's going to cost you a lot on, on fuel. Um,
+so it's really suboptimal and you want to be, you know,
+running those turbines at a more or less steady ish output. And you can,
+you know, cycle it up and down once or twice a day,
+like not be too much of a problem. Um,
+but you really want the battery packs to be managing a lot more of the
+instantaneous swings, but also the bigger swings. Okay.
+All good information guys in the comments. What did we miss?
+What do we misunderstand? Leave it.
+I beg of you the videos where I try and make you a little smarter.
+The comments are where you can hopefully make us a little smarter.
+Everybody else subscribe. Thumbs up. Do what you got to do. Stay tuned,
+stay juicy. And I can't wait to hear from you.
+Clever robots. When we get this whole thing sorted out.
