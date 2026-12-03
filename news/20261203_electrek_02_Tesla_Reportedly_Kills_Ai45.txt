@@ -1,0 +1,75 @@
+Source:      electrek
+Title:       Tesla reportedly kills AI4.5 chip, leaving cars with no next computer
+Author:      Fred Lambert
+URL:         https://electrek.co/2026/12/03/tesla-ai4-5-chip-cancelled-no-next-car-computer/
+Published:   2026-12-03 16:10 UTC
+Fetched:     2026-12-03 17:00 UTC
+
+────────────────────────────────────────────────────────────
+
+AI4.5, the chip Tesla planned as the successor to AI4 in its cars, won’t make it to production. According to The Information, which cited two people familiar with the matter yesterday, the board hit memory bandwidth problems and Elon Musk decided to cancel it.
+
+The news lands 10 days after Musk cut AI4.5’s RAM from 32GB to 24GB and said Tesla’s next chip, AI5, is going to Optimus. Tesla’s cars are now left without a next-generation computer on the roadmap.
+
+## A memory swap that couldn’t keep up
+
+AI4.5 was never meant to be a big jump. When Musk first described it on the Q1 2026 call as “AI4 Plus,” the pitch was double the RAM and about 10% more compute and bandwidth. Last month, he called it “a relatively small performance improvement that is mostly due to needing to upgrade RAM to LPDDR5X.”
+
+The problem is the memory type. LPDDR5X is the low-power memory phones use, and it’s easier on energy than the GDDR graphics memory on today’s AI4 board. But per the report, AI4.5 couldn’t move data fast enough after the switch, and Musk decided the program wasn’t worth saving. That’s a big deal for a self-driving computer, where Musk himself keeps saying bandwidth is the bottleneck.
+
+ 
+ 
+ 
+
+None of this contradicts what Musk was saying in public. When he announced the cut to 24GB on November 22, he wrote that “RAM is super expensive” and that “It’s hard to use 32GB anyway, given memory bandwidth constraints.”
+
+Tesla hasn’t commented on the report, and Musk hadn’t addressed it on X at the time of writing.
+
+## Cars stay on AI4, at twice the cost
+
+So Tesla keeps building cars with AI4. That’s the chip Musk said “costs twice as much now due to memory and storage price hikes,” and the board meant to move it onto a newer memory type is gone.
+
+The obvious fallback is AI5, but Tesla has spent the fall steering that chip away from cars. When an owner asked whether to wait for it, Musk replied: “It’s going to Optimus. Cars will remain at AI4. That’s enough to solve superhuman driving.” And as we reported last week, Taiwan’s chip supply chain says Tesla’s 2027 TSMC 3nm allocation for AI5 is far too small for a fleet of millions of cars, with wide vehicle use possibly slipping to 2028.
+
+The catch is power. AI5 and AI6 were designed with Optimus and data centers in mind, and they consume more than AI4, which in a car means less range. According to the report, Tesla is weighing stripped-down, lower-power versions for vehicles, plus added safeguards for automotive reliability. It hasn’t chosen a chip.
+
+Tesla is also talking to Intel about building AI5 and AI6 on its upcoming 14A process, according to the report. That would be a third foundry for a chip that already has versions at TSMC and Samsung.
+
+For comparison, Waymo’s custom computer is rated at more than 1,000 TOPS, while we estimate AI4 at roughly 100 to 150 TOPS across both of its chips.
+
+## HW3 owners lose their likely upgrade
+
+This also lands on HW3 owners. On the Q2 2026 earnings call, Musk said Tesla would want to upgrade HW3 cars “to the next generation” board instead of HW4. He gave two candidates: a “moderate improvement over AI4” due around mid-2027, and AI5, which “will initially go into Optimus.”
+
+The first one was AI4.5. It’s now reportedly dead, and AI5 is spoken for by robots. That leaves roughly 4 million HW3 cars, which Musk admitted in April can’t do unsupervised FSD, waiting on a computer that doesn’t exist yet.
+
+And a chip that different from AI4 may not work as a drop-in for older cars, The Information notes. So much for the upgrade path.
+
+## Electrek’s Take
+
+Last week, we wrote that Tesla’s “AI4 is enough” line looked like a story built around a supply problem. This is the other half of it. Tesla’s car computer roadmap is now AI4 for the foreseeable future, at double the cost, with a maybe-someday, cut-down AI5 that still needs to be redesigned for power draw and automotive-grade reliability. That’s not a quick job.
+
+Musk’s “Cars will remain at AI4” now describes the only option Tesla has left.
+
+That makes FSD v15 even more important than when we called it AI4’s last shot. Tesla’s own engineers say they’re squeezing the last few percent of utilization out of the chip. Until this week, there was at least a mid-cycle refresh behind it.
+
+ 
+
+## Top comment by Philip234
+
+ 
+ - Liked by 4 people 
+ 
+ Rivian's RAP1, NVIDIA's Thor, XPeng's Turing ... they have all left Tesla in the rearview. Tesla is no long shipping competitive autonomy hardware. It has a very nice Level 2 system call Tesla Assisted Driving and it is capped at that. 
+
+ 
+
+ View all comments
+ 
+ And the people with the most to lose are the same ones who got burned last time. HW3 owners were told their computer was enough, then told they’d get “the next generation” board. Tesla just cancelled the most likely candidate and gave the other one to Optimus.
+
+We’re not saying AI4 can’t get there. But Tesla has now removed every safety net under that bet. If v15 doesn’t deliver unsupervised driving on AI4, what exactly is Tesla going to offer the millions of owners who already paid for it?
+
+And for HW3, it looks like you are screwed. As I always said, I have little hope that Tesla does the right thing here without going through the courts.
+
+If you’re buying an EV, powering it with home solar can cut your fuel costs to nearly zero, no matter which computer is under the dash. With electricity rates up almost 10% last year and expected to keep climbing, going solar is one of the best ways to protect yourself against rising costs. And with lease and PPA options, you can do it with zero upfront cost and start saving immediately. If you want to find the best deal, check out EnergySage. It’s a free service with hundreds of pre-vetted installers competing for your business, so you save 20 to 30% compared to going it alone. No sales calls until you pick an installer. Get your free quotes here.
