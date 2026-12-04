@@ -1,0 +1,276 @@
+Channel:     farzad-fm
+Title:       Quantum Computing Forces Bitcoin to Break Its Rules
+URL:         https://www.youtube.com/watch?v=t24OZie8pLU
+Published:   2026-12-04 11:00 UTC
+Fetched:     2026-12-04 12:06 UTC
+
+────────────────────────────────────────────────────────────
+
+Overnight, on December 2nd, 2026, 16 Bitcoin wallets, untouched for nearly 17 years, woke
+up and moved 800 Bitcoin, over $40 million.
+Nobody knows who moved them or why.
+But it happened as quantum fears swept the market, and by one widely cited count, millions
+of Bitcoins sit with exposed public keys, almost a third of every coin.
+So, how realistic is a quantum or AI break of Bitcoin?
+What stops it, and can Bitcoin upgrade in time?
+Let's get the straight engineering answer with real numbers.
+Now, here's the quick catch-up.
+On December 2nd, 2026, the NSA, CISA, an office of the National Cyber Director, wrote that
+discoveries disclosed by frontier model companies impact the security of some cryptography currently
+in use, but do not present an immediate and widespread threat.
+A-tech giants backed NIST post-quantum standards.
+But Cloudflare, CEO Matthew Prince, shook crypto when he posted on X.
+Yes, we were briefed on something.
+Yes, it's a big deal.
+He called them post-AI standards and wrote, assume anything that uses RSA or elliptic
+curve cryptography.
+Asked what they saw, Elon Musk posted, the inevitable.
+Bitcoin runs on elliptic curve signatures.
+Now let me ask you a quick question.
+Which part of Bitcoin sits in a quantum computer's crosshairs?
+The giant mining farms or the signatures proving you own your coins?
+Hold that guess.
+We'll come back to it.
+Because to judge the risk, you first have to see the lock guarding every coin.
+Quick break before we open that lock.
+I'm looking for great sponsors to partner with, brands that fit the kind of content
+I make.
+If that's you, reach out at Farzadatmail.grokbot.com.
+So how does a Bitcoin lock work?
+And why are millions of coins exposed?
+Let me explain.
+Your private key builds your public key and address.
+That private key is a secret 256-bit number.
+Bitcoin maps it onto an elliptic curve called SECP256K1 to build your public key.
+Chaincode Labs estimated in May 2025 that reversing one key on a top supercomputer
+like El Capitan would take over 100 quadrillion years.
+ECDSA or Schnoor signatures prove ownership without revealing it.
+Now picture every stash of Bitcoin as a safe.
+Most modern addresses hash your public key twice first.
+Think of that like a frosted steel safe.
+Nobody sees your lock until you spend.
+A clear glass safe leaves your raw public key visible forever.
+So back to your guess about Bitcoin mining or digital signatures.
+It's the signatures.
+In 1994 at Bell Labs, Peter Shor proved a large quantum computer breaks the curve math
+behind ECDSA and Schnoor.
+Feed Shor's algorithm an exposed key and it recovers your private key.
+But SHA-256 mining and frosted hashes aren't broken by Shor.
+Grover's algorithm only gives a square root speedup that splits poorly.
+Picture a giant Bitcoin mining farm packed with specialized mining chips.
+Chaincode Labs noted in May 2025, one modern miner runs over 1,000 times faster than an
+optimistic quantum miner.
+Instead, the risk sits in clear glass safes today.
+Firstcom 2009 and 2010 pay to public key outputs, which stamped raw keys directly on chain.
+Chaincode Labs counted roughly 1,720,000 Bitcoin there in May 2025, including an estimated
+600,000 to over a million untouched coins linked to Satoshi Nakamoto.
+Now look at the biggest bucket, reused addresses.
+Spend from a frosted safe once and your key posts on chain, turning the glass clear forever.
+Project 11 counted nearly 5 million Bitcoin in reused addresses in February 2026.
+And Taproot, live since November 2021, places a tweaked key inside each output.
+Chaincode Labs counted roughly 147,000 Bitcoin there in May 2025.
+So watch that counter climb.
+Chaincode Labs counted about 6.5 million exposed Bitcoin in June 2025, and Project 11 put it
+near 6.9 million in February 2026, about a third of supply.
+Coin shares count far fewer, about 1.6 million, because it treats reused addresses as a separate
+risk.
+Either way, a lot of Bitcoin sits behind clear glass.
+Yet even a fresh frosted safe opens briefly when you spend.
+Your public key sits in the mempool for roughly 10 minutes awaiting a block.
+A machine fast enough to beat that window could steal your coins with a higher fee.
+So the opening is real on paper.
+How close is an actual machine to cracking a single 256-bit key?
+So put two charts side by side.
+Paper estimates vs real lab hardware today.
+On paper, the bar has plunged.
+In 2017, researchers estimated 2,330 logical qubits for a 256-bit curve.
+Then in May 2025, Google Quantum AI's Craig Gidney slashed his RSA 2048 estimate 20-fold,
+from 20 million qubits to under 1 million.
+One of the things I do is make sure cryptographers are better informed about the cost of quantum
+attacks.
+So, for example, over the past decade, the expected cost of factoring has dropped by
+three orders of magnitude.
+It would be disastrous if people trying to prepare for this thought it was 1,000 times
+more expensive than it actually is.
+Their timetables would be way off.
+That's why I do it.
+In March 2026, Gidney, Google Quantum AI, Stanford, and Ethereum researchers checked
+Bitcoin's curve.
+They estimated under 1,200 logical qubits, or fewer than 500,000 superconducting physical
+qubits, could break a key.
+A primed machine could finish in about nine minutes, inside Bitcoin's 10-minute block
+window.
+A Caltech and Oratomic team estimated about 26,000 atomic qubits could break a closely
+related curve in a few days.
+IonQ estimated under 20,000 trapped ion qubits in roughly 26 days, enough for glass safes.
+But look at lab hardware today, and the chasm is huge.
+That golden chandelier holds Google's Willow Quantum processor, 105 physical qubits.
+IBM's superconducting qubit chips target 200 logical qubits in 2029 and 2000 by 2033.
+So here's the honest scoreboard.
+Nobody has broken a 256-bit key.
+The largest elliptic curve key cracked on quantum hardware is just 15 bits, winning Project
+11's Q-Day prize in April 2026.
+Google's Craig Gidney called that result a poor proxy.
+Today's machines make about one error per thousand gates, while the real Shores attack
+inside a gold quantum fridge needs billions of gates, and only error correction can get
+there.
+Still, the long-term clock is ticking.
+The Global Risk Institute's March 2026 report asked 26 experts about breaking RSA 2048 within
+a day.
+They put the odds at 28-49% within 10 years.
+Within 15, it's 51-70%.
+Separately, NIST's final roadmap deprecates today's public key algorithms in its standards
+after 2030, and this allows them after 2035.
+What about the private briefing behind December 2?
+It is not public, and the government's statement never names Bitcoin or any specific algorithm.
+Anything more is speculation.
+Ethereum's Justin Drake guessed on X at a faster AI curve attack, labeling his own
+figures guesses, while Casa's Jameson Lop told Coindesk they aren't actually saying
+anything concrete.
+Because even a 10-year runway disappears fast when you have to rebuild Bitcoin's locks.
+So what does the fix look like?
+Preventing a break takes two steps.
+Closing the glass safes, then replacing elliptic curve signatures.
+That sounds easy until you measure the size of a quantum safe lock.
+Step 1 is BIP360, a draft proposal merged into Bitcoin's proposals list in February
+2026, not activated.
+Called Pay2Mercal Root, it removes Taproot's exposed key path spend, so resting coins sit
+behind a frosted hash box.
+It guards against long exposure attacks, leaving post-quantum signatures and mempool defense
+for later.
+If you're enjoying this video so far and want to support the channel, the quickest
+thing you can do is clicking subscribe.
+It's completely free and goes a very long way.
+Thanks so much.
+Now step 2 hits a brutal wall.
+Size.
+Look at those bars.
+Today's snore signature is 64 bytes, like a house key.
+NIST's lattice standard, MLDSA, jumps near 2400 bytes, almost 40 times larger.
+Hash-based SLHDSA uses only HashMath Bitcoin trusts, yet hits almost 8000 bytes, over
+120 times bigger.
+So what happens when house keys become bricks?
+Blockstream's Jonas Nick calculated in May 2026 that capacity drops from 6.5 transactions
+per second with snore to about half a transaction per second with mid-level MLDSA and about
+a third of one with SLHDSA.
+That's a capacity drop of over 90%.
+Worse, no practical post-quantum signature fits Bitcoin Script's 520-byte stack limit.
+That's why engineers are shrinking the lock first.
+A Blockstream team introduced shrinks in December 2025, built only on SHA-256 hashes.
+It ran in a live liquid transaction in March 2026, and in an August 2026 draft, its compact
+signatures come in under 600 bytes, which Jonas Nick calculated could lift capacity
+toward three transactions per second.
+Now say Bitcoin activates a new lock tomorrow.
+Every exposed coin still has to move on chain.
+Chaincode Labs' May 2025 report puts that at about 76 days of entire blocks, with other
+estimates up to 142.
+At a quarter of block space, it's 305 to 568 days.
+What about lost coins nobody can touch, including Satoshi Nakamoto's?
+So here is the hardest question in Bitcoin.
+Picture Satoshi Nakamoto's strongbox holding roughly a million untouched coins behind clear
+glass plus other lost wallets.
+Nobody alive holds those keys.
+Should Bitcoin freeze them forever, or let the first quantum attacker drain them?
+On the free side sits BIP-361, a draft by Jamison Lop merged in April 2026, not activated.
+About three years after activation, it would stop new payments to vulnerable address types.
+About two years later, old-style signature spends would need a rescue proof.
+Ethan Heilman called unfrozen coins an inflationary quantum reward.
+One of the things that I think should be important to keep in mind is just the KISS
+principle.
+You know, keep it simple, stupid.
+And even though it's certainly unpalatable, I mean all of these options I think are unpalatable
+in different ways.
+I think that the simple freezing of coins and then hopefully having a quantum safe recovery
+option in the future would be the simpler path, but we'll see.
+Yet pushback is fierce.
+In July 2025, Peter Todd wrote on the mailing list, until progress is less vague, actively
+freezing people's coins is not going to happen.
+Taj Dryja warned freezing risks destroying real coins, and Adam Back pushed in April
+2026 for optional upgrades.
+Meanwhile, a February 2026 draft called Hourglass by Hunter Beast and Michael Casey tries a
+middle path.
+It caps pay-to-public key spends at one Bitcoin per block so nobody dumps a million coins
+overnight.
+As Jameson Lop wrote in September 2026, every serious option breaks a core Bitcoin principle.
+But even if everyone agreed tomorrow, Bitcoin has no CEO.
+Is Bitcoin actually equipped to ship an upgrade in time?
+So how do thousands of strangers upgrade Bitcoin?
+Through a soft fork.
+Bitcoin developers debate proposals on stage and mailing lists before coding.
+Miners signal across 2016 block windows.
+Historically, activation took 90-95% support under BIP9 or BIP8.
+Even then, independent nodes, exchanges, wallets, and users decide which rules run.
+Think about real history.
+SegWit, BIP141, was assigned in December 2015.
+After miners deadlocked, users pushed BIP148 to reject non-signaling blocks by August 1,
+2017.
+That broke the stalemate and SegWit activated on August 24, 2017, roughly 20 months later.
+Now compare Taproot, which had broad agreement.
+Gregory Maxwell described that in January 2018, its proposals got their numbers in
+January 2020 and it activated under a 90% speedy trial threshold on November 14, 2021.
+Even an uncontroversial upgrade took nearly four years.
+Bitcoin is slow by design because rushing risks fatal bugs or chain splits.
+Chaincode Labs estimated in May 2025 about two years for a fast contingency patch alongside
+roughly seven years for a full upgrade.
+Jamison Lop estimated five to ten years end-to-end.
+Yet what if a crisis hits sooner?
+Emergency levers include BIP8's mandatory lock-in plus draft rescue designs like Dropkick
+and Lifeboat, neither deployed.
+None replaces a protocol upgrade, yet Bitcoin has options.
+Because Bitcoin isn't facing this clock alone.
+Every major blockchain and the banking system run on the same family of locks.
+So how is the wider crypto world tackling this?
+Ethereum uses the same SECP256K1 curve.
+The Ethereum Foundation's post-quantum team puts ETH that is both exposed and abandoned
+at about 0.1% of supply.
+But a 2026 study found over half of execution layer Ether sits in accounts with exposed
+keys.
+That team targets December 2029, yet Ethereum still hits the same cost wall.
+50,000 gas is a lot of gas.
+So a basic ETH send on Ethereum costs 21,000 gas.
+We do not want basic operations on Ethereum to go up from being 21,000 gas to being 170,000.
+Faster chains are moving now.
+On December 3rd, 2026, Solana developers targeted March 2027 for mainnet quantum backup keys.
+Over $240 billion of Tether and Circle sit largely on elliptic curve chains, yet their
+issuers can freeze blacklisted addresses.
+For the bigger picture of how AI and rapid technology shifts reshape money and digital
+security for all of us, check out the book Abundance or Collapse.
+It's linked in the description.
+Wall Street and banks face the same shift.
+BlackRock's November 6th, 2026 SEC filing for its Bitcoin fund warned theft of other
+exposed Bitcoin could hurt shares even if its cold storage stays safe.
+Unlike a traditional bank vault full of gold, modern money runs on signatures.
+Cloudflare reported that 73% of human connections to its network, aisle after aisle of servers,
+now use post-quantum encryption.
+So what can a Bitcoin holder do today?
+Project 11 posted on December 3rd, don't panic or rush, where it makes sense slowly
+move coins to fresh addresses whose public keys are still hidden inside a frosted safe.
+Check your hardware wallet too, since Trezor warns older elliptic curve devices will eventually
+need replacement.
+Because right now, the biggest immediate danger is scammers.
+In August 2026, Switzerland's Federal Office for Cybersecurity warned about postal letters
+posing as wallet firms demanding an urgent quantum resistance QR update to steal seed
+phrases.
+Trezor says it has no quantum-related firmware updates, and an urgent quantum upgrade request
+should be treated as a scam.
+So go back to those 16 early wallets that moved 800 Bitcoin overnight.
+Here's the verdict.
+Is the break realistic?
+On paper, yes for signatures and no for mining, with today's hardware far behind and the
+December 2nd briefing still not public.
+Can Bitcoin be fixed?
+Yes, with proposals like BIP360 and Shrinks, despite tough size and Satoshi Coin trade-offs.
+Can it upgrade in time?
+Only with years of head start, by chain codes and LOP's own estimates.
+Now here's what to watch next.
+Watch whether technical papers emerge from those December 2nd disclosures, and track BIP360
+and Shrinks as they move from drafts toward Bitcoin Core.
+YouTube has this new crazy algorithm where it knows exactly what video you would like
+to watch next, based on AI and all of your viewing behavior.
+And the algorithm says that this video is the perfect video for you.
+It's different for everybody watching right now.
+Check this video out, and I bet you might love it.
+Thank you so much for watching, I hope this video was informative and helpful, and we'll
+see you on the next one.
+Take it easy everybody.
+Bye bye.
