@@ -1,0 +1,258 @@
+Channel:     farzad-fm
+Title:       Elon Just Pointed Tesla's Car AI at Your Desk
+URL:         https://www.youtube.com/watch?v=uQL4wPCvpw0
+Published:   2026-12-05 12:00 UTC
+Fetched:     2026-12-05 13:08 UTC
+
+────────────────────────────────────────────────────────────
+
+Nobody's hands are touching that mouse. And the AI fighting live on screen is built with the same
+self-driving tech that steers a Tesla. Every office role paying $40,000 to $60,000 a year
+runs through that exact same keyboard and mouse. You're about to see how live video AI
+links self-driving cars and humanoid robots to your desk, what's actually shipped versus early
+beta, and why Elon Musk's companies are built totally differently. On December 1st,
+2026, SpaceX Superintelligence posted Grokthamus Diablo 4 livestream and Grokthamus playing the
+new season of Diablo. Tesla Superintelligence posted that Grokthamus takes in real-time video
+pixels as input and produces raw mouse and keyboard actions end-to-end. Doge designer posted a clip on
+X writing, you can see its keystrokes, mouse movements, and clicks. Tesla AI lead Ashok
+Eluswamy posted, Grokthamus uses the same techniques as Tesla self-driving and optimus.
+Earlier on November 29th, 2026, Elon Musk posted he would play with an early beta version of
+Grokthamus and livestream and joked it could be embarrassing. So ask yourself a really fair
+question right away. OpenAI and Thropic and Google already have AI agents that can click
+around a computer. So why is an AI playing a fast action game like Diablo 4 such a huge deal?
+Because almost every competing computer agent today runs in a slow stop-and-go screenshot loop.
+Let me explain what that looks like straight from their own December 2026 documentation.
+And Thropic tells users in its help center that when Claude uses computer use,
+Claude takes screenshots of your computer before clicking or typing.
+OpenAI's developer guide spells out the same cycle.
+The model looks at the current UI through a screenshot, returns actions such as clicks,
+typing, or scrolling. Here, UI just means user interface, the buttons and menus on your screen.
+And separate client software runs those clicks and sends back a brand new screenshot.
+Google's Gemini computer use documentation lays out the exact same loop where developer software
+captures a new screenshot and sends it back to the model after every single move.
+Now picture trying to play a fast action game like that. Let's say you snap a still photo of
+your TV screen, text it to a friend across town, and wait for them to text back which button to
+hit. You hit that button and right after that you snap another photo just to start the whole
+wait over again. That works fine for a slow web form. And it's why I wrote back in May 2026
+that cloud computer agents spend all day uploading screenshots and waiting over and over again.
+You would get wiped out in two seconds playing an action game that way.
+Now look at Groctamus playing live alongside human teammates on that broadcast. Instead of
+freezing on still snapshots, it watches the screen move live and reacts right away like
+a player sitting on the couch with their hand on the mouse. And you can see that idea working in
+the real world in the Matic we have in our house. Matic is a robot vacuum powered by AI that we use
+in our home every single day and it is easily the most reliable robot vacuum we have ever owned.
+It runs a five camera vision system powered by AI which is the same pure vision approach
+Tesla uses with FSD. Just like a Tesla it gets software updates that make it smarter over time
+and the latest update allows me to talk to the robot using regular language instead of
+using the app. On top of that the app is easily one of the most intuitive apps I have ever used.
+Our dogs literally sleep through it. It rarely if ever gets stuck and after over a year of
+daily use it is the only robot vacuum that has actually lasted in our household. Plus my wife
+who has some of the highest cleaning standards I have ever seen does not hate this thing.
+That is basically a 20 star review on Amazon okay. If you want to check it out use my
+referral link in the description or the comment section below and thank you so much to Matic for
+sponsoring this video. Now back to what Groctomus does with those live pixels. So here's what
+actually happens step by step. First the computer displays live video pixels on screen the exact
+same picture your eyes see. Second Groctomus takes that continuous video stream straight in
+without reading hidden game code or waiting for software makers to build an API which is a
+special backdoor developers write so two programs can talk to each other. Third one single network
+turns those moving pixels straight into raw mouse moves and keystrokes. Fourth those signals hit
+the computer through the same controls a human uses matching Tesla super intelligence's post
+that all actions you see are produced by the model using the same interface as humans. That's
+why this is such a huge deal for everyday office work once it gets reliable. Any program
+a person can see on a monitor becomes controllable in real time without a single software company
+rewriting its app. Expense reports, spreadsheets, email, video edits and entry-level jobs in
+marketing and finance all happen on a screen with a mouse and keyboard. Think about that
+entry-level desk salary we started with. Once you add benefits and overhead on top of it
+that single seat cost the company roughly fifty thousand to seventy five thousand dollars a year.
+But let's stay realistic here because December 1st was still in early beta. Even Elon Musk jumped
+into the game party and posted playing Diablo with Groctomis and some friends. Yet none of
+the December 1st post disclosed how big the model is or what computer ran the stream. Still
+watching live video and clicking at game speed is way harder than running a text chatbot. So
+how did a car company build an AI architecture fast enough to watch raw video and act in real
+time? Because Tesla super intelligence didn't invent this approach for video games.
+Most people still only think of Tesla as a car company but the big thing they actually built
+is a system that turns raw live video straight into driving actions with zero hand-coded rules
+in between. Now look at what Tesla shipped just days earlier. On November 21st, 2026,
+Tesla started rolling out full self-driving version 15 posting that it was upgrading every
+part of the end-to-end driving network. Tesla claimed 25 times better handling of safety
+critical cases although its release notes didn't publish the baseline numbers behind that claim.
+But let's be clear about where consumer cars actually stand legally. In Tesla's third
+quarter 2026 filing the document states plainly for full self-driving supervised
+active driver supervision required and notes that the software does not make the vehicle autonomous.
+So what does end-to-end actually mean when Tesla says it? For years, self-driving teams split
+driving into separate blocks of handwritten code. One chunk just to spot cars and another chunk to
+plan a route. At an international computer vision conference in October 2025, Ashok Eluswamy explained
+the complete switch Tesla made instead. We switched to having a single large end-to-end
+neural network that can take in pixels of the sensor data as an input and then just produce
+the next action as an output. Think about how an experienced driver reacts when a ladder falls
+off a truck right in front of them on the highway. You don't stop the car, pull out a binder of traffic
+rules, and phone a call center for advice. Your eyes see the road and your hands steer around it
+because you just know how to drive. That's the exact instinct Tesla built into its neural network.
+Now look at the scale of that compression. On October 24, 2025, Ashok published a technical
+breakdown explaining what goes into the car's brain. Raw video from the surrounding cameras
+plus vehicle speed, audio, and navigation adds up to roughly 2 billion pieces of input data.
+One single network squeezes all of that down to just two outputs. How much to steer and how
+much to press the pedals. So how does training wire all of those layers together under the hood?
+First, raw video frames and driving signals flow straight into one connected network. Second,
+there are no handwritten traffic rules in the middle telling the car how to handle a weird
+intersection. Third, whenever the network makes a wrong move during training, the error signal
+runs backward through every layer at once. As Ashok wrote in that October 2025 post,
+the gradients flow all the way from controls to sensor inputs, tuning the whole brain together as
+one piece. Fourth, out on the street, that trained network reads live video and outputs
+smooth steering and pedal commands on the spot. That's why groctomus makes total sense once you
+see how the car works. Because an end-to-end network learns straight from moving pixels to
+raw actions without hard-coded traffic rules, you can point that exact same method at a computer
+monitor instead of a windshield. Swap the cameras for live screen video, swap the steering wheel
+for a mouse and keyboard, and suddenly Tesla's self-driving playbook is playing Diablo 4.
+That's literally what Ashok meant on December 1st when he wrote in his post that it takes in
+streaming video input and produces mouse and keyboard actions just like a person.
+The same architecture that drives down a freeway is now running a cursor. Still, a car and a computer
+screen are only two interfaces. What happens when Tesla plugs that exact same visual brain
+into a walking humanoid robot? Most AI labs build separate models for separate jobs,
+so every new machine starts from zero. Tesla is doing the exact opposite by sharing one visual
+brain across self-driving cars and humanoid robots, and now they're pointing that same
+approach at desktop screens. Let me give you the easiest way to picture it. Think of one person
+putting on three different uniforms during the same day. In the morning, they drive a car, at
+lunch, they stock warehouse shelves, and in the afternoon, they work at a computer desk. They
+use the same eyes and the same sense of how objects move in space with different tools in
+their hands. That AI brain doesn't care what the body looks like, whether it's tires on pavement or
+hands on a humanoid, and now a cursor moving across a display. They're one intelligence wearing
+three different suits. Because Tesla wrote that shared architecture straight into its official
+release notes right before Groctimus went live. On November 22nd, 2026, Tesla's full self-driving
+version 15 release notes described an upgraded vision encoder shared between FSD, RoboTaxi,
+and Optimus, which is trained on millions of internet videos for improved generalization and
+data efficiency. Optimus is already moving into real factories too. In its October 21st,
+2026, third quarter update, Tesla confirmed that Optimus production began in Fremont on our high
+volume lines. But let's be honest about where the factories actually are right now. Tesla calls the
+Fremont line early ramp without publishing a unit count, and its Texas Optimus factory is still
+under construction. So how does that shared brain actually work across totally different machines?
+First, the shared vision encoder trains on a ton of real world driving footage and internet
+video until it learns how objects move in the real world. Second, each machine attaches its own
+output controls, steering and pedals on a car, motorized joints and fingers on Optimus,
+or mouse and keyboard signals on Groctimus. Third, whenever Tesla upgrades how that vision
+encoder sees the world, those gains can carry from cars and robots straight over to screen workers
+instead of staying stuck on separate teams. And once one robot masters a task, like folding clothes
+or stocking a shelf, every robot running that network has it too, straight out of the matrix.
+Now look closely at Optimus, especially those mechanical fingers and joints,
+because a shared visual brain doesn't make humanoid hardware easy. Both the real world AI
+and the robotic hands are extremely difficult engineering problems, and neither one ranks above
+the other. Still, look at how big the market is if they pull this off. Global human labor adds up
+to more than 40 trillion dollars a year. And Tesla already has a huge base of paid full self-driving
+drivers helping fund the exact same real world AI engine aimed at both factory floors and office
+desks. If you're enjoying this video so far and want to support the channel, the quickest
+thing you can do is clicking subscribe. It's completely free and goes a very long way. Thanks
+so much. I genuinely think most people following AI closely still underestimate how fast one vision
+stack changes both physical and digital work. But fast visual reflexes can only take you so far
+on their own. Dodging monsters in a live game is one thing while planning a multi-step office
+project or a deep strategy is another problem completely. So how does a reflex model handle
+slow strategic thinking and what actually ran on December 1st versus what is still sitting on
+Elon's roadmap for 2027? If you want an AI to run a real office job or beat a deep video game,
+pure reflexes won't cut it. You need split-second instincts on the mouse and keyboard paired with
+slow, careful reasoning for the big picture. And we also need to be totally clear on what actually
+ran live on stream versus what is still just the plan for later. Picture a basketball player
+running a fast breakdown the court. Their hands and feet react in split seconds on muscle memory
+while the coach on the sideline watches the whole game and calls the plays.
+That's the exact two-speed design Elon Musk laid out months before Groktimus ever appeared.
+Back on March 11th, 2026, Musk posted about an earlier joint effort writing that
+macro hard or digital optimus is a joint XAI Tesla project. In that post, he broke the mind
+into two speeds. Digital optimus AI being system one for fast instinctive reactions
+and Grok being system two for the deeper thinking part of the mind.
+He compared Grok to advanced turn-by-turn navigation directing a fast screen model
+watching the past five seconds of live display video. And he wrote in that same post,
+in principle, it is capable of emulating the function of entire companies.
+In that same March post, Musk wrote that the setup would run on Tesla's 4th generation
+car computer called AI4, which he priced at $650 paired with sparing use of XAI's pricier
+Nvidia hardware. Remember that $650 figure was Elon's own March statement for that project
+and nobody has independently verified it. So how does that two-speed loop work in practice?
+First, the fast video to action model watches your live screen continuously
+and handles routine clicking and typing right on the spot. Second, whenever a job hits real
+strategic judgment like optimizing a character build or untangling a tough financial model,
+the system calls up a reasoning model like Grok. Third, Grok sends back the overall plan
+and the fast model keeps executing live without pausing every single click for a trip to a cloud
+server. Think of it like moving from an old shared mainframe where you rent server time for
+every tiny move to owning a fast personal computer on your desk. As local AI chips keep
+getting stronger over the next few years, I expect the local action model to handle more of that
+daily workload on its own. Just like a Tesla on full self-driving doesn't call the cloud to turn
+a corner. But hold on, because this is where people on the internet jump way ahead of what's
+actually been shown. Did Groktimus actually run on a $650 car chip during the December 1st
+live stream? We simply don't know. None of the December 1st posts from SpaceX Super Intelligence,
+Tesla Super Intelligence, Ashok, or Musk said which computer ran the broadcast, how many
+parameters the model has, or what its delay time was. Even more important, none of those
+December 1st posts called Groktimus a rename of digital optimus or macro hard.
+Now look at Elon's earlier gaming posts and you'll see why we have to keep those separate.
+On October 10th, 2026, he posted that digital optimus can play about halfway through the
+Diablo campaign so far just by looking at the screen like a human. On November 20th,
+2026, he posted, Tesla's AI running on our little AI4 computer can now reach Torment 2 in Diablo.
+Two days later, he posted that your car's AI4 chip could reach Torment 2 and would probably
+soon hit Torment 12. Every single one of those earlier posts had zero gameplay video attached.
+So December 1st was the first time they actually put a live stream in front of the public,
+and Musk himself called it an early beta. As for a physical optimus robot playing games,
+his November 29th post was clearly a 2027 plan. Next year, optimus will be able to play video games
+in real time while using Grokt for overall character build optimization and strategy.
+That is a forward target for 2027 and it hasn't shipped yet. Still, pairing live pixel reflexes
+with deep cloud reasoning is how an early gaming beta turns into a serious desktop worker.
+So if the tech and the two-speed plan are that strong, what do Elon Musk's companies actually
+own that puts them ahead of OpenAI and Thropic and Google? And why get a Tesla shareholder push
+back publicly just an hour after Tesla Super Intelligence posted? Plenty of labs can train a
+smart chatbot and plenty of startups can film a robot prototype in a clean lab. Almost nobody
+on earth owns a million-car data fleet, gigantic training power, a frontier reasoning model,
+and high-volume robot factories inside the same group of companies. Picture a bakery that owns
+the wheat farm, the flour mill, the ovens, and the delivery trucks instead of paying outside
+middlemen at every step. You move way faster, you don't pay extra markups, and every piece
+helps the next one. But there is a real catch here. Half of this whole setup belongs to a
+private company and the other half belongs to public stockholders. Now start with what
+public Tesla actually brings to the table, straight from its October 21,
+2026 third quarter financial update. Tesla ended that quarter with more than 1.7 million
+active paid full self-driving subscriptions. Over in Europe, the software is active across
+nine European Union countries covering more than 100,000 customers. Together, those European
+drivers have logged nearly 100 million miles since initial approval. On the driverless side,
+Tesla's RoboTaxi service has reached nearly 2 million cumulative unsupervised miles,
+with driverless cybercab rides running in Austin since September 3,
+2026. And Grok is already live inside CyberCab, letting riders manage email and calendars
+hands-free by voice. I break down this entire SpaceX and Tesla vertical integration playbook
+in my book, Master Plan, What Elon Musk is Really Building, and you can find links to it in the
+description and the comment section below. Now what kind of compute power and cash is actually
+backing all of those driving miles? In Texas, Tesla already has more than 225 megawatts of
+live AI training compute running across its Cortex data centers, enough electricity to power
+a mid-sized American city. In that October update, Tesla stated it plans to reach 400 megawatts of
+superintelligence training compute by the end of the year, supporting the development of both vehicle
+and humanoid robot autonomy software. Remember that 400 megawatt mark was a year-end target,
+and Tesla hasn't confirmed hitting it yet. Behind those data centers, Tesla reported over
+$45 billion in cash and short-term investments. The company also brought in about $28 billion
+in quarterly revenue to fund that build-out. Now look at the private half of this joint team.
+On February 2, 2026, SpaceX acquired XAI, putting rockets, space-based internet,
+the X platform, and Grok inside one private company. Musk's public memo didn't publish the
+dollar price, and major outlets disagreed on XAI's valuation. Both Reuters and the BBC reported
+SpaceX at $1 trillion. On XAI, Reuters reported a $250 billion valuation. The BBC put XAI at half
+that figure, reporting $125 billion. In October 2026, Musk said he would rename the AI division
+to SpaceX Superintelligence, the exact account that fired up the Grokthamus livestream.
+But that split between public Tesla and private SpaceX is where real shareholder tension hits fast.
+Public Tesla supplies the driving fleet, the vision to action tech, the cortex compute,
+and the robot lines, while private SpaceX owns SpaceX Superintelligence and Grok.
+About an hour after Tesla Superintelligence posted on December 1, 2026, an investor named Hans C.
+Nelson, who wrote that he owns more Tesla shares than SpaceX shares, spoke up publicly on X.
+He objected to Tesla's vision-to-actions model being used by SpaceX SI, writing that Tesla
+shareholders need to feel like they are going to be compensated fairly for it.
+That's one shareholder's view, and it brings up a very real question for investors. When these
+joint teams built something like Grokthamus, who owns the tech, and how does public Tesla get
+paid? Because when you step back and look at the whole setup, these two companies feed directly
+into each other. Public Tesla's cars generate visual edge cases and cash flow that pay for
+Cortex Compute and robot factories, while private SpaceX Superintelligence contributes Grok,
+along with X's real-time information layer and joint engineering.
+Together, the group is building one machine with two jobs. Produce intelligence and execute it in
+the real world. No competing AI lab owns a million-car data flywheel and humanoid production lines
+right beside a frontier reasoning model. That's why I believe the Musk industry is built to
+deliver the best intelligence-to-cost ratio in both the digital world and the physical world,
+as long as these early beta demos turn into real, reliable products and public Tesla
+shareholders get a fair deal. Now go back to that live Diablo screen from the start of the video,
+with the cursor snapping across the map and nobody touching the mouse. On the surface,
+it looks like a fun, early beta video game demo. Really, it's the moment desktop work
+joins the exact same end-to-end pipeline as self-driving cars and humanoid robots.
+One intelligence runs three different bodies. Tires on the road, hands on the factory floor,
+and a cursor right on your desk. The work on your screen and the work in the room are
+becoming the same engineering problem, and this whole thing is just getting started.
+YouTube has this new crazy algorithm where it knows exactly what video you would like to
+watch next based on AI and all of your viewing behavior. And the algorithm says that this video
+is the perfect video for you. It's different for everybody watching right now. Check this video
+out and I bet you might love it. Thank you so much for watching. I hope this video was
+informative and helpful, and we'll see you on the next one. Take it easy everybody. Bye-bye.
