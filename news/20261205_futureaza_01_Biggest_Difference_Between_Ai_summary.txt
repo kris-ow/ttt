@@ -1,0 +1,39 @@
+Channel:     futureaza
+Title:       The Biggest Difference Between AI and Dot-Com
+URL:         https://www.youtube.com/watch?v=tToiMLRS_ws
+Published:   2026-12-05 13:00 UTC
+Summarized:  2026-12-05 14:16:25 UTC
+Model:       claude-sonnet-5-5 [cli]
+Cost:        $0.00000 (27269 in / 2049 out tokens, subscription)
+Relevance:   tangential — The video is mainly a general discussion of whether AI is a bubble, with Musk's Colossus build-out, Grok, Starlink and Tesla Megapack mentioned only as supporting examples.
+Topic:       none
+Categories:  SpaceX — AI & Compute, Energy, Market & Competition, SpaceX — Starlink
+────────────────────────────────────────────────────────────
+
+Host Brian of Futureaza talks with Phil Beisel, a former Apple employee and early Rivian software engineer, about whether AI is a bubble comparable to the dot-com era. Beisel argues it is not close to bursting: demand is growing far faster than in the CPU era, companies are generating real revenue, and the binding constraint is power and compute supply rather than demand.
+
+## SpaceX — AI & Compute
+1. **Demand growth versus the CPU era:** Beisel says compute grew about 60% per year in the CPU era, while his own graph of the GPU era shows roughly 350% per year over about five years. He argues that even if efficiency gains pulled this back to around 200%, it would still dwarf the CPU era. He attributes growth to wider adoption plus higher "intensity", meaning bigger models, more tokens per prompt, and agentic AI running around the clock. He gives an example of a larger model needing 10x the compute for the same prompt.
+2. **Supply and power as the real limit:** Beisel says any bubble-ending risk is on the supply side. If supply cannot keep up, he expects sharply curtailed use and rising prices. He says grid power is not close to sufficient, with grids growing only about 2-3% per year, and behind-the-meter options such as solar and gas turbines (like those at Colossus) are limited. He cites Elon Musk's push for space-based compute as a response to this.
+3. **Colossus build rate:** Beisel says Musk is adding about 0.5 gigawatts of compute per month at Colossus and will soon move that to about one gigawatt per month. He recalls a power-plant engineer friend saying Tesla's planned half-gigawatt for Cortex would equal about half of what his city requires.
+4. **Grok anecdotes as demand evidence:** Beisel describes asking Grokbot a simple question about a user's missing app logs and getting a deep, agentic answer. He also describes asking it why a Starlink user's connection changed from direct to upstream. He says it read his source code and inferred the user had installed Wi-Fi on a boat, matching the network name to a public boat registration in Rhode Island. His point is that simple questions can trigger enormous GPU work. Brian adds that Grok helped him find a lost hat using details such as the Tesla he drives.
+
+## Market & Competition
+1. **Not a dot-com repeat:** The hosts contrast the dot-com era, when companies were valued on eyeballs and circular revenue arrangements, with today's AI companies that are collecting real revenue. Beisel points to Anthropic's coding revenue, calling it the fastest potential revenue-growing company on Earth. They argue chipmaker-for-equity deals are not fake money, that consolidation is not a bubble signal, and that paying customers will not disappear if weaker players fail.
+2. **Bubble framing:** Beisel says every big market opportunity is technically a bubble, but AI is "sitting in the locker room" and the more people call it a bubble, the less likely it is near bursting. Brian's own concern is a drop in output quality under compute constraints rather than a crash, citing a recent degraded Grok image-generation outage.
+
+## Energy
+1. **Megapack as grid stabilizer:** Beisel mentions big battery packs, whether Tesla's or others', as a way to stabilize and smooth behind-the-meter power for data centers.
+
+## SpaceX — Starlink
+1. **Starlink usage:** Beisel describes direct (Starlink Mini or residential) versus upstream connections (airline or cruise Wi-Fi) as use cases in his network-performance app. This is anecdotal and carries no company data.
+
+Notable quotes and data:
+- Beisel: compute grew about 60% per year in the CPU era versus about 350% per year in the GPU era (his own graph).
+- Beisel: even a pullback to around 200% growth would be far above the CPU era.
+- Beisel: a larger model could need about 10x the compute for the same prompt.
+- Beisel: Musk is building about 0.5 GW per month at Colossus, moving toward about 1 GW per month.
+- Beisel: grid power grows only about 2-3% per year.
+- Beisel: "We're not like in the first inning. We're sitting in the locker room waiting to take the field."
+- Beisel: if supply cannot keep up, expect "dramatic curtail of use and dramatic rise in prices."
+- Brian says Kalshi sponsors him and cites AGI-before-2028 contracts (promotional).
