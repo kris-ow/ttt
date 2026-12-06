@@ -1,0 +1,240 @@
+Channel:     farzad-fm
+Title:       Elon Musk's Urgent AI Move Reveals SpaceX's Endgame
+URL:         https://www.youtube.com/watch?v=87Z31496DEA
+Published:   2026-12-06 20:00 UTC
+Fetched:     2026-12-06 21:08 UTC
+
+────────────────────────────────────────────────────────────
+
+SpaceX owns one of the biggest AI supercomputers on earth. So why is Elon Musk begging on X to rent
+someone else's chips? Because SpaceX is now a public company worth nearly 1.8 trillion dollars.
+What just happened hits tech stocks and your AI costs. By the end of this video you'll know how
+falling chip prices and a desperate shortage happen at once and what this means for SpaceX long-term.
+So on December 4th, 2026, the research firm Semi Analysis rattled investors. Rental contracts
+for NVIDIA's newest GPUs, the specialized chips running AI, eased 10% from October to November.
+They posted, For many contracts, it's the first time we're seeing prices ease off.
+But the next morning, December 5th, Elon Musk posted in reply,
+SpaceX is seeing GPU rental prices increase significantly for large blocks of GPUs
+with high-quality networking. Six minutes later, the analyst account AI Thesis
+quote posted him and asked, Does that sound like a compute glut to you?
+That same post ended with, Not all compute is created equal.
+A compute glut just means too much AI computing power sitting empty. And Wall Street was already
+spooked. On December 4th, shares of AI cloud company CoreWeave dropped about 12% in one day
+after a report that OpenAI trailed its revenue target. And Elon went even further in that same
+post. He wrote that SpaceX desperately wants outside computing power for its AI assistant,
+Grok, so that we can focus all unrented Colossus 2 on training. Please reach out to us if you
+have any available right now. Now, if you haven't followed SpaceX closely, you might still
+think it only builds rockets. SpaceX went public on the NASDAQ on June 12th, 2026. Today,
+its super intelligence division owns Grok, the X platform, and the coding tool Grok build.
+So how do those AI tools actually run? They run on GPUs, specialized chips built to crunch massive
+piles of math at once. Because those chips cost a fortune, companies either buy them outright or rent
+them by the hour from data center operators. That's why SpaceX built Colossus 2, its giant
+AI supercomputer across Memphis, Tennessee and South Haven, Mississippi. By Elon's October 31st
+count, it already had about 770,000 NVIDIA Blackwell chips installed with more halls scheduled.
+On November 29th, SpaceX connected it straight to the Tennessee Valley Authority power grid.
+Think about how crazy that is. SpaceX is running hundreds of thousands of the newest AI chips
+on a utility power grid, and it still wants outside chips right now. How can falling rental
+prices and surging prices for huge clusters both be true at once? Now look at the very next post
+in semi-analysis's December 4th thread. Investors panicked over the 10% headline, but semi-analysis
+started post 2 by saying, this isn't weak demand. Demand remains strong. So why do two-year rental
+contracts for NVIDIA's newest Blackwell chips ease off in November? Because for most of 2026,
+the shorter rental market barely worked at all. Lenders wanted safe five-year deals with
+giant cloud companies, so buyers who only wanted chips for a year or two had almost no supply and
+paid distorted prices. But semi-analysis says a ton of new supply is finally coming online for
+2027. Their thread points to more than 600 megawatts from NVIDIA's partner cloud program,
+and about 300 megawatts of capacity freed up for new tenants under updated US export rules.
+They also estimate SpaceX plans to build 3 gigawatts aimed at short-term compute sales.
+That's their read on the market, and it explains the dip. Normal inventory finally
+showed up for shorter contracts, so buyers could actually negotiate a fair price.
+I'm looking for great sponsors to partner with, brands aligned with the kind of content I make.
+If that's you, reach out at farzod at mail.grokbot.com. Now, once you see why shorter
+contracts cooled off, the market split makes total sense. There is no single price for renting an
+AI chip anymore. Picture real estate in a major city. Let's say you look at two properties in
+the same town. Renting a single studio apartment in an outer suburb can get cheaper in the exact
+same month that renting an entire connected skyscraper floor downtown gets way more expensive.
+They're both square footage, but they're for completely different buyers.
+That's the exact split Elon Musk described. Back on November 28th, he posted,
+the rental price for large coherent blocks of compute configured for high bandwidth training
+is increasing, sometimes very significantly. He added that prices are dropping for small blocks
+below about 5,000 chips where network speed matters less. Still, he wrote, overall,
+the average rental price per GPU for SpaceX compute is rising. On public hourly rental boards
+on December 5th, small blocks of older H100 chips ran roughly $3.50 to $4.50 an hour,
+while newer B300 chips sat around $9 to $13 an hour. So why don't I buy the AI crash narrative
+when small block prices soften? Because in economics, there's a rule called Jevons Paradox,
+which says when something useful gets cheaper, people use way more of it. Think about reusable
+rockets. Once SpaceX made launches cheaper and faster, demand didn't dry up. It exploded. Cheaper
+everyday compute does the exact same thing for AI tools. But if smaller blocks below 5,000 chips
+are getting cheaper, why can't an AI lab just rent 20 cheap clusters and stitch them together
+instead of paying up for one giant haul? Because wiring changes the physics of the entire machine.
+On December 5th, AI thesis nailed it in his post. 100,000 GPUs scattered across different
+data centers are not equivalent to 100,000 GPUs interconnected as a single supercomputer.
+That sentence explains the whole price split. Here's why. Think of 100,000 factory workers
+building one giant jet engine together on a single fast assembly line with instant intercoms.
+Now compare that to 100,000 workers locked in separate garages across town who have to
+mail parts back and forth before anyone can make the next move. Same number of workers,
+totally different output. To build a coherent cluster that acts like one massive brain,
+NVIDIA starts right inside a single cabinet. Its liquid-cooled Grace Blackwell cabinet links
+72 Blackwell GPUs with 36 Grace CPUs, the central processors that manage general work.
+Now inside that cabinet, NVIDIA uses NVLink, a dedicated high-speed highway wired straight
+between the chips. That link moves 130 terabytes per second across the cabinet,
+which works out to 1.8 terabytes per second for every single GPU. That is more than 14 times
+faster than standard computer slots. Because data flows that fast, those 72 chips stop acting like
+separate servers and behave like one giant GPU. But one cabinet is just to start when you're
+building a frontier AI model. To link hundreds of thousands of chips across a whole building,
+you need 800 gigabit network cards and a ton of optical fiber so every rack stays in sync.
+Split those same chips across separate buildings or weaker switches and data jams up in transit.
+So what number do AI builders actually care about? They care about how much real math gets
+done for every dollar spent. Think about renting a bulldozer for a job site. Let's say you pay $50
+an hour for a bulldozer that actually digs most of the hour. Now compare that to paying $33
+an hour for one stuck waiting at a narrow bridge almost the entire time. The cheaper
+hourly rate ends up costing you way more per scoop of dirt. Now look at NVIDIA's own fleet
+data released on December 4th, 2026. Across nearly 55 million GPU hours of real training runs,
+ordinary large AI model training averaged only about 17% of the chip's peak math power.
+On an average run, more than four-fifths of the chip's theoretical math speed sits unused.
+That's a ton of wasted compute. On the best-tuned training runs NVIDIA measured though,
+that efficiency reached 30 or 40 percent, roughly double the useful work you get from an average
+run. As AI thesis posted on December 5th, poor networking means expensive GPUs sitting idle
+waiting for data. He gave a simple example. You can pay 50% more per hour for a fast cluster
+and still lower your total training bill if your chips stay busy. So when Frontier Labs pay
+rising rates for SpaceX's massive clusters, they aren't overpaying. They're buying speed and cutting
+down on wasted hourly rent, which makes SpaceX's December 5th post sound even weirder. If tightly
+wired training halls are that valuable, why is SpaceX desperately asking to rent someone else's
+chips for grok? Because AI computing has two completely different jobs and mixing them together
+wastes your most valuable hardware. The first job is training, the heavy all-hands process
+of teaching an AI model's brain from scratch. The second job is inference, the everyday work
+of using that finished brain to answer your prompts or run an AI agent. Think of training
+like filming a massive blockbuster on one giant studio lot where every camera and crew member
+has to stay completely in sync. Now think of inference as streaming that finished movie to
+millions of separate living rooms at once. During training, every chip holds part of one shared
+mathematical brain and has to trade updates nonstop before the next step can run. During inference,
+your chat runs on a small group of chips that never needs to talk to the chips answering my
+chat in another city. And SpaceX literally builds Colossus 2 around that exact divide.
+Back on October 31st, 2026, Elon walked the Memphis campus and laid out the halls on X.
+Two training halls, Macro Harder and Mini Hard, each already hold 220,000 GB 300 chips
+wired with 800 gigabit network cards plus a third existing hall called Macro Hard.
+A fourth training building called Gun Range was scheduled for the same setup. Then he described
+a planned inference building called SPAM built for around 200,000 chips and wrote it is
+configured for inference. So much simpler networking and less than half the fiber.
+If you're enjoying this video so far and want to support the channel, the quickest thing you can
+do is clicking subscribe. It's completely free and goes a very long way. Thanks so much.
+Now those two newest halls, Gun Range and SPAM were still on Elon's schedule toward a year
+end target of around 1.2 million Blackwell chips and SpaceX hasn't confirmed them online yet.
+Meanwhile, SpaceX has been racing to get utility scale power into that campus. On November 29th,
+Elon posted video of SpaceX connecting Colossus 2 to the Tennessee Valley Authority at half a
+megavolt, saying it will add almost a gigawatt of additional power. ABC 24 Memphis covered it
+days later. Well, a major data center in Whitehaven is not connected to the Tennessee Valley
+Authority power grid. So SpaceX CEO Elon Musk, who you just mentioned, announced Sunday that the
+company's Colossus 2 facility in Whitehaven is now receiving power from the TVA. The one million
+square foot data center is all part of SpaceX's push to expand its artificial intelligence
+infrastructure. Now, according to Musk, the connection will provide nearly one gigawatt of
+additional power. TVA officials announced that the project also includes large scale battery
+storage to help support grid reliability and keep power affordable across the region.
+So that grid connection puts serious utility power behind a massive operation.
+Across all its sites, SpaceX's official installed chip capacity already reached 1.7 gigawatts by
+September 30th. On top of that, its original Memphis site held about 230,000 Nvidia chips
+in October. Think about why Elon asked to rent outside inference chips on December 5th.
+Running everyday grok prompts on an 800 gigabit training hall is like using a Formula 1 race car
+to deliver pizzas. Every hour, SpaceX moves grok inference onto cheaper outside chips,
+frees up Colossus 2 for two way more valuable jobs. First, SpaceX can train its own next
+frontier models, including grok 5, which hasn't launched yet. Second, it can rent out its
+tightly wired training halls at rising prices to huge outside buyers. Back on November 28th,
+Elon even posted, Google has expressed interest in renting more compute from us.
+That's just interest, of course, and no signed deal has been announced. But if huge connected
+clusters have that much pricing power, why did pure play AI cloud company Coreweave just drop
+about 12% in a single day? Because owning a bunch of GPUs won't save you when you're buried in debt
+and don't own the AI products running on top of them. Now look at Coreweave, led by CEO Michael
+Intruder. Coreweave actually runs more than 1.7 gigawatts of active power and sits on more than
+130 billion dollars of backlog. On paper, that sounds massive. But look at the balance sheet and
+the problem is obvious. Coreweave carries nearly 47 billion dollars in debt. In the third quarter
+of 2026, it lost more than 700 million dollars, and its interest payments alone were four times its
+operating income. Even worse, Coreweave has no AI assistant or platform of its own. More than 22
+billion dollars of its backlog is tied to OpenAI, which is still private. Reports say OpenAI ended
+November with about 50 billion dollars in annualized revenue. That was flat for two months and nearly 20%
+below its internal target. So when a major customer slows down and smaller rental prices cool off,
+a landlord loaded with debt gets hit hard. Now compare that setup to newly public SpaceX.
+In the third quarter of 2026, SpaceX pulled in nearly 15 billion dollars in revenue,
+more than double the year before. It also generated nearly 3 billion dollars in operating income.
+Even better, SpaceX owns the whole stack underneath its compute. It has rockets and Starlink,
+plus the supercomputers and its own superintelligence products like Grok,
+Grokbot, X, and Grokbuild. If outside rental demand ever dips for a quarter,
+SpaceX can point those exact same chips straight back at training smarter models for itself.
+Still, I want to be completely straight with you about SpaceX's own risks,
+because the public filings show real pressure here too. SpaceX spent more than 48 billion
+dollars on capital investments in the first nine months of 2026, with over 80% going into its
+superintelligence build out. Even after a profitable third quarter, it still carried a
+nine-month net loss of more than 400 million dollars. On top of that, almost 24 billion dollars
+of data center gear wasn't placed in service yet. One unnamed customer also made up over a third of
+third quarter revenue, and SpaceX's 180-day share lock-up ends on December 8th, 2026,
+freeing up hundreds of millions of shares to trade. Competitors have plenty of cash too,
+and Thropic went public on November 19th, raising more than 90 billion dollars plus 26 billion
+dollars from tech giants including Nvidia, Google, and Microsoft. By September, Oracle had already
+delivered more than 600 megawatts at OpenAI's Stargate site in Abilene, Texas. So if trillions
+of dollars are chasing massive training clusters, what actually stops rivals from copying Colossus 2
+next year? Because you can copy AI software in seconds, but you can't copy a power grid or a
+local zoning vote. Here's how I think about the next decade of AI. Models get cheaper and easier
+to copy over time until they feel almost like running water coming out of a tap. Once a great
+model costs almost nothing, people stop paying a fortune for a slightly smarter brain. The money
+stays with whoever owns the power plants and the pipes underneath. In AI, that means owning
+the computer and the energy generation. This exact strategy of owning the physical stack underneath
+AI is a huge part of what I break down in my book, Master Plan, What Elon Musk is Really Building,
+which is linked in the description below. That's why raw construction speed is such a huge advantage.
+SpaceX's June prospectus noted that building a typical large data center from scratch
+takes about two years. SpaceX brought its first cluster in Memphis online in just 122 days.
+Then it got the first cluster at Colossus 2 running in only 91 days. SpaceX's core strength
+is working right through massive physical bottlenecks. Even SpaceX is running into
+real physical limits on Earth. Look at Terafab, the joint chip venture SpaceX and Tesla launched
+in March, with almost 17 billion dollars committed to phase one in August and a long-term price tag
+Elon says could top 100 billion dollars. On December 3rd, Automotive World cited the
+information, Terafab's first extreme ultraviolet chip making machine from ASML,
+the Dutch chip making equipment company, slipped from late 2026 into early 2027
+because its test line at Data Texas in Austin isn't ready. Elon even acknowledged on SpaceX's
+October earnings call that he doesn't know whether volume production in 2028 will hold.
+And power and land are getting even tougher politically. Outside Memphis, the Wall Street
+Journal visited Colossus 2 in October and documented local residents raising concerns
+over the campus footprint and community impact. Now look at Cochise County, Arizona, where SpaceX
+wants to build Colossus 3. That proposed 9 building campus would cost around 50 billion dollars.
+At full build out, it is planned to scale up to 6 gigawatts. County planning staff recommended
+approving the permit with 13 conditions ahead of a December 9th vote, but they also logged
+more than 1,000 public comments that were overwhelmingly opposed. Arizona Attorney
+General Chris Mays even asked the county to delay the vote, so Colossus 3 is still unapproved.
+Personally, I think the way you went over local towns is by sharing the AI profits directly with
+the zip code, lowering electric and water bills so neighbors actually feel the upside.
+But if Earth's power grids and zoning boards keep throwing up walls,
+how does SpaceX keep scaling compute over the next decade?
+SpaceX is already putting the permits and hardware in place to move computing off the planet.
+On November 25th, 2026, the Federal Communications Commission, the FCC, granted SpaceX a partial
+license for Starmind, its planned orbital data center network of up to 1 million
+satellites in low Earth orbit. Now zero Starmind satellites are flying today. The
+license covers backup communications with strict milestones requiring at least one
+satellite operating by November 25th, 2033 or the permit voids, though SpaceX says it
+plans to start launching in 2027. Now six days later on December 1st,
+Nvidia and SpaceX unveiled the computer built to ride on those satellites,
+Nvidia Kyber Galaxy. Again, this is planned 2027 hardware still on the ground today.
+In Nvidia's December 1st press release, Vice President Ian Buck wrote,
+design in partnership with SpaceX, Kyber Galaxy will bring Vera Rubin accelerated
+computing into orbit. It packs 72 next-generation Rubin GPUs and 36 Vera CPUs into a cable-less
+radiation-tolerant system at one-third the size of its ground-based rack, built to plug into
+solar-powered SpaceX satellites with liquid cooling loops and deployable radiators.
+In that same release, Elon Musk wrote, the most economically compelling place to put compute
+will be space. And unlike any other AI company on Earth, SpaceX owns Starship.
+In the third quarter of 2026, Starship already completed its first revenue-generating flight,
+delivering 26 next-generation Starlink satellites. That single mission added about
+10 times the capacity of a typical Falcon 9 Starlink launch. No other AI company has a
+heavy reusable rocket capable of launching solar-powered data centers into orbit.
+So bring it all back to Saturday morning, December 5th. That contradiction from the opening makes
+complete sense now. Falling prices for small scattered chip blocks and rising prices for
+massive tightly wired training clusters are two completely different markets.
+Renting cheaper outside chips for Grok inference today frees up Colossus 2 for what it's
+actually built for. Frontier training and high-paying outside customers.
+Now here's what this means for SpaceX long term. Software models will keep getting
+cheaper and easier to copy, while giant tightly wired compute stays really hard to build.
+SpaceX still has to prove it can manage massive capital spending,
+local permitting fights, and chip factory delays. Even with those risks, my bet is that SpaceX
+becomes the dominant inference provider over the next five years, and it won't be particularly
+close. Because over time, why pay someone else for intelligence when the company that owns the
+physical computers and the rockets can deliver it faster and cheaper? YouTube has this new
+crazy algorithm where it knows exactly what video you would like to watch next based on
+AI and all of your viewing behavior. And the algorithm says that this video is the perfect
+video for you. It's different for everybody watching right now. Check this video out and
+I bet you might love it. Thank you so much for watching. I hope this video was informative
+and helpful and we'll see you on the next one. Take it easy everybody. Bye-bye.
