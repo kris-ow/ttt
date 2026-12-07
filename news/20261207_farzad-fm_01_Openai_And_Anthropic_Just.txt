@@ -1,0 +1,321 @@
+Channel:     farzad-fm
+Title:       OpenAI and Anthropic Just Sounded the Same Alarm
+URL:         https://www.youtube.com/watch?v=BC-f_ovfzgI
+Published:   2026-12-07 05:45 UTC
+Fetched:     2026-12-07 06:09 UTC
+
+────────────────────────────────────────────────────────────
+
+Two of the fiercest rivals in artificial intelligence, OpenAI and Anthropic,
+just published the same joint statement on their websites. They announced that researchers at each
+lab testing unreleased AI models separately found weaknesses in some of the cryptography that
+protects the internet. And because of what those models uncovered, both labs are pulling their own
+security migrations forward from several years out to the first half of 2027.
+So let me explain why those two companies coordinating on the exact same warning
+is such a massive deal for you. Cryptography is the mathematical lock that scrambles your data
+as it travels across the web, so anyone intercepting the connection cannot read your banking sessions or
+your login passwords. When Anthropic posted that joint statement on X on Saturday, December 5th,
+2026, and Sam Altman reposted OpenAI's copy, they confirmed those math flaws have always existed.
+But by Sunday, December 6th, 2026, Axios and Reuters both reported that Washington asked the
+labs to pause that cryptography work, and they conflict on whether the labs actually did.
+And that clash hit on the exact same weekend that the US Attorney General went on television
+to address NVIDIA while its quarterly report still sits unfiled. At the same time, South
+Korea's record $62.98 billion chip export month ran straight into the first benchmark storage
+memory price drop in 23 months, right as semi-analysis claimed Google's newest chip
+delivers more than twice the performance per dollar of an older NVIDIA rack on AI agent workloads.
+So today we're going to look at what is actually breaking in the security and
+hardware backbone of the AI economy, and what isn't. You'll see what OpenAI and Anthropic really
+found inside internet encryption math, and why the Attorney General's Sunday comments on NVIDIA
+don't close its unfiled quarterly report or its supplier exposure. You'll also see what that
+memory price drop and a proposed US tariff mean for the chip cycle, plus how Google's 7th
+generation TPU stacks up against NVIDIA on performance per dollar. Now let's start with
+story one, because one line in OpenAI and Anthropic's statement explains why your bank
+login is still safe tonight. So look at the exact words OpenAI and Anthropic published on
+their website pages on Saturday, December 5th, 2026. Right after disclosing that their unreleased
+models found weaknesses in internet cryptography, both pages write that those flaws do not affect
+NIST's post-quantum standards, and they aren't an immediate threat to the public.
+Now that single sentence is why your bank session is still working right now,
+and why Axios wrote in its Sunday report that the labs have not cracked encryption.
+But if your logins are not broken tonight, why would two rival AI labs suddenly cut years off
+their security schedules and rush to rebuild their own systems by the first half of 2027?
+So to see why, think about what it actually means when both labs write on their pages that
+these weaknesses are in the underlying mathematics and have always existed.
+Most software bugs happen because a programmer typed a bad line of code in a recent update,
+and you fixed that by sending out a quick software patch. Here, the code worked the
+way it was designed because the flaw is sitting inside the old math puzzle itself.
+So let me explain how that math lock works. Picture a padlock on your front door built
+around a metal maze that everyone assumed had no shortcut. When your browser connects
+to a bank server, both sides agree on a secret key using a one-way math operation that runs
+forward in milliseconds, yet is supposed to take years of computer power to reverse.
+Now let's say someone flies a drone above that padlock and spots a shortcut path
+cast into the metal from the day the lock was made. Because that shortcut is baked into
+the maze itself, you have to take the old lock off the door and swap in a completely
+different lock mechanism. Now before we look at the new lock that replaces that old math,
+I'm looking for great sponsors to partner with, brands aligned with the kind of content I make.
+If that's you, reach out at farzodatmail.grokbot.com.
+So what is the new lock mechanism that replaces those older math puzzles?
+It comes from NIST, the National Institute of Standards and Technology,
+which has standardized a newer family of encryption called post-quantum cryptography.
+That newer family was built to withstand future quantum computers and as OpenAI and
+Anthropic write on their statement pages, those post-quantum standards rely on different math
+principles that do not share these weaknesses. Both labs also note on their pages that these
+findings are unrelated to Anthropic's recent formal math papers on lattice cryptography
+and they cite cryptographer Shafi Goldwasser via a December 4th Fortune report warning that
+slowing legitimate research will not prevent adversaries from making similar discoveries.
+Now think about what OpenAI and Anthropic left out of their December 5th pages. Neither company
+named which specific cryptographic algorithm has the flaw and neither company gave account
+of how many systems are affected. Instead, both labs wrote on their pages that they are
+quote, not publishing our methods or exact discovery timelines, that they have restricted access to the
+findings and tightened security around their most capable models and that they are increasing
+safeguards around their commercial and internal models. So we also need to be crystal clear about
+their timeline for the first half of 2027. That 2027 window is the two labs own plan for
+migrating their own internal systems with critical systems finishing earlier rather than a government
+deadline for the whole internet or a date when encryption stops working. Yet if the labs are
+keeping their methods locked down and migrating their own systems by early 2027, how did the
+US government react when the labs briefed federal officials ahead of time? Both company pages point
+back to a December 2nd government announcement and when you open the official federal documents
+from Wednesday, December 2nd, 2026, you actually find two separate releases that frame the danger
+very differently. In a press release out of Fort Meade, Maryland, the national security agency wrote
+that frontier SI companies have engaged with the US government to responsibly disclose recent discoveries
+that impact the security of some cryptographic systems currently in use. In that December 2nd
+Fort Meade press release, the NSA called those discoveries alongside quantum computing a
+significant threat to cryptographic systems protecting sensitive information and told national
+security system operators and vendors to immediately accelerate their move to post-quantum
+cryptography. But on that exact same day, December 2nd, 2026, a separate joint statement page published
+by the Office of the National Cyber Director, the NSA, and the Cybersecurity and Infrastructure
+Security Agency, or CISA, using the government's term superintelligence wrote that recent SI advances
+do not present an immediate and widespread threat to that cryptography. Now notice how
+neither December 2nd federal document named OpenAI, Anthropik, or a specific algorithm.
+So why did that tension between a long-term national security threat and no immediate
+public breakdown boil over on Sunday, December 6th, 2026? Because two major outlets published
+conflicting reports on those briefings and we have to treat both strictly as reports rather than
+confirm facts. First, Reuters published a Sunday afternoon report citing two unnamed people
+familiar with the matter claiming the NSA is weighing sweeping restrictions on AI cryptography
+work, including a possible rule giving the NSA a first look at major findings. In that Sunday
+report, Reuters wrote that Alphabet's Google, OpenAI, and Anthropik already have paused AI-powered
+cryptography research at the request of the NSA, the sources said. And Reuters wrote that
+Google effectively brought its cryptography research to a standstill in November, the sources said,
+and one of the sources said Anthropik has been in a holding pattern since October.
+But compare that Reuters report with what Axios co-founder Jim VandeHei wrote in his
+own Sunday, December 6th report and posted on X. Axios reported that Anthropik, OpenAI,
+and to a lesser extent Google, told the NSA and the Center for AI Standards and Innovation
+that they are making faster than expected progress. In Axios' written report, the outlet stated,
+they have not cracked encryption, but believe they now plausibly could if they threw enough
+compute at it. And on the question of a research freeze, Axios wrote,
+the Trump administration asked the labs to pause work on this front. It's unclear if all did.
+Neither OpenAI, Anthropik, Google, nor the NSA has published any statement after December 5th
+confirming a pause. So here's why I think Story 1 is such a massive deal for investors.
+Post-quantum cybersecurity providers and cloud operators that upgrade legacy encryption early
+stand to win, while companies sitting on old cryptographic math face real exposure.
+That's just a fact. Now, what to watch next on Story 1 is whether any frontier lab or federal
+agency formally confirms a research pause or a mandatory NSA pre-review rule. But if
+throwing more AI compute at cryptography can threaten the math protecting the internet,
+what is happening right now inside NVIDIA as its legal and accounting pressures collide?
+Story 2. Why is NVIDIA still facing an accounting and supply chain countdown this week even after
+the United States Attorney General went on three Sunday morning television networks to say
+that Justice Department has no evidence today that NVIDIA or Jensen Huang committed a crime?
+On Sunday, December 6th, 2026, Attorney General Todd Blanche appeared on ABC's This Week,
+NBC's Meet the Press, and CBS's Face the Nation. In ABC News' written report on his appearance,
+Blanche addressed whether the Department of Justice has evidence that a crime was committed by Jensen
+Huang or NVIDIA writing in the transcript. And the answer to that, as President Trump said,
+is absolutely not. We don't. In that same ABC News report, Blanche stated that NVIDIA is part
+of the MegaSpeed International case and that they're not the targets, calling NVIDIA a good
+corporate citizen. And in CNN's written report on his NBC Meet the Press interview, Blanche stated,
+we don't have evidence that NVIDIA is violating our criminal laws and we do view them as a good
+corporate citizen. Yet, Blanche put an explicit boundary around that relief. On a later question
+in that same ABC interview, Blanche said his view is based upon the evidence that we have
+right now, meaning that could change tomorrow. So why doesn't a Sunday reprieve from the Attorney
+General close NVIDIA's problem? Because a prosecutor saying there is no evidence of a crime today
+is separate from an accounting and governance failure at the SEC. Think about a restaurant.
+The prosecutor can tell the owner on Sunday morning that there is no evidence today to
+arrest anyone for a crime, while the health inspector still refuses to sign the restaurant's
+quarterly operating certificate until the kitchen fixes its broken inspection logs.
+Three times a year, a U.S. public company like NVIDIA files a quarterly report with the SEC,
+called a 10Q. The fourth quarter goes in the annual 10 Kelvin. If it can't file on time,
+it files a late notice instead. And look at where NVIDIA's filings and stocks stand after Friday's
+session. On Friday, December 4th, before the late notice was accepted, NVIDIA stock closed at
+$138.81 a share. That was down nearly 8%. That Friday, December 4th closed gave NVIDIA a market
+capitalization of $3.35 trillion. 45 minutes after the close, the SEC accepted NVIDIA's late notice
+for the quarter that ended in October. And on NVIDIA's live SEC Edgar list on Sunday,
+December 6th, the newest 10Q is still from August 26th, 2026, so the October report remains unfiled.
+That late filing notice disclosed an independent board investigation opened on November 8th,
+2026, into Jensen Huang's relationship with a former executive of MegaSpeed International,
+employee relationship policy violations, and former executive vice president Ajay K. Puri's
+relationship with a former sales leader at Super Micro Computer, including an export control review.
+In that filing, NVIDIA identified material weaknesses in internal control over financial
+reporting, meaning gaps in its oversight checks such as tone at the top and speak up hotline escalation.
+Because of those material weaknesses, NVIDIA concluded on December 3rd
+that management's prior sign off on internal controls as of January 25th,
+2026, should no longer be relied upon. Even though NVIDIA wrote in the filing that past
+financial statements were not misstated, it checked the box for an extension of up to 5 calendar days,
+which outlets like Tech Eye calculate as running to Wednesday, December 9th,
+2026, though the form itself does not print that calendar date.
+Now while NVIDIA works against that 5 calendar day SEC extension window, what is happening on
+Capitol Hill ahead of Thursday's classified session? On Sunday's NBC Neat the Press,
+Senator Elizabeth Warren attacked Jensen Huang's statements saying,
+that pretty clearly is lying to the American people, which also suggests he is lying to his
+investors, which is a violation of securities laws. CNN reported she told MSNow last Thursday,
+she would start the process of discussing with members whether to issue a criminal referral.
+And CNN quoted Republican Senator Tom Tillis on Commerce Secretary Howard Lutnick,
+what Lutnick has done is undefendable. He needs to go.
+If you're enjoying this video so far and want to support the channel, the quickest thing you can
+do is clicking subscribe. It's completely free and goes a very long way. Thanks so much.
+And that political heat on Capitol Hill leads straight to a scheduled event on the official
+House committee calendar for Thursday, December 10th, 2026 at 2 p.m. in Washington, D.C.
+After House Intelligence Chairman Rick Crawford initially requested December 9th in a December
+2nd letter, the committee's live calendar page, updated December 4th, lists a rescheduled closed
+hearing titled, Foreign CI Threats to Advance U.S. Technology Companies. That official House
+calendar page lists the witness as Jensen Huang, Corporation President, Chief Executive Officer,
+and Board Director of NVIDIA. Since today is Sunday, December 6th, that closed Thursday
+hearing is still ahead of us. But why did SoftBank Group exit a California data center
+company tied to the same Singapore firm in NVIDIA's board probe, MegaSpeed International?
+On Sunday, December 6th, 2026, Nikkei reported following a December 5th report by the
+information that SoftBank had acquired the U.S. entity of a California headquartered data
+center company founded in 2025 called SkyVault AI. According to Nikkei, SoftBank held 33 percent
+of SkyVault AI in July 2026 and wholly owned it by the end of September 2026 before selling all its
+shares by December, stating in a comment printed by Nikkei that it is no longer involved in data
+center projects with SkyVault. So what connected California's SkyVault AI to Singapore's
+MegaSpeed International? Nikkei reported that SkyVault's Chief Technology Officer Dustin Cho
+was previously Chief Technology Officer of MegaSpeed International in Singapore,
+where Alice Huang was managing director. Citing people familiar, the information reported SoftBank
+may have written the investment down, while Nikkei reported from people familiar that MegaSpeed
+had become a U.S. national security concern. Those write-down and motive claims remain
+reports from unnamed sources and the buyer is unknown, but SoftBank's confirmed exit from
+SkyVault is on the record. Now think about the supply chain risk sitting underneath NVIDIA's
+weekend. Customer concentration. Customer concentration means a supplier relies on one
+giant buyer for such a large slice of revenue that any turbulence at that buyer shakes the
+supplier's business. In a December 6th report, the Financial Times wrote that NVIDIA is the
+biggest customer of both SK-Hynix and TSMC, accounting for nearly a fifth of their respective revenue.
+So look at the specific estimates cited in that Financial Times report,
+which Brazilian outlet Oglobo rounded to 20%. Citing filings and estimates, the Financial Times
+reported that NVIDIA accounted for about 15% of SK-Hynix's revenue in the latest quarter.
+In that same Financial Times report, CLSA analyst Sanjeev Rana estimated that for high
+bandwidth memory, NVIDIA's portion could be as high as 70%. Now here is why I think story two
+is so important for investors. Blanche said Sunday the Justice Department has no evidence
+right now that NVIDIA or Jensen Huang committed a crime, and he said that could change tomorrow.
+Meanwhile, shareholders in NVIDIA, TSMC, and SK-Hynix still face real governance and
+concentration exposure until that Form 10Q is filed during the five calendar day window
+and Jensen Huang finishes Thursday's closed house hearing. So if NVIDIA accounts for as much as
+an estimated 70% of SK-Hynix's high bandwidth memory, the ceiling CLSA's Sanjeev Rana gave
+the Financial Times is the memory chip supercycle that powered South Korea's record November exports
+still climbing or is it showing its first price cracks? Story three. How did South Korea just
+post an all-time record 62.98 billion dollars in monthly semiconductor exports at the exact
+same moment that a benchmark storage memory price dropped for the first time in 23 months?
+Before we look at those numbers and a new US tariff proposal, let me explain the three memory
+chips that run the modern economy. DRAM or dynamic random access memory is fast working memory for
+running programs. HBM or high bandwidth memory is a vertical tower of DRAM wired right beside an AI
+processor. And NAND flash is storage memory inside solid state drives and phones that
+keeps files saved when power is off. Now look at the backward looking export numbers out of
+Seoul because on the surface they look unstoppable. According to South Korea's Ministry of Trade
+Industry and Resources as reported on December 1st by the Korea Herald and CNBC, total Korean
+exports in November hit a record of nearly 122 billion dollars. Semiconductor exports alone
+reached a record 62.98 billion dollars, making up nearly 52% of everything South Korea exported
+in November. And on Sunday December 6th, 2026, the Korea International Trade Association or KEDA
+projected that this boom will carry into next year. In a forecast reported by the Korea Herald
+quoting KEDA trade trend analysis head Hong Jisung, KEDA projected South Korea's 2027 exports will
+climb nearly 19% to a record 1.4 trillion dollars. Yet two Korean outlets differed on supply. The
+Korea Herald reported KEDA expects memory supplies to remain tight whereas Yonhap reported the
+shortage will ease somewhat while prices stay solid. Meanwhile the Korea Herald contrasted
+KEDA's optimism with a more cautious November 23rd forecast from the Korea Institute for
+Industrial Economics and Trade or KIT, which projected a slight export dip of 0.7% in the
+second half of 2027, partly from a memory price correction. But why would KIT warn about a price
+correction right after a record export month? Because the memory market is splitting in two.
+Picture a freight railroad that posts an all-time monthly revenue record hauling specialized steel
+for AI factories while in the last week of the month its standard consumer container rates
+dropped for the first time in almost two years. So that is what just happened inside memory
+pricing. As Seoul Economic Daily reported on November 30th, 2026, citing market tracker DRAM
+Exchange, the November contract price for benchmark commodity NAND flash memory fell 8% from October
+to about $28. That was the first monthly drop in that NAND price in 23 months. And market
+researchers see more softness ahead on the commodity storage side. Trendforce wrote in its
+own November 30th research note that enterprise solid-state drive demand from AI servers remains
+supportive, yet NAND flash wafer contract prices turned lower in November and are likely to decline
+further in the near term. While Korean outlet Chosun reported on December 1st that Trendforce
+projected a first quarter decline of up to 5%. Now on top of that price turn, two single outlet
+supply reports landed on Sunday, December 6th, 2026, which we have to treat strictly as media
+reports rather than company filings. First, Korea's Mail Business reported on Sunday, December 6th,
+citing semiconductor industry sources that SK Hynix decided not to produce next year,
+the 24GB LPDDR5X Mobile DRAM, at first mass produced in 2023, though those sources said
+production could resume if customers ask. Second, Taiwan's Commercial Times reported on Sunday,
+on a Morgan Stanley research note stating that Chinese memory maker CXMT began mass production
+of HBM3E in November at an initial yield of about 40%. Think of yield as the share of
+working chips you get off a silicon wafer. That reported level beat what the market expected.
+That same Commercial Times report added that CXMT is aiming for a 50 to 70% yield
+by the second quarter of 2027, though informed sources told the paper that in testing,
+the chip performs closer to SK Hynix's older HBM3 than to current HBM3E. Now layer a primary
+United States government trade document right on top of that shifting memory cycle. On Thursday,
+December 3rd, 2026, the Office of the United States Trade Representative, or USTR, published
+a formal notice in the Federal Register following an investigation opened on March 11th, 2026,
+and consultations held on May 27th. So a Section 301 Federal Register Notice is a formal tariff
+proposal and public comment notice, rather than a tariff currently in force. In that official filing,
+the US Trade Representative determined that South Korea's policies on structural excess
+manufacturing capacity burden US commerce and pointed directly at memory chips, writing in the
+notice that Korea's dominance includes just two Korean companies holding over 70% of the global
+dynamic random access memory DRAM market and 51% of the NAND flash market. That market share
+sentence does not name Samsung or SK Hynix. And look at the tariff rates the US Trade
+Representative put on the table in that December 3rd Federal Register Notice. The primary proposal
+is a tariff of up to 15% on Korean goods, net of most favored nation rates and existing Section
+301 tariffs, with exemptions. As an alternative, if consultations and commitments are unsatisfactory,
+the notice proposes tariffs of up to 25% net of the existing tariffs already imposed
+under that same trade law with exemptions. Comments are due January 5th, 2027, and the
+Section 301 Committee holds a public hearing on January 25th, 2027 in the US International Trade
+Commission hearing room in Washington, DC. Seeing how chip supply chains and compute bottlenecks
+ripple across the global economy is the exact kind of second order thinking I wrote about in
+my book, Abundance or Collapse, linked in the description below. Now here is why I think
+Story 3 is huge alpha for investors tracking the hardware cycle. If you only look at backward
+looking headlines like South Korea's record November export total, you miss that. As
+Seoul Economic Daily reported on November 30th, the November commodity NAND flash contract price
+fell 8%, the first drop in 23 months. And if Nvidia's memory suppliers and pricing are hitting
+new friction, is Nvidia's hardware cost lead on running Frontier AI agents still untouchable,
+or is Google's 7th generation custom chip closing the performance per dollar gap?
+Story 4. Can Google's 7th generation custom AI chip really beat Nvidia's GB200 rack on
+performance per dollar? On Sunday, December 6th, 2026 at 1.20 pm central time, chip research firm
+Semi Analysis posted a new claim on X about Google's TPUv7, which Google Cloud calls Ironwood
+in its official product videos. Now before we read Semi Analysis's exact words, let's be clear that
+this is Semi Analysis's own posted claim from a benchmark submission rather than an independently
+audited third-party measurement. So let me explain what that claim is measuring in plain English.
+A TPU, or Tensor Processing Unit, is Google's custom AI chip built as an alternative to Nvidia's
+GPUs. When an AI agent runs a task in a data center, that work is called agentic inference,
+and it happens in two steps. Pre-fill, where the chip reads your big input prompt all at once,
+and decode where it generates the answer one word at a time. Picture a catering kitchen. Instead of
+every station chopping vegetables and plating dishes one seat at a time, pre-fill and decode
+disaggregation puts one chip pool on high-speed bulk prep and a second chip pool on continuous
+plating, giving you way more output per dollar of hardware. In that Sunday post on X, Semi
+Analysis wrote that a large deployment of Google's chips ran the Frontier Kimi K 3.1 Pro model with
+2.8 trillion parameters on Google's custom silicon. In that same X post, Semi Analysis wrote that TPUv7
+is competitive with Nvidia's GB300 NVL72 and delivers more than 2.3 times the performance per
+dollar of GB200 NVL72 on agentic inference workloads, crediting equal contributions from
+Google and Infaract using VLLM Torch TPU and TPU Sync. Separately, a November 4th VLLM block post
+validated that same model on a smaller 16 chip TPUv7x slice. Now here is why I think Story 4 is
+a massive signal for investors. Once Frontier AI models get good enough for most work, like having
+215 IQ intelligence that costs as much as water, the real value accrues to companies that control
+lowest cost compute, energy generation, and the factories that build physical intelligence like
+robots and self-driving cars. Electricity plus chips is always going to be cheaper than a human doing
+the same equivalent work, and that's just a fact. So if Google's custom ironwood TPU can cut agentic
+inference cost per dollar against Nvidia's GB200 rack, cloud hyperscalers with custom silicon win
+on margin while Nvidia's inference pricing power faces pressure. So when you put all four of these
+stories together from this weekend, what is actually breaking in the security and hardware backbone of
+the AI economy and what isn't? Now let's run through the big takeaways, one plain sentence for
+each story, starting back with the OpenAI and anthropic cryptography researchers who opened our
+video. On Story 1, OpenAI and anthropic's unreleased models did not crack live internet
+encryption tonight or touch NIST's post-quantum standards, yet the pre-existing math shortcuts
+they uncovered prompted both labs to move their own security migrations up to the first half of
+2027, while Reuters and Axios report conflicting accounts of an NSA pause request. On Story 2,
+Attorney General Todd Blanche's Sunday interviews say the Justice Department has no evidence
+today that Nvidia or Jensen Huang committed a crime, yet Nvidia's October quarter Form 10Q
+remains unfiled on SEC Edgar inside its five calendar day extension, with a closed house hearing
+set for Thursday, SoftBank's Skyvault AI exit, and the Financial Times estimating from filings
+and estimates that Nvidia was about 15% of SK Hynix's third quarter revenue. On Story 3,
+South Korea's record chip exports are colliding with the first drop in storage memory prices in
+almost two years. At the same time, on Story 3, the U.S. trade representative is proposing new
+trade tariffs of up to 15% or 25% on Korean goods ahead of January 2027 hearings in Washington.
+And on Story 4, Semianalysis's unverified claim that Google's TPUv7 delivers more than 2.3
+times the agentic inference performance per dollar of Nvidia's GB200 NVL72 shows how custom silicon
+is challenging GPU rack economics right as intelligence commoditizes. So as the labs race
+to upgrade the internet's math locks by 2027 and custom silicon squeezes inference costs,
+which of this week's milestones, Nvidia's SEC filing window or Thursday's closed house hearing,
+will do more to reshape the AI hardware stack next. YouTube has this new crazy algorithm where
+it knows exactly what video you would like to watch next based on AI and all of your viewing
+behavior. And the algorithm says that this video is the perfect video for you. It's different for
+everybody watching right now. Check this video out and I bet you might love it. Thank you so
+much for watching. I hope this video was informative and helpful and we'll see you on
+the next one. Take it easy everybody. Bye-bye.
