@@ -4,8 +4,9 @@ on:
   schedule:
     # 4x daily: Europe 6AM, US East 6AM, US West 6AM, evening catch-up.
     # Acts as a safety net now that push events handle the common case.
-    # Split entries so github.event.schedule can distinguish the early runs (which
-    # build the exec summary) from the later runs (which skip it).
+    # The Daily Brief + Electrek digest steps run on ANY scheduled run and skip when
+    # yesterday's file exists (see the gate note at those steps). The weekly leg still
+    # matches its own schedule string below.
     - cron: '15 0 * * *'
     - cron: '15 7 * * *'
     - cron: '15 10 * * *'
@@ -239,28 +240,34 @@ jobs:
       # depends on — GitHub skipped the 00:15 slot entirely on 2026-08-27, and
       # mis-attributed the delayed 08-28 run so this step never fired. Dropping 07:15
       # outright would have lost two briefs in one week.
-      # The 10:15, 17:45, and Monday 05:45 runs skip this step. workflow_dispatch still
-      # forces a full regeneration.
-      # Gate on github.event.schedule (the cron expression that triggered the run), not wall-clock
-      # time — Actions cron is routinely delayed 3+ hours, which silently skipped the gate previously.
+      # Gate (since 2026-12-09): EVERY scheduled run, always with --skip-if-exists, so
+      # the first cron after UTC midnight builds yesterday's brief and every later cron
+      # is a free no-op (both scripts check for the file before any API call; a day
+      # with no Electrek articles also exits before calling the API). This replaced a
+      # match on github.event.schedule == '15 0 * * *' / '15 7 * * *': GitHub
+      # sometimes fires the early run under a schedule string that match misses, and
+      # both steps skipped silently on 2026-08-28, 2026-12-01 and 2026-12-09. Push runs
+      # stay excluded, so a transcript push just after midnight cannot build the brief
+      # before the day's late summaries land. workflow_dispatch still forces a full
+      # regeneration unless skip_exec is set.
       # Electrek Daily: one digest per day instead of one feed item per article
       # (scripts/pipeline/electrek-daily.js, ELECTREK_DIGEST_FROM in config.js). Same
       # gate and backfill rule as the executive summary, and it must run BEFORE it so
       # the Daily Brief sees the day's Electrek coverage. Direct API, so no batch wait.
       - name: Build Electrek daily digest
         continue-on-error: true
-        if: (github.event_name == 'workflow_dispatch' && inputs.skip_exec != true) || github.event.schedule == '15 0 * * *' || github.event.schedule == '15 7 * * *'
+        if: (github.event_name == 'workflow_dispatch' && inputs.skip_exec != true) || github.event_name == 'schedule'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: node scripts/pipeline/electrek-daily.js --skip-if-exists
 
       - name: Build executive summary
         continue-on-error: true
-        if: (github.event_name == 'workflow_dispatch' && inputs.skip_exec != true) || github.event.schedule == '15 0 * * *' || github.event.schedule == '15 7 * * *'
+        if: (github.event_name == 'workflow_dispatch' && inputs.skip_exec != true) || github.event_name == 'schedule'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
-          if [ "${{ github.event.schedule }}" = "15 7 * * *" ]; then
+          if [ "${{ github.event_name }}" = "schedule" ]; then
             node scripts/pipeline/exec-summary.js --skip-if-exists
           else
             node scripts/pipeline/exec-summary.js
