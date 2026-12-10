@@ -1,0 +1,293 @@
+Channel:     farzad-fm
+Title:       Why Is Big Tech Buying Shipping Containers?
+URL:         https://www.youtube.com/watch?v=Loc_Td9VTdo
+Published:   2026-12-10 12:00 UTC
+Fetched:     2026-12-10 13:07 UTC
+
+────────────────────────────────────────────────────────────
+
+Everyone following AI since chat GPT launched in late 2022 has been obsessed with chips.
+Early on, getting your hands on Nvidia GPUs, the graphics chips powering AI math was the
+whole bottleneck.
+But now companies have the chips, and the real problem is having a building with power
+and cooling to plug them into.
+Microsoft CEO Satya Nadella said on a podcast in October 2025 that chips sat idle because
+there weren't powered buildings ready for them.
+And think about what's riding on that.
+Because in the third quarter of 2026, Amazon, Alphabet, Microsoft, Meta, and SpaceX spent
+over $220 billion in group-wide capex, capital spending on facilities and gear.
+So Dell CEO Michael Dell talked about modular data centers on the Invest Like the Best podcast
+on December 3, 2026.
+Picture a 40-foot shipping container packed with server racks, tall cabinets of computers,
+built in a factory and craned onto a concrete slab.
+And Dell laid out what that means for how fast you can build.
+And you put all the racks and pods in there, and you have compute pods and, you know,
+power pods, etc.
+And so if you have a concrete slab, right, and you have power and all the permitting,
+etc., you could do it in six months versus 18 months.
+But that's a full year save because you're basically snapping giant LEGO pieces together.
+Now if you build data centers in a factory, does that actually solve the problem?
+It sounds like an easy fix, right?
+Except tech giants tried shipping container data centers about 20 years ago, and Microsoft
+moved away from them in 2016.
+Google reportedly decided against them too, so something huge had to change for pods
+to come back.
+And if this shift is real, my bet is on SpaceX and Tesla.
+Even after merger talks ended on December 7, 2026, I think both companies are insanely
+well positioned.
+Tesla mass produces container-sized megapack batteries, and in June 2026, it filed a trademark
+for an AI box called Megapod.
+SpaceX, now a public company, talked about modular compute in October 2026.
+Still, as of December 2026, Tesla's Megapod is early days with no product launched yet.
+So let's figure out how modular pods really work and whether SpaceX and Tesla can pull
+this off.
+Before you see why factory boxes matter, you have to understand why a normal data center
+takes a year and a half.
+So once you have land and power, think about building a normal data center like building
+a custom house outdoors.
+You pour concrete, put up steel walls, run cooling pipes, and wire heavy gear on site.
+Because every step waits on the last one, if one switchboard shows up late, you wait.
+And waiting like that burns serious money.
+Cushman and Wakefield's September 2026 report put Greenfield costs, building from raw land,
+in the United States and Canada averaging near $18 million a megawatt for the most
+modern facilities, before you buy one chip.
+One megawatt is a million watts, and NVIDIA CEO Jensen Huang warned in October 2026 that
+a three month delay on a gigawatt site, a thousand megawatts, costs $10 billion in revenue.
+That's over $3 billion a month gone.
+Because nobody wants to burn billions waiting, XAI skipped that whole approach in Memphis
+in 2024.
+They leased an old Electrolux plant and brought in Supermicro's liquid cooled racks,
+where fluid pulls heat straight off the chips, plus racks that Dell built and pretested at
+its factories.
+Michael Dell said arriving racks made tokens, chunks of text AI processes, within 24 hours.
+That 100,000 GPU Colossus cluster went live in 122 days, about four months.
+Now putting servers in a shipping container sounds brand new, except it isn't.
+Back on October 17th, 2006, in a Sun Microsystems parking lot, CEO Jonathan Schwartz rolled
+out Project BlackBox, a 20 foot container packed with servers.
+He said customers were fast losing their appetite for waiting three years on quarter billion
+dollar buildings.
+And as Eweek described it back then, Sun would build the container to order and deliver
+it to your site within a few weeks.
+So you just plugged in power, networking and chilled water.
+But critics mocked it as trailer park computing.
+And what most people didn't know is that Google had already done it.
+In April 2009, in Mountain View, California, Google engineer Jimmy Cladares revealed that
+Google secretly built a 45 container data center back in 2005.
+Months later, in September 2009, Microsoft showed off its container facility in North
+Lake, Illinois.
+Just four workers floated 60 ton stacked server containers on air skates, which are
+heavy air cushions.
+They wired 2000 servers in eight hours.
+So if containers worked that well, why did Microsoft move away from them in 2016?
+And why are companies rushing back to modular pods in 2026?
+To get why pods are back, you have to understand how different a 2026 AI box is.
+Each one packs huge power and heat while keeping chips talking fast.
+And power is where everything changed.
+Uptime Institute's July 2026 survey found the average of typical rack densities was
+just over 11 kilowatts or thousands of watts, pulled up by a few high density sites.
+Now roll in one Nvidia GB200 NVL72 liquid cooled rack, 72 GPUs in one cabinet pulling
+120 kilowatts, too hot for air.
+Its follow up, the GB300 hits up to 142 kilowatts, roughly 120 American homes in
+one cabinet.
+And 2026's Vera Rubin NVL72 rack pushes up to 227 kilowatts, about 190 homes in one
+cabinet.
+It weighs roughly 4,000 pounds, about as heavy as a pickup truck on your floor.
+Now if you feed a future megawatt rack old low voltage power, Nvidia calculates in rack
+copper bus bars, solid metal power bars pass 440 pounds.
+That's why Nvidia is moving future AI rows to 800 volt DC, direct current power like electric
+vehicles use, cutting copper across the hall.
+Because federal highway rules cap normal trucks at 80,000 pounds, you split sites into separate
+compute pods and power pods.
+So once you pump in all that power, how do you get the heat out?
+Cooling used to eat up to 40% of a data center's power, and Uptime Institute says
+close coupled air tops out around 50 kilowatts a rack before liquid takes over.
+So a 2026 pod works like your car radiator, cold plates, fluid filled metal blocks sit
+on the chips.
+A coolant distribution unit like Vertiv's pumps coolant through branching pipes called
+manifolds and closed loops dump heat outside.
+Now this sounds backwards at first because Nvidia said in June 2026 that Vera Rubin
+racks run coolant up to 113 degrees Fahrenheit hotter than your hot tub.
+Because that fluid beats summer air in most places, outdoor dry coolers, big radiator
+fans, skip chillers.
+In good climates, Nvidia says cooling water drops from over 2.5 million gallons per megawatt
+a year to near zero.
+So running hotter saves you water and power.
+Now think about moving data between your boxes.
+Inside one Nvidia GB200 rack, 72 GPUs talk over 5,000 copper cables, two miles of wire.
+Benson Huang said copper saves 20 kilowatts a rack over optics, which turns signals into
+light.
+Outside that cabinet, passive copper dies past 6.5 feet.
+So pod to pod links run on glass fiber.
+So why build all that plumbing in a factory?
+Because you pour your slab while the factory builds and tests your pods at the same time.
+Nvidia redesigned Vera Rubin trays to cut assembly from nearly two hours to five minutes.
+A Schneider Electric and Compass data center study cut onsite install time 80% with prefabricated
+modules, factory built sections.
+In Houston, Foxconn is set to build pre-tested Nvidia DSX containers that can be up and running
+on a prepared site in as little as 14 days.
+But if a pre-tested pod can light up on a ready site in 14 days, why did Michael
+Dell still put a modular project at about six months versus 18 for a normal build?
+Because a huge part of every data center can't fit on a truck.
+A factory wires your servers and cooling loops, but it can't print local permits or a grid
+hookup.
+A federal council warned that large power transformers, the giant units that move power
+between the grid's voltage levels, can take two to four years to arrive.
+And one big utility told government auditors its weight had stretched to as long as three
+years.
+Meanwhile, Lawrence Berkeley Labs June, 2026 report counted over 2000 gigawatts of American
+generation and storage in the grid interconnection queue, the waiting line to connect.
+And for projects finished in 2025, the median time from asking to connect to actually switching
+on was over five years.
+Modular boxes have real trade-offs too, because fixed steel walls don't fit city
+towers or tough earthquake zones and custom tweaks wipe out your savings until normal
+buildings win.
+That's why Microsoft moved away from them before.
+Microsoft executive Kusha Groovide said in April 2016 that containers couldn't match
+Microsoft's global cloud expansion, so the company leaned on leased co-location
+halls, space rented inside shared data centers.
+If you're enjoying this video so far and want to support the channel, the quickest
+thing you can do is clicking subscribe.
+It's completely free and goes a very long way.
+Thanks so much.
+Even Microsoft's wildest pod test ran into that same reality.
+In 2018, Ben Cutler's team sank a steel cylinder 117 feet down off Orkney, Scotland, sealing
+864 servers in dry nitrogen away from oxygen and human hands.
+When crews pulled the Project Natick pod up two years later, a Microsoft engineer shared
+how those servers held up.
+We see one eighth the failure rate in the ocean data center.
+One eighth the failure rate and Microsoft still shelved it, with executive Noelle Walsh
+saying in June 2024, she wasn't building subsea data centers anywhere.
+So what actually changed since then?
+Back in 2016, Microsoft moved to leased co-location space because containers couldn't scale
+fast enough for its cloud growth, yet by October 2026, Microsoft's chief financial
+officer Amy Hood said customer demand still exceeds available supply with third-party
+capacity delayed.
+On top of that, AI training started shaking the grid.
+Metaslama 3 paper showed instant tens of megawatts swings and semi-analysis reported
+engineers wrote a command to burn fake math so power plants wouldn't trip.
+And when you think about it, welding a steel box is the easy part now.
+The real bottleneck is mass producing power gear and giant batteries.
+So whoever builds that electrical gear at factory scale controls how fast AI grows.
+Now even when you solve power and heat, not every AI job fits scattered boxes.
+Frontier Training, teaching a new model from scratch, runs in lock steps so every chip
+stays synced, like Metaslama's new Albany, Ohio Prometheus supercluster planned for roughly
+a million GPUs.
+If one chip stalls, everyone waits, and light slows in glass fiber to about 124,000 miles
+a second.
+A May 2026 simulation modeled a GPT-3 size training run on thousands of NVIDIA H100s,
+split 620 miles apart, and found it slowed roughly 26 times.
+And in a smaller 256 GPU test, doubling the link speed between the two sites, basically
+widening your data pipe, helped less than 1%.
+And Microsoft's Atlanta Fairwater site, unveiled in November 2025, was even built two stories
+tall to keep cables short inside one building.
+Inference, running trained models when you ask a question or let an AI agent work for
+you is the opposite.
+User requests don't need a million GPUs in lockstep, and Deloitte forecasts inference
+makes up roughly two-thirds of AI compute in 2026.
+That's where pods fit in, like Crusoe's Spark Liquid, which snaps three container-sized
+modules together for up to 3.5 MW, roughly what nearly 3,000 average homes pull, with
+factory production in Brighton, Colorado set to start in 2027.
+Google DeepMind also demonstrated its decoupled Deloco research method in April 2026, training
+a model across four separate American regions.
+So pods can't skip grid hookups or replace giant training sites yet, but they fit most
+AI compute.
+And if factory pods turn AI compute on a year sooner, do we finally catch up to demand and
+slow down?
+You'd think yes, except the economics push the opposite way.
+Because Nvidia describes these as AI factories turning energy into tokens, every month you
+wait loses potential revenue.
+Vertive and Nvidia modeled up to 30% more first-year tokens from faster modular builds,
+and demand keeps ripping.
+Nvidia's first-party model APIs, the pipes developers use for Google's AI, already handle
+nearly 32 billion tokens a minute, over four times a year earlier.
+When compute gets faster and cheaper, you'd expect usage to level off, yet you end up
+using way more.
+Economists call that the Jevons Paradox, and Microsoft CEO Satya Nadella pointed to
+it in January 2025.
+Dell cites projections that AI agents will drive 24 times the token consumption while
+inference costs fall over 90% by 2030.
+And the International Energy Agency's April 2025 base case saw global data center power
+jumping from 415 terawatt-hours, or trillions of watt-hours, in 2024 to around 945 terawatt-hours
+by 2030.
+That's slightly more than Japan's entire yearly electricity use when the report came
+out.
+Whether that huge build-out of energy and compute leads to real abundance or strains
+the system is the exact question behind the book Abundance or Collapse.
+It's linked in the description.
+So faster pods actually speed this whole race up even more.
+Can SpaceX and Tesla really lead it?
+Look, I'll be straight with you.
+My bet is still on SpaceX and Tesla.
+Even after both filed Form 8Ks, official major news disclosures, on December 7, 2026, ending
+merger talks because they couldn't agree on terms.
+I think that's about timing, not a lack of synergies.
+Their partnership continues, and I wouldn't be surprised if they try again in a year or
+two.
+So let's test that bet against the filings.
+Because when you look at how fast SpaceX builds, it's wild.
+After buying XAI, SpaceX went public on NASDAQ on June 12, 2026, and its June filing
+shows Colossus 2 brought a 210-megawatt cluster live in 91 days.
+Then a second 220-megawatt cluster went live in 64 days.
+That's about two months for a huge AI cluster.
+SpaceX reported 1.7 gigawatts of nameplate compute, its hardware's rated power capacity,
+by September 30, 2026, with superintelligence driving over half its quarterly revenue.
+On SpaceX's October 20 call, Elon Musk projected roughly 3 gigawatts by year-end, and said he'd
+be surprised to finish 2027 under 13 gigawatts.
+His stretch goal adds 20 gigawatts of new power and cooling, pointing straight to factory-built
+modular inference compute.
+Now pair that speed with Tesla, because batteries and power gear are the hard part.
+Tesla's third-quarter 2026 update lists 110 gigawatt hours of annual megapack factory
+capacity.
+The battery storage its plants are designed to build each year.
+Its Brookshire, Texas factory started rolling out Megapack 3 in August 2026 for Tesla's
+pre-wired Megablock, bundling batteries with transformers and switchgear.
+Meanwhile, SpaceX's Form 10Q quarterly filing shows $480 million in Tesla megapack buys
+over nine months, and Semi Analysis believes Tesla builds modular power and cooling gear
+for SpaceX, though neither company confirmed it.
+So what about Tesla's Megapod?
+On Tesla's July 22, 2026 call, Musk described a megapack-style box packing AI4 chips and
+standard x86 server computers for digital optimists, a software effort with SpaceX.
+He said Tesla has roughly 7 gigawatts of power at its superchargers and could place
+those boxes at many of those sites.
+But to be fair, Megapod is Tesla's project, not a confirmed SpaceX box.
+Musk warned on October 21 that it's still early days, with a better sense by the end
+of Q1 or Q2 of 2027.
+Even the trademark isn't locked down yet because federal records check December 7, 2026
+showed Tesla's Megapod filing has no commercial use and sits under a non-final office action,
+meaning an examiner raised issues Tesla must answer.
+A Mitsubishi electric unit has held an American Megapod power supply trademark since 2013
+and Submer launched a liquid-cooled Megapod container with up to 800 kilowatts of compute
+in 2021.
+And you better believe rivals aren't waiting around either.
+Dell has over $130 billion in AI backlog, signed orders waiting to be built, while Nvidia
+and Foxconn get DSX containers ready for early 2027.
+Meanwhile, Vertiv and Schneider Electric sell prefabricated power and cooling blocks, and
+Eaton and Crusoe are adding new American factories.
+Yet SpaceX's speed still runs into air permit and power fights.
+In South Haven, Mississippi, temporary gas turbines powering Colossus 2 drew a Clean
+Air Act lawsuit from the NAACP and a state order that phases out the temporary units
+with the last ones due to shutdown by July 2027.
+SpaceX also connected Colossus 2 to the Tennessee Valley Authority or TVA grid in
+late November 2026, while it builds a permanent gas plant to replace the temporary turbines.
+So think back to that 40-foot shipping container landing on your slab.
+Normal data centers took 18 months because you built them like custom real estate.
+Modular pods work in 2026 because liquid cooling and factory testing turn compute into
+a product you ship, especially for inference, while giant training runs want tight campuses.
+I think the winners will pair factory compute with factory power gear and solve site power
+faster.
+That's why my bet is still on SpaceX and Tesla, even apart if Tesla ships real mega
+pod hardware.
+So there are two things you should watch in 2027.
+First, watch whether Dell and Crusoe scale modular pods while Foxconn ramps Nvidia DSX
+containers as site power catches up.
+And second, watch whether Tesla shows real mega pod plans once Musk expects to have a
+better sense around spring 2027.
+YouTube has this new crazy algorithm where it knows exactly what video you would like
+to watch next based on AI and all of your viewing behavior.
+And the algorithm says that this video is the perfect video for you.
+It's different for everybody watching right now.
+Check this video out and I bet you might love it.
+Thank you so much for watching.
+I hope this video was informative and helpful and we'll see you on the next one.
+Take it easy everybody.
+Bye-bye.
