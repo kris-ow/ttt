@@ -1,0 +1,40 @@
+Channel:     farzad-fm
+Title:       Why Is Big Tech Buying Shipping Containers?
+Published:   2026-12-10 12:00 UTC
+Summarized:  2026-12-10 13:11:51 UTC
+Model:       claude-sonnet-5-5 [batch]
+Batch ID:    msgbatch_01SUbkam6Z5aS3LezbAS6zEe
+Cost:        $0.03755 (20889 in / 3333 out tokens)
+Relevance:   core — The video argues that factory-built modular AI compute favors SpaceX (Colossus build speed, compute targets) and Tesla (Megapack/Megablock, the Megapod trademark), and ties this to the ended merger talks.
+Topic:       both
+Categories:  SpaceX — AI & Compute, Energy, Market & Competition, SpaceX — Corporate & Valuation
+────────────────────────────────────────────────────────────
+
+The video asks why big tech is returning to shipping-container-style modular data centers. It argues that AI's bottleneck has shifted from chips to powered, cooled buildings, and that factory-built compute and power pods can cut build time by roughly a year. The host's thesis is that SpaceX (rapid cluster builds) and Tesla (factory-scale Megapack and power gear) are best positioned to win, even after merger talks ended on December 7, 2026.
+
+## SpaceX — AI & Compute
+1. **Why modular pods are back:** Michael Dell said on Invest Like the Best (December 3, 2026) that with a slab, power and permits in hand, a modular build takes about six months versus 18 for a conventional one. Microsoft moved away from containers in 2016 because they couldn't scale fast enough for its cloud growth. The host says what changed is liquid cooling, factory pretesting and 100+ kW racks (Vera Rubin NVL72 up to 227 kW), which make compute a shippable product. Pods fit inference (which Deloitte forecasts at roughly two-thirds of 2026 AI compute) better than lockstep frontier training, which wants tight campuses. Pods still cannot skip grid hookups. Transformers can take two to four years to arrive, and the median interconnection wait for projects finished in 2025 exceeded five years.
+2. **SpaceX's build speed:** Per its June filing, as cited by the host, Colossus 2 brought a 210 MW cluster live in 91 days and a second 220 MW cluster in 64 days. SpaceX reported 1.7 GW of nameplate compute at September 30, 2026. On the October 20 call, Musk projected roughly 3 GW by year-end and said he'd be surprised to finish 2027 under 13 GW. The host reads his stretch goal of adding 20 GW of new power and cooling as pointing toward factory-built modular inference compute.
+3. **Colossus 2 power and permitting friction:** Temporary gas turbines at Southaven, Mississippi drew a Clean Air Act lawsuit from the NAACP and a state order phasing the temporary units out, with the last due to shut down by July 2027. SpaceX connected Colossus 2 to the TVA grid in late November 2026 while building a permanent gas plant.
+
+## Energy
+1. **Tesla's power-gear position:** Tesla's Q3 2026 update lists 110 GWh of annual Megapack factory capacity. Its Brookshire, Texas plant began rolling out Megapack 3 in August 2026 for the pre-wired Megablock (batteries bundled with transformers and switchgear). SpaceX's 10-Q shows $480M of Tesla Megapack purchases over nine months. SemiAnalysis believes Tesla builds modular power and cooling gear for SpaceX, but neither company has confirmed it. The host argues that whoever mass-produces electrical gear and large batteries controls how fast AI grows.
+2. **Megapod is early:** Tesla filed a trademark for an AI box called Megapod in June 2026. On the July 22 call, Musk described a Megapack-style box with AI4 chips and standard x86 servers, a software effort with SpaceX. He said Tesla has roughly 7 GW of power at its Superchargers and could place such boxes at many of those sites. On October 21 he warned it's still early days, with a better sense by the end of Q1 or Q2 2027. Federal records as of December 7 show the filing has no commercial use and sits under a non-final office action. Existing Megapod marks (a Mitsubishi Electric unit's power-supply trademark, a Submer liquid-cooled container) complicate it. The host stresses it is Tesla's project, not a confirmed SpaceX box.
+
+## Market & Competition
+1. **Rivals are not waiting:** Dell has over $130B in AI backlog. Nvidia and Foxconn are readying DSX containers for early 2027 (Foxconn's Houston units could be running on a prepared site in as little as 14 days). Vertiv and Schneider sell prefabricated power and cooling blocks, Eaton and Crusoe are adding US factories, and Crusoe's Spark modules start factory production in Colorado in 2027. Amazon, Alphabet, Microsoft, Meta and SpaceX spent over $220B in combined capex in Q3 2026, per the host.
+2. **Demand dynamics:** Vertiv and Nvidia modeled up to 30% more first-year tokens from faster modular builds. The host invokes the Jevons Paradox. Dell cites projections of 24x token consumption by 2030, and the IEA base case has data center power rising from 415 TWh (2024) to about 945 TWh by 2030.
+
+## SpaceX — Corporate & Valuation
+1. **Merger talks ended, host still bullish:** Both companies filed 8-Ks on December 7, 2026 ending merger talks over terms. The host reads this as a timing issue rather than a lack of synergies, notes the partnership continues, and says he wouldn't be surprised if they try again in a year or two. His 2027 watch items are whether Dell and Crusoe scale modular pods while Foxconn ramps DSX, and whether Tesla shows real Megapod plans by around spring 2027.
+
+Notable quotes and data:
+- Dell: modular build "six months versus 18 months", about a year saved.
+- Cushman & Wakefield (September 2026): greenfield data center costs near $18M per MW in the US and Canada.
+- Jensen Huang (October 2026): a three-month delay on a 1 GW site costs $10B in revenue.
+- xAI's 100,000-GPU Colossus cluster in Memphis went live in 122 days (2024).
+- Rack power: GB200 NVL72 120 kW, GB300 up to 142 kW, Vera Rubin NVL72 up to 227 kW.
+- A May 2026 simulation of a GPT-3-size training run split 620 miles apart found it slowed roughly 26x.
+- Musk (October 20 call): surprised if SpaceX finishes 2027 under 13 GW of compute.
+- Tesla: 110 GWh annual Megapack factory capacity; roughly 7 GW of power at Superchargers.
+- SpaceX bought $480M of Tesla Megapacks over nine months, per its 10-Q.
