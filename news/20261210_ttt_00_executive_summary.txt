@@ -1,0 +1,79 @@
+Channel:     ttt
+Title:       Daily Tesla Brief (2026-12-10)
+Published:   2026-12-10 00:00 UTC
+Summarized:  2026-12-11 00:01:44 UTC
+Model:       claude-sonnet-5-5 [direct]
+Cost:        $0.07052 (18772 in / 3298 out tokens)
+Sources:     7
+Categories:  Executive Summary
+────────────────────────────────────────────────────────────
+## Brief
+
+- Tesla–SpaceX merger talks ended over valuation
+- Tesla stock fell 10.4% Monday to $368.12
+- EU vote on FSD Supervised expected December 15
+- Cybercab public rides go live in Miami
+- Musk says yes to HW3 FSD transfer
+- Optimus scaling hinges on precision actuators
+
+## SpaceX — Corporate & Valuation
+- Tesla's 8-K (disclosed December 7) said the special committees could not agree on merger terms, including valuation. Electrek, citing CNBC, says the sides were haggling over a 10% to 30% premium for Tesla shareholders, with SpaceX near 10% and Tesla's committee pushing toward 30%.
+- Tesla closed $410.65 prior Friday, fell 10.4% to $368.12 Monday (about $168B of market value) and ended Tuesday at $364.70. SpaceX gained 5.4% Tuesday. Electrek reads the outcome as Musk choosing SpaceX shareholders and Tesla being overpriced, a view it frames editorially. Gary Black is quoted calling Tesla "overpriced relative to intrinsic value."
+- Cern Basher's guest Phil Beisel rejects the valuation-only explanation and speculates about other causes (China and Europe regulatory approval, lack of Trump administration support, or Musk avoiding a 6–9 month sales effort in an AI race). He hopes a thinly staffed second round follows and says a deal needs to be largely done within the next two years.
+- Morgan Stanley's Adam Jonas wrote that "the termination of a merger is an exercise of price discovery and control," and that it may take as much as a $1T market cap gap (SPCX minus TSLA) re-establishing before the deal is revisited, per Sawyer Merritt.
+- Farzad's host reads the split as a timing issue rather than a lack of synergies and notes the partnership continues. SpaceX's 10-Q shows $480M of Tesla Megapack purchases over nine months.
+
+## Autonomous Driving
+- EU countries are expected to vote on FSD (Supervised) approval on December 15. Germany's transport minister said there is a good chance of European consensus and expects approval in the coming days. Reuters reported an EU-level rejection would invalidate national approvals already granted in 12 European countries.
+- Musk replied to a shareholder at the Giga Texas meeting that Hardware 3 owners can transfer purchased FSD to a newer-hardware car, per futureaza's host, who attended. He says a retrofit has not, to his knowledge, been taken off the table.
+- Musk advised that most people should wait for a major FSD release to reach its third significant point release. The host takes v15.0.3 as that point. Early v15 owner reports describe the car waiting for a shopper to vacate a parking spot and waiting for a garage door to open. These are anecdotes, not measured capability.
+- The host says Tesla describes v15 as 25 times fewer critical-incident events than v14, which still needs independent confirmation. Musk said v15 will handle drop-off and self-parking with superhuman safety, which the host reads as a target, not a shipped feature.
+- Phil Beisel's analysis of the v15 perception stack: a universal vision encoder compresses the scene roughly 25x by his estimate, takes raw photosite data with no image signal processor, and outputs about 18 times a second. He argues the compact output could be aggregated in the cloud into a real-time shared map across the fleet. This is his reading, not a Tesla disclosure.
+- Sequoia's Sean McGuire told Bloomberg Tech he drives about 60 miles a day on FSD with no intervention in many months.
+
+## Robotaxi
+- Cybercab rides go live for the public in Miami, with no steering wheel or pedals, per Sawyer Merritt. Cybercab public rides were previously limited to Austin and Dallas.
+- Waymo grew its Miami zone to 216 square miles versus Tesla's 124.6, per Herbert, and announced more than 230 square miles across Texas and Florida.
+- Shareholders on the Giga Texas tour were told they were the first to see the Cybercab line. The host says it was not busy and was being throttled down at the time.
+- Per Electrek, the CPUC adopted Decision 26-12-001 on December 3, requiring AV operators to publicly disclose operational design domain details over Tesla's trade-secret objection. Electrek says Tesla is not in any of the four CPUC AV programs and its Bay Area service still has a human behind the wheel.
+- Brian Wong relays that Musk said FSD owners on the right software version will be able to join the network in trials, with autonomous FSD pricing cut to $115 a month from $299. This is secondhand and unconfirmed.
+
+## Humanoid Bots
+- Asked how Tesla will make enough precision actuators for Optimus, Musk said Tesla must scale existing processes and invent a new mass-production method. The host cites EMAG saying a humanoid can use 80 to 100 precision actuators, implying about a billion parts per million robots.
+- The host doubts a million-robot run rate by the end of next year and says Musk indicated Tesla might need to buy more companies. He links this to the pending EMAG asset acquisition.
+- Tesla's stated targets are a million-robot line in Fremont and a 10-million-per-year line at Giga Texas.
+- Beisel says Optimus shares the same encoder as FSD. He describes "Grotimus," the new name for digital Optimus (formerly Macrohard), and illustrates hypothetical economics at $420 a month: 1M subscriptions equals $5B of revenue.
+
+## Electric Vehicles
+- Shareholders chanted "save the Cybertruck." Musk argued a Cybercab could earn about ten times more than a Cybertruck and ultimately said "we'll see." He said a cheaper, differently designed truck-style robo vehicle is coming.
+- Giga Shanghai exports are over 452,000 through November, per Herbert. November alone was 31,000 vehicles, up 129% year over year.
+- Tesla India registrations were 310 in November versus 48 a year earlier.
+- The holiday software update is headlined by v15, which the host says should arrive before Christmas for AI4 cars. It also includes Grok agents, Santa mode, a Spotify AI DJ and HBO Max and Disney in Tesla Theater.
+
+## Energy
+- Tesla's Q3 update lists 110 GWh of annual Megapack factory capacity. Megapack 3 began rolling out at Brookshire, Texas in August.
+- Megapod is early. Musk said on the July 22 call that Tesla has roughly 7 GW of power at its Superchargers and could place AI boxes there, and on October 21 warned it's early days. Federal records as of December 7 show the trademark filing sits under a non-final office action.
+- Brian Wong says two solar factories, one on the Tesla side and one on the SpaceX side, each target 50 to 100 GW per year, with gigawatt-scale panel output starting next year.
+
+## SpaceX — AI & Compute
+- CFO Bret Johnsen said compute demand shows no slowdown and pricing has recently been above the previously stated $30–$50 per watt range, per Sawyer Merritt.
+- Per its June filing, as cited by Farzad's host, Colossus 2 brought a 210 MW cluster live in 91 days. SpaceX reported 1.7 GW of nameplate compute at September 30. Musk projected roughly 3 GW by year-end.
+- Brian Wong cites a roughly six-month payback on rented compute and builds about 40% cheaper than rivals. These are his figures citing an analyst, not company disclosures.
+- Colossus 2's temporary gas turbines at Southaven, Mississippi face a Clean Air Act lawsuit and a state order to phase them out by July 2027. SpaceX connected the site to the TVA grid in late November.
+
+## SpaceX — Starlink
+- Johnsen said AT&T, Verizon and T-Mobile are "freaked out" by Starlink Mobile and have formed "in essence a cartel" to stop it. A SpaceX FCC filing accused AT&T of blocking competition and called its claims a "laughable conspiracy theory."
+
+## Market & Competition
+- Rivian revealed the D2 robotaxi, a modified R2 SUV with roof-integrated LiDAR for Uber's platform. Driverless rides are expected in San Francisco and Miami in 2028, with an Uber/Rivian target of 10,000 robotaxis initially and up to 50,000 across 25 cities by 2031.
+- Rivian also unveiled a point-to-point driving system with no geofence.
+- The US House passed a bipartisan bill barring vehicles from China, Russia, Iran and North Korea until at least 2042, per Sawyer Merritt.
+- Nvidia and Foxconn are readying modular DSX containers for early 2027. Dell cites over $130B in AI backlog.
+
+Notable quotes and data:
+- Tesla stock: $410.65 (prior Friday), $368.12 (Monday, -10.4%), $364.70 (Tuesday), per Electrek.
+- Merger premium range under discussion: 10% to 30%, per Electrek citing CNBC.
+- Musk on FSD releases: "most people wait for a major new FSD software release to get to its third significant point release. That's when it truly shines."
+- Miami robotaxi zones: Waymo 216 sq mi vs Tesla 124.6 sq mi.
+- Morningstar fair value for Tesla: $475, per futureaza's host.
+- Musk (October 20 call): surprised if SpaceX finishes 2027 under 13 GW of compute.
