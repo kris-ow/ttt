@@ -1,0 +1,41 @@
+Channel:     brighterwithherbert
+Title:       SpaceX Is Quietly Planning Another Giant AI Site
+Published:   2026-12-12 14:30 UTC
+Summarized:  2026-12-12 15:21:02 UTC
+Model:       claude-sonnet-5-5 [batch]
+Batch ID:    msgbatch_011LNYnGkqhPBTZwswXogHhj
+Cost:        $0.04835 (29495 in / 3771 out tokens)
+Relevance:   core — Substantively covers SpaceX's AI data center build-out, including a newly discovered Texas site and the Starbase Starmind training facility, plus Tesla's FSD/Optimus vision-encoder thesis.
+Topic:       both
+Categories:  SpaceX — AI & Compute, Humanoid Bots, Autonomous Driving, SpaceX — Corporate & Valuation, SpaceX — Starlink
+────────────────────────────────────────────────────────────
+
+Host Herbert interviews Cern Basher, who maintains a running table of SpaceX's AI data centers, about a newly found Kleberg County, Texas permit for up to 129 gas turbines (3.5 GW) near King Ranch and about the Starbase site tied to Starmind orbital compute. The second half argues that Tesla's FSD vision encoder works as a shared "machine language" for the physical world that carries over to Optimus and Grokdomus, so Tesla and SpaceX are best seen as parts of one integrated AI system.
+
+## SpaceX — AI & Compute
+1. **New Kleberg County site:** A SpaceX-linked LLC (Recycled Resources Elsa's LLC) filed with the Texas Commission on Environmental Quality, paying a $20,000 fee, for up to 129 temporary gas turbines (about 3.5 GW) on King Ranch land near Bishop, Texas, close to a gas plant. The registered agent is FM 967 Holdings, the entity used at Starbase, and SpaceX paid the fee. Basher treats it as a SpaceX project though not officially announced. Roughly 3 GW of IT power would rank it third on his list. He puts the site at about 400 acres, just south of Corpus Christi, where Tesla is also building (polysilicon, lithium refinery).
+2. **Turbine sourcing:** 111 of the 129 turbines are derived from aircraft turbofan engines (from suppliers including GE Vernova and Mitsubishi), about 91.5% of proposed capacity; the one non-aircraft supplier is a Caterpillar division. Basher notes blades and vanes are a constraint, with rumors of a SpaceX blades-and-vanes factory in Bastrop, where SpaceX is also said to be building an AI satellite factory and solar wafer and ingot factories.
+3. **The pipeline table:** Basher's table lists only sites with public filings or Musk comments and separates nameplate compute from IT power (IT power runs roughly 20% higher). It includes Colossus 1 (about 300 MW nameplate; roughly 150,000 H100s, 50,000 H200s, 30,000 GB200s); Colossus 2 (five buildings, with a sixth possible; the newest, "gun range" and "spam," are expected online imminently); and about 3.1 GW of power / 2.7 GW nameplate by end of 2026. Also listed: Arizona Cochise County (about 5.2 GW IT, about 6 GW power, four phases, zoning approved this week); Starbase; a small Atlanta site (11,000 H100s, 20 MW); a roughly 500 MW Saudi project; Bastrop and Whitehaven (no numbers); and a possible Terafab data center (no numbers).
+4. **Totals and timing:** The Kleberg site grows the pipeline about 19%, to just under 20 GW of IT power. Basher says the table's total is 21–23 GW, and Musk's upside is 23 GW by end of 2027. Stripping out Saudi Arabia and the unfiled third Starbase tranche gives roughly 18–20 GW. His read is "aiming for 20, probably planning for 10" in 2027, triple the end-of-2026 level, and he expects more sites in other states to surface. At the Arizona hearing, SpaceX said all four phases could run concurrently, with completion in one to two years.
+5. **Revenue implication:** Basher uses $30–$50 per watt as a rough range, implying $300–$500B of run-rate revenue if 10 GW were turned on and fully leased. He says SpaceX is reportedly getting better pricing for training compute, citing strong demand from Anthropic and perhaps Google, and recalls a Musk post saying the pricing was "almost unfair."
+6. **Starbase and Starmind:** Starbase breaks into three parts: the 444-acre "traditional super intelligence" build (about 748 MW power, 645 MW nameplate), the Starmind training site (4.3 GW of power, using Bloom Energy fuel cells), and an undisclosed third tranche of 3–5 GW implied by Musk's 8–10 GW figure. The filing says the Starmind project's purpose is to train a super intelligence model capable of supporting the Starmind computer, a planned constellation on space-optimized GPUs in sun-synchronous orbit. Basher's reading of why Earth training is needed: orbital hardware and models face different power, memory, latency and reliability constraints, and the constellation needs coherent clustering and orchestration. He calls the 4.3 GW "bigger than the entire Colossus build-out" implicitly via scale and notes the separate-project framing also keeps each source under emissions limits; he does not claim that is the motive. Bloom could account for about 95% of its business from SpaceX.
+
+## Humanoid Bots
+1. **Universal vision encoder thesis:** Basher, crediting Phil Beisel for drawing his attention to it, argues Tesla may have developed a "language" for machines to understand the physical world without translating to human language. The same vision stack would serve FSD (camera in, steering/acceleration/braking out), Optimus (vision plus tactile, coordinated physical movements out) and Grokdomus (screen in, keyboard and mouse out). He says FSD can train Optimus and Optimus can in turn train FSD. The host adds that Ashok Elluswamy's team works on Grokdomus, which watches a computer screen.
+
+## Autonomous Driving
+1. **Fleet-shared perception:** If vehicles can share this machine-level representation, one car's observations (an accident ahead, a child stepping between parked cars, a crash at an intersection) could warn others, which Basher says could make FSD superhuman. The host notes this would need near-instant communication that Teslas do not have today, and speculates Starlink connectivity could eventually help.
+
+## SpaceX — Corporate & Valuation
+1. **One integrated system:** Basher frames Grok as the "Einstein" big brain in data centers (eventually Starmind), Grokdomus as cheaper edge inference on in-car AI chips, Starlink as the communication network, and Tesla as vehicles, robots and vision. His argument is that the businesses are integrated whether or not the stocks converge, and that revenue allocation between separate companies for brain versus body would be messy. The host remarks it is a shame they are not one company; Basher does not address the terminated merger talks in detail.
+
+Notable quotes and data:
+- Kleberg County: up to 129 temporary gas turbines, about 3.5 GW; $20,000 TCEQ filing fee; roughly 400 acres.
+- 111 of 129 turbines are aircraft-engine derived, about 91.5% of proposed capacity.
+- Pipeline: about 19% increase to just under 20 GW; table total 21–23 GW; roughly 18–20 GW after removing Saudi and the third Starbase tranche.
+- Colossus 1 and 2 expected to total about 2.7 GW; end-2026 target about 3.1 GW power / 2.7 GW nameplate.
+- Starbase: 444-acre site about 748 MW power / 645 MW nameplate; Starmind training site 4.3 GW; Musk's Starbase total of 8–10 GW.
+- Arizona Cochise County: about 5.2 GW IT / 6 GW power; four phases, zoning approved this week.
+- Revenue illustration: $30–$50 per watt implies $300–$500B run rate at 10 GW.
+- Filing language: the purpose is "to train a super intelligence model capable of supporting the star mine computer."
+- Basher's 2027 view: "aiming for 20, but planning for 10."
