@@ -59,7 +59,10 @@ permissions:
 
 jobs:
   pipeline:
-    runs-on: ubuntu-latest
+    # Pinned 2026-12-14: ubuntu-latest moved to 26.04, where Playwright 1.59
+    # cannot install Chromium, so the Monday "Render OG cards" step failed.
+    # Unpin once Playwright supports 26.04, or before GitHub retires the 24.04 image.
+    runs-on: ubuntu-24.04
     timeout-minutes: 210 # 3.5 hours max (batch + up to 3 retries at 20min intervals)
     # The lock is on this JOB, not the workflow (moved 2026-10-12). At workflow
     # level it was held until the deploy job finished too, so a deploy stuck
