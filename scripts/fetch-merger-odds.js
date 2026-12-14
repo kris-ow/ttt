@@ -19,16 +19,18 @@ const OUT_PATH = path.join(__dirname, '..', 'data', 'merger-odds.json')
 
 const EVENT_SLUG = 'tesla-and-spacex-merger-officially-announced-by-june-30'
 const API_URL = `https://gamma-api.polymarket.com/events?slug=${EVENT_SLUG}`
-const HISTORY_API = 'https://clob.polymarket.com/prices-history'
+// CLOB /prices-history was retired ~2026-12-10 (410 Gone, "CLOB price history
+// has been retired"); its named successor is the data-api v2 endpoint below.
+// Differences: `token_id` instead of `market`, no `fidelity` (fixed 30-min
+// buckets for interval=1m), response {data:[{timestamp, price}], pagination}.
+const HISTORY_API = 'https://data-api.polymarket.com/v2/prices-history'
 
 const MONTHS = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC']
 
 const WINDOWS = { '1d': 86_400, '7d': 604_800, '30d': 2_592_000 }
-// The CLOB history endpoint rejects explicit startTs/endTs spans this long
-// ("interval is too long"), so request the named 1-month interval instead — it
-// returns ~31 days of hourly points, enough behind the 30d window.
+// Named 1-month interval: ~30 days of 30-min points. The first point lands
+// within ANCHOR_TOLERANCE_SEC of now-30d, so the 30d delta still anchors.
 const HISTORY_INTERVAL = '1m'
-const HISTORY_FIDELITY = 60
 // Accept the earliest history point as an anchor if it sits within this gap of
 // the target time — covers hourly-sampling boundaries without treating a market
 // that's clearly younger than the window as if it had a full window of history.
@@ -39,14 +41,15 @@ function deadlineLabel(endDateIso) {
   return `BY ${MONTHS[m - 1]} ${d} ${y}`
 }
 
-// History as ascending {t, p} points for a CLOB token, last ~31 days hourly.
+// History as ascending {t, p} points for a CLOB token, last ~30 days.
 async function fetchHistory(tokenId) {
-  const url = `${HISTORY_API}?market=${tokenId}&interval=${HISTORY_INTERVAL}&fidelity=${HISTORY_FIDELITY}`
+  const url = `${HISTORY_API}?token_id=${tokenId}&interval=${HISTORY_INTERVAL}`
   const res = await fetch(url)
   if (!res.ok) throw new Error(`prices-history ${res.status}`)
   const json = await res.json()
-  return (json.history || [])
-    .map(h => ({ t: Number(h.t), p: Number(h.p) }))
+  if (json.pagination?.has_more) console.warn(`  ! prices-history paginated for ${tokenId}; using first page only`)
+  return (json.data || [])
+    .map(h => ({ t: Number(h.timestamp), p: Number(h.price) }))
     .sort((a, b) => a.t - b.t)
 }
 
