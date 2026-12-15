@@ -1,0 +1,333 @@
+Channel:     farzad-fm
+Title:       OpenAI Just Made Talking Faster Than Clicking
+URL:         https://www.youtube.com/watch?v=tQD7s2OHRMI
+Published:   2026-12-15 13:10 UTC
+Fetched:     2026-12-15 14:23 UTC
+
+────────────────────────────────────────────────────────────
+
+Watch that cursor fly across the screen. Nobody's touching a mouse or a keyboard,
+yet it's playing a game and editing video in Adobe Premiere. It even starts sketching
+a live diagram on screen before the person talking finishes their sentence.
+So that's Skydive, a new feature in the chat GPT Mac app. On its fastest setting,
+it clicks 300 times a minute, which is five times every second. That's faster than human hands.
+But that top speed takes OpenAI's $500 pro plan. Turning it up drains your
+entire weekly allowance in just 2.7 hours. That's not even half a workday.
+Yet OpenAI still launched it with the line, use your computer at the speed of thought.
+Think about how huge that is, because every computer you've ever used
+was built for a human hand clicking through menus. So earlier cloud artificial intelligence agents,
+programs that run your screen, felt like a slow slideshow. They snapped a screenshot,
+uploaded it, waited a few seconds, and sent back one click. I already run a ton of my daily work
+by talking to agents, and for over a year I've asked why I still have to click on things.
+But now the computer moves while you talk. On the desktop test OpenAI ran,
+complex workflows typically take a person more than an hour and a half.
+Skydive finishes them in around 2 minutes. Think about what that does to anyone paid
+to spend their day building spreadsheets and grinding through software and what it demands
+from the hardware on your desk. So how did OpenAI make talking be human hands?
+Why does full speed cap out at 2.7 hours a week?
+And what has to be rebuilt before everyone can work this way all day?
+To understand why OpenAI thinks this is such a huge moment,
+look at how Sam Altman framed it when Skydive rolled out on December 14th,
+2026. Most software updates get a quick blog post and a list of new buttons.
+Instead Altman put Skydive right next to one of the biggest interface shifts in computing history
+and handed it straight to his team to prove it live.
+Now putting voice control next to multi-touch is a massive claim.
+To see why OpenAI frames it that way, you have to go back to where the computer mouse
+actually started. On December 9th, 1968 at a computer conference in San Francisco,
+Douglas Engelbart and his team at the Stanford Research Institute gave a 90-minute live
+demonstration wired to a machine in Menlo Park about 30 miles away. For the first time,
+the public watched a mouse drive networked windows and shared screens. Because of that
+single afternoon, every operating system you use today was built around one core assumption,
+a human hand points and a human finger clicks. For 58 years, every app menu was designed for
+human eyes and human hands. That is why Skydive is so interesting. It sits inside the chat GPT
+Mac app right on top of Mac OS running on OpenAI's GPT 6.1 Terra model in the cloud
+instead of waiting for every app maker to rebuild its software from scratch.
+Yet OpenAI did not build that Mac overlay overnight. Back on October 23rd, 2025, OpenAI
+bought Software Applications Incorporated, the team behind a Mac tool called Skye
+that could see your screen and act inside apps. Its co-founder Ari Weinstein wrote that Skye
+floats over your desktop and OpenAI's Nick Turley wrote on the launch page that Skye's
+deep integration with the Mac sped up putting artificial intelligence inside everyday tools.
+13 months later, Ari Weinstein leads OpenAI's Frontier Interfaces team.
+So how did that team actually break out of the slow screenshot loop? Let me explain. Earlier
+cloud computer use agents like Anthropic's Computer Use worked in separate turns. They snapped a
+screenshot, uploaded it to the cloud, waited for a decision, and sent back a single click.
+Picture driving to a new address with a friend. That old turn-based loop is like
+texting your passenger a Polaroid of the intersection every few seconds
+and waiting for them to text back whether to turn left. Instead, Skydive puts that passenger
+right in the front seat watching the road live through the windshield while you talk.
+Rather than trading still snapshots, the Mac app streams live desktop video and raw audio
+straight into the cloud model together. So how do you wire a live screen feed and a live
+microphone into one model without turning everything into a laggy mess?
+Ryan Heilman from Skydive's product and engineering team explained how the whole setup works.
+In terms of the audio understanding, the model is getting native audio directly into the
+Frontier model, interleaved with the thinking. It's also getting a stream of video from the
+computer desktop interleaved with the thinking at the audio. So the model gets new information
+from the user. It can see the screen and it can think and perform actions all tied
+very tightly together, which creates this very, very low latency, incredible experience that
+we're having right now. Because the model watches your screen and listens to your voice in one
+continuous stream, it actually tracks how much time is passing and often starts clicking while
+you're still finishing your sentence. Your Mac handles screen recording so a GPT 6.1 Terra in
+OpenAI's cloud can watch the display and Mac OS accessibility permissions let those clicks
+and keystrokes happen right on your machine. Now watch what that speed looks like in action.
+In the live demo, Ari Weinstein had Skydive play the browser game 2048 and called the moves out
+loud while the tiles slid across the screen. So how big is the speed jump on paper? OpenAI's
+launch page reports Skydive responds 17 times faster on its default setting than the same GPT
+6.1 Terra model in existing chat GPT computer use. Flip to the fastest setting and response time
+jumps to 26 times faster. Better yet, you don't have to stop and wrestle with menus when you
+want to lay out an idea. During the launch demos, Skydive jotted down on-screen notes,
+sketched out a live diagram while the team explained the system, and jumped straight
+into apps on voice command without pausing between steps. Because the model can inspect
+buttons right on screen, complicated creative tools open up right away. Think about what
+that means when your hands cannot use a mouse at all. On OpenAI's launch page, filmmakers
+Danny Kurtzman and Steve Way, co-founders of the good bad things, edited real footage
+in Adobe Premiere by voice under the phrase, the future is disabled. Steve Way was born with
+muscular dystrophy and as his body declined he lost keyboard use. Editing video again with
+his best friend gave him back a piece of his life he thought was gone. And inside OpenAI,
+one Skydive engineer had an even deeper personal reason to make voice beat human hands.
+Skydive is extremely personally important to me. About 10 years ago I was working in computer
+security and I started developing symptoms in both hands and arms that started with
+feeling my heartbeat pounding in my hands, feeling tingling and then over the course of a
+year it eventually escalated to stabbing pain where I couldn't do a day's work without
+having potentially weeks of excruciating pain afterwards. And I sought doctors and I spent
+thousands of dollars on the existing technology of the time and was completely unable to effectively
+do my job. Nothing was fast enough, nothing was capable enough, there were so many gaps
+in the technology that I felt completely hopeless and I've spent the last 10 years of my life
+building frontier accessibility technologies to help people in that situation and in similar situations
+become empowered and build a better life for themselves. And with Skydive I think we're
+entering a completely new era where we are now faster than the keyboard and mouse and there is
+basically nothing we cannot do on a computer. This is going to be so incredible.
+Ryan Heilman lives with a condition that causes severe pain in his hands which shows why the
+speed actually matters in real life. That's real freedom right there. But moving that fast creates
+an immediate problem the moment you turn it on. Once a model is clicking across your computer five
+times a second with zero pauses between screenshots, what stops one bad click from wiping your files
+or firing off a payment before your hand even reaches the mouse? At five clicks a second,
+your own reflexes are simply too slow to catch a mistake before the damage is done.
+With older screenshot agents, every multi-second delay gave safety monitors plenty of time to
+check the agent's plan before a single click happened. Ripping out those pauses to hit speaking
+speed broke that entire safety setup. So OpenAI had to build two new layers of defense,
+starting with hard breaks you can watch work right on screen. First, grabbing your mouse or keyboard
+pauses the agent so you can step in, though OpenAI's Help Center notes that actions already in flight
+can still finish. More importantly, before Skydive sends a message or permanently deletes files,
+it pauses for a few seconds and asks you to review it. During the launch, Ari Weinstein
+walked through a live email demo inside Gmail while Skydive composed a message as he spoke.
+Can you go to Gmail and draft a new email for me? Write it to Andrew. Yeah, the first one, yeah.
+Make this subject Skydive and write, hey Andrew, it's been a while since we caught up. I'd love
+to show you something new we're working on that is really, really exciting. And then can you
+put a colon and write a haiku about the product? Can you use the word Skydive in a haiku?
+And then can you underline every instance of Skydive in the email?
+Okay, what else should we say? I need to add another Skydive to underline.
+Can we add some crazy fonts? Let's see some Comic Sans in the email, some big Comic Sans.
+Yeah, great. Can you make each paragraph its own font?
+And a different size. Really go crazy with it. Okay, definitely the best email I've ever seen.
+Can you sign it Ari, Luke, and Ryan with an Oxford comma?
+Thank you, Harry. You're welcome. Press send. Okay, yeah, go ahead and send it. You can see
+it was waiting to send the email until we confirmed as well. But pausing for a few seconds before
+sending an email is the easy part you can watch happen. What catches a dangerous command
+inside a code window or a payment screen while live video streams at five clicks a second?
+Picture a busy restaurant kitchen during a dinner rush. Old safety checks worked like a
+health inspector stopping by between courses to read every recipe card. At Skydive's pace,
+the dish is already out the door before the inspector walks in. So OpenAI wired a live
+smoke sensor straight into the stove's shutoff valve. Instead of waiting for breaks between
+screenshots, their safety system reads live signals inside GPT 6.1 Terra while the model
+is actively thinking. If that first sensor spots a risk, it immediately hands the action to a faster
+second reasoning monitor that can block the click before it happens. Comar from OpenAI
+Safety Team explain how they built that live safety setup. But in Skydive, as you all have
+just seen, everything is real time. You have a continuous stream of video, you're talking to
+the model, the computer is taking actions, and we don't have those natural breakpoints anymore.
+And so we still have to defend against frontier risks such as cyber security or biomass use.
+And at the same time, we don't want Skydive going and taking any unintended actions you didn't
+actually want it to. So we needed to rebuild our safety stack from the ground up to make this work.
+And so we ended up with a two-stage system that we paired with new model safety instructions.
+The first stage is a probe, which is a classifier that can look at the model's
+internal activations to sort of decide whether to flag an action or not. And then any flagged
+actions get sent to a second reasoning system that can sort of take a closer look.
+And safety here is bigger than stopping a stray email. Under its preparedness framework,
+OpenAI rates GPT 6.1 tera as critical for cyber security and high for biological and chemical
+capability. Ratings first published with the model's October 26, 2026 system card. In the
+Skydive update to that card, OpenAI says Skydive lined up with tera inside codecs,
+and on a few safety tests, it even scored slightly higher. Yet OpenAI's own system card
+page shows one real drop in safety. While the faster second tier check caught more
+threats than before, OpenAI system card states the new safeguards match or beat the old ones,
+with the sole exception of first tier biological safeguards.
+On that first tier sensor, biological recall dropped to 90.3%, whereas the older safeguard
+caught 94.6%. Because anything that first sensor misses never reaches the second check,
+that drop shows how hard it is to keep safety accurate at this speed. Picture an agent rushing
+through a live browser session. Make the alarm too loose and a dangerous command slips right
+through, or make it too jumpy and false stops break the flow. And for everyday users,
+the real worry goes straight to scams and bad payments, or personal data leaking off an
+open screen. OpenAI's human testers found 31 problems across areas like scams and account abuse.
+After a patch, six of the 24 retests fully came back. Two more came back in part.
+That also raises the obvious privacy question when an app watches your display.
+OpenAI's Help Center says Skydive does not keep or train on your live video or audio. The launch
+page adds that if a safety check trips, OpenAI can save a transcript and action record along
+with a text summary of the screen. All of those live checks and fixes prove you can let a model
+run your screen fast and still keep real guardrails on it. Yet even with speaking speed and life
+safety working together, turning fastest mode on with a $500 pro plan still drains your entire
+weekly allowance in just 2.7 hours. Why does simply talking to your computer burn through an
+entire week of cloud compute that fast? To see why that weekly allowance disappears so fast,
+look at how hard OpenAI is pushing its servers right now. Every single second Skydive is turned
+on, the cloud has to watch your screen and react faster than a human ever could.
+On the launch broadcast, researcher Hansen Wong showed just how fast the model moves on real
+desktop workloads and moving targets. And so on one of our evaluations called OS World, which
+tests the model's ability to do knowledge work on a computer, such as like writing documents or
+making 3D models. So these tasks take about two hours for a human to do on average. And Skydive
+can do these tasks in just under two minutes. So that's over 50 times faster than the human speed
+and also five times as fast as Terra in chat GPT, which is pretty amazing. And we've also tested
+Skydive's reaction times on a more synthetic test where the model has to click a moving
+target across a screen. And so we're launching Skydive with two speed modes fastest and default.
+So in the fastest setting, Skydive can click over 300 times per minute, which is
+really superhuman. And that's about 26 times faster than Terra in chat GPT. And even on
+the default setting, that's still 17 times faster than we can see in chat GPT.
+Even using OpenAI's tighter written numbers, where the benchmark paper puts typical human
+time at 1.6 hours, Skydive finishes those long workflows in around two minutes. That cuts the
+old 11 minute cloud loop down dramatically, all powered by OpenAI's GPT 6.1 Terra model.
+At 300 clicks a minute, that works out to five clicks every single second. Yet running
+a live computer agent like this burns way more server compute than chatting with a normal bot.
+Let me explain why that token bill explodes. When you send a normal text prompt to chat GPT,
+the server reads a few dozen words, prints an answer, and goes idle while you read.
+With Skydive, your Mac is streaming live desktop video and raw audio over the internet into
+OpenAI's cloud servers nonstop. Every second pumps fresh video frames and sound tokens into
+GPT 6.1 Terra, even when nobody in the room says a word. If you're enjoying this video so
+far and want to support the channel, the quickest thing you can do is clicking subscribe. It's
+completely free and goes a very long way. Thanks so much. And on top of burning tokens every second,
+the whole chain has to run with almost zero delay. Picture a three person relay race where
+your finish time is set by the slowest runner. In TechCrunch's launch report, Ryan Heilman put
+it bluntly. The model, the network, and the client all have to perform at incredible speeds.
+If any one of them is slow, the entire system slows down. When a local app keeps up, it flies,
+like when Skydive scrubbed a dev day video and stopped right on the exact frame. Still,
+OpenAI's limitation section notes it has to wait on slow websites and slow desktop apps,
+just like a person. Because every active second drains cloud servers, OpenAI put stripped weekly
+clocks on every tier, shared with chat GPT work and codecs. The $100 pro plan and business premium
+each include five hours a week. Stepping up to the $200 pro plan doubles that allowance to 10
+hours. To get fastest mode, you have to jump up to the $500 pro plan. On default, that buys 25
+hours a week, yet flipping to fastest shrinks your entire week down to 2.7 hours. Worse,
+silent background listening keeps draining that clock even when nobody is talking.
+So here is my blunt advice before you pull out a credit card. Do not upgrade to the $500 pro plan,
+expecting to run fastest mode all day, because 2.7 hours will not even cover a single morning of
+work. Right at the close of the launch stream, OpenAI addressed that heavy compute cost and laid
+out who actually gets access today. Skydive is a bit compute intensive to run, but we want to
+get it out to as many people as we possibly can. So we're excited that today Skydive is going
+to be available to everyone on our pro plans as well as our business premium plans, specifically on
+Mac. And we're also working soon to bring it to Windows and we're working to bring it to people
+in Europe as well. And then because we want to expand access as much as possible, we are going
+to do a promotion of the holidays where people who are on our plus and business standard plans
+will be able to get some free time to use Skydive so that they can experience the magic as well.
+So as of December 14th, 2026, Skydive is a paid Mac only tool for pro subscribers outside the
+European economic area, the United Kingdom and Switzerland, plus business premium seats worldwide.
+Windows and pro plans in those European regions still have no release date. One OpenAI team
+post on X says they plan to let plus users try it over the holidays with no hour count published
+and no mention of business standard in that post. That brings us straight to the hardware question
+everyone immediately asked. Could Cerebris, the ultra fast chip maker that already powers
+OpenAI's other high speed models, be running Skydive's fastest mode? Honestly, Cerebris was
+my first hunch too when I saw that cursor fly. It's a very reasonable guess, yet neither OpenAI
+nor Cerebris has confirmed what chip power Skydive, whether it's Cerebris, NVIDIA, or custom OpenAI
+Silicon. Still, there is a very real paper trail behind why everyone jumps straight to Cerebris.
+On February 12th, 2026, OpenAI and Cerebris launched GPT 5.3 Codex Spark on Cerebris
+wafer scale hardware at more than 1,000 tokens per second for chat GPT pro users in Codex.
+Six months later on August 13th, 2026, they rolled out GPT 5.6 Sol ultra fast on Cerebris
+at up to 750 output tokens per second, hitting up to 14 times standard speed.
+Cerebris is a public company and its OpenAI spotlight page today lists those two releases
+with zero mention of Skydive. So until OpenAI or Cerebris confirms it, you should not assume
+a Skydive chip deal. What is confirmed is way bigger. Streaming live video in the cloud caps
+a $500 customer at 2.7 hours a week. So if paying by the hour in the cloud and waiting on slow
+desktop apps keeps you from using this all day, what actually has to change before talking replaces
+your mouse for good? To see what actually has to change for all day voice work, look at what is
+already happening inside OpenAI's own offices. In a Business Insider report published December 14th,
+2026, OpenAI executive Tebow Sotio noted that meeting rooms are more booked than ever and one
+person pods are filling up because people are just talking to their computer now all day.
+That is why the wave of artificial intelligence that actually goes mainstream is the one where
+you just sign up, start talking, and it gets to work. Think about all the desk jobs built around
+sorting spreadsheets, pulling reports, formatting decks, and clearing inboxes. When an hour and a
+half of clicking drops to two minutes, learning to delegate by voice right now is how you stay ahead
+instead of getting run over. My bet is digital output speed and quality explode over the next
+12 to 18 months, turning operating systems around so you just talk to your computer while the agent
+clicks through the old menus in the background. But rebuilding the operating system still leaves
+you stuck on a cloud meter. So how do you talk to your computer eight hours a day without a massive
+compute bill? The computer industry already ran into this exact same cost problem once before.
+Back in the mainframe era, you did not own the computer. You rented shared meter time from a
+central machine in another room. Between 1977 and 1984, the Apple II, the IBM personal computer,
+and the Macintosh put a chip you owned right on your desk. So IBM turned to services in the 90s
+under Lou Garrisner, while Digital Equipment Corporation stayed number two through the 80s
+until Compaq bought it in 1998. Meanwhile, Microsoft and Intel took over the IBM compatible
+personal computer market since Apple used its own software and different chips, and together,
+they captured the next three decades. Cloud computer use agents today are that mainframe
+stage. Paying a cloud meter every second just to rename files or fill out a form is like renting
+mainframe minutes every time you open a spreadsheet instead of owning a personal computer.
+Now look at what daily desk work actually is. In my framework, 85 to 90 percent of knowledge
+work is routine clicking through invoices, schedules, spreadsheets, and forms that never
+needs to leave a local chip. Only 10 to 15 percent requires deep reasoning in the cloud.
+Think about a normal 40-step expense report that normally burns 20 minutes of your afternoon.
+Let's say a local inference chip clears all those mechanical steps on the spot, pings the cloud once
+for the single judgment call, and wraps the whole job up in 15 seconds. That is why local inference
+is the only logical long-term answer, because a cloud meter bills you on every task while a chip
+you own just runs on electricity. Today, Skydive still runs entirely in OpenAI's cloud,
+and OpenAI shipped zero new hardware with this launch. Yet as models get more efficient
+and dedicated local inference chips get built into laptops, cars, and home boxes,
+your routine screen feed stays instant and never leaves your own hardware. Picture a home inference
+box sitting beside your router, running your local agents all day and calling the cloud only
+for hard problems, just like a self-driving car does not phone the cloud to turn a corner.
+I lay out this whole shift from rented cloud tools to owned local hardware in my book Master
+Plan, which is linked in the description below if you want to go deeper into it.
+Now here is where a lot of people get the hardware math backward. When local chips handle
+routine clicks and token prices fall, total compute demand does not cool off. It skyrockets.
+Economists call that the Jevons effect, meaning when a resource gets cheaper and easier to use,
+people consume way more of it overall. And you can already see Wall Street pricing this agent
+boom in real time through OpenAI's closest public rival, Anthropic. As of December 2026,
+OpenAI is still a private company, so it has no public stock price yet. Yet Anthropic went
+public on November 19th, 2026 at $83 a share and traded at $127 early on December 14th
+as the underwriting banks began their first coverage. For OpenAI, that cuts both ways.
+Skydive goes right after Anthropic's early lead in computer use agents,
+while OpenAI's $500 Pro tier proves people will pay real money for speed,
+which shows just how big this whole new market is getting. But whether OpenAI or Anthropic wins
+the desktop race, both of them need a massive supply of chips to run speaking speed agents.
+That is why the companies supplying inference chips and token factories matter so much.
+Look at NVIDIA, where Jensen Huang was reinstated as CEO on November 23rd,
+2026. In its third quarter fiscal 2027 report on November 17th, total revenue hit nearly $116
+billion, and data center revenue alone reached nearly $108 billion, more than doubling from
+a year earlier. Yet CPUs are every bit as important here. The standard central processing
+chips that run everyday software alongside graphics chips. Every agent running browsers
+and managing code sandboxes drives astronomical CPU demand, especially if Elon Musk's forecast
+that agents will consume 1,000 times more tokens than humans within two to three years plays out.
+Companies building huge compute infrastructure from SpaceX scaling data centers to Tesla
+building local inference chips even after their merger talks ended on December 7th,
+2026, are chasing that exact wave. And every layer of that build out from massive cloud farms
+to local home boxes hits the exact same physical wall, electricity. That's just a fact.
+So once we build those local chips, bring enough electricity online and run one model
+watching live video, hearing your voice, passing live safety checks, and moving faster than human
+hands on a screen, the next step is obvious. That whole setup is way bigger than spreadsheets
+and browsers. Why would a real-time system that watches live video and reacts this fast
+stay limited to a computer screen? Now, none of that robot or brain chip future shipped today.
+Right now, Skydive only clicks and types on Mac OS. OpenAI did not announce a humanoid
+robot, a car, or a factory arm on December 14th, 2026. Yet two real moments from OpenAI's own
+launch demo show why the software running Skydive goes way beyond clicking menus straight into
+physical machines and eventually thought control. So watch what happened in Photo Booth. Two
+members of OpenAI's team played Rock, Paper, Scissors live on webcam while Skydive watched
+real people move, tracked the score, snapped a photo, and drew the winning move right on screen.
+And during the video scrubbing demo, Skydive watched fast-moving footage fly by
+and stopped on the exact requested frame in real time. Picture training a self-driving system in
+a high-speed simulator before putting that exact same software into a real car. Because when you
+take that exact same real-time system off a computer screen and put it into a physical robot,
+every piece carries right over. Screen recording swaps out for camera eyes. Mouse clicks and key
+strokes swap out for robotic hands and actuators. Right in the middle, you still need the exact
+same core pieces OpenAI just built for Skydive. Live video flowing in, real-time spoken
+instructions, live safety checks stopping bad moves before they happen, and a hard rule where
+a human hand always overrides the machine. Now, building the software brain and building
+the mechanical body are both extremely difficult and neither one ranks above the other. Robots
+are artificial intelligence that can touch the physical world. As both halves come together,
+one system operates across your computer screen, your self-driving car, and humanoid robots working
+inside factories and homes. Instead of hunting through menus or fighting with clunky controls,
+you just talk to it and watch it handle both your digital and physical tasks right away.
+And remember that exact launch line OpenAI posted on X. Use your computer at the speed of thought.
+Right now, speaking out loud is still a tiny bottleneck. Your brain forms an idea, your
+mouth turns it into sound, and the computer turns that sound into clicks. Early neural
+ink patients are already browsing and running computers straight with their thoughts. Pair
+speaking speed computer control with a direct neural interface and you remove even the delay
+of talking. For 58 years, you had to slow your ideas down to the speed of your fingers on a mouse.
+That 2.7 hour weekly limit is just the early price of running this in the cloud. Once routine
+work moves onto local chips you own and that same real-time intelligence gets a body in the
+physical world, clicking is over, and talking is only the bridge to just thinking it.
+And if talking really is just the bridge before we run computers straight with our minds,
+how fast our brain interfaces actually scaling? I break down that timeline in Elon Musk's
+brain chips going exponential, which you can watch here. Thank you so much for watching.
+I hope this video was informative and helpful and we'll see you on the next one. Take it easy
+everybody.
