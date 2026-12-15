@@ -1,0 +1,39 @@
+Channel:     farzad-fm
+Title:       OpenAI Just Made Talking Faster Than Clicking
+Published:   2026-12-15 13:10 UTC
+Summarized:  2026-12-15 14:27:30 UTC
+Model:       claude-sonnet-5-5 [batch]
+Batch ID:    msgbatch_01CzQNgzr6yKS578efrBQQPm
+Cost:        $0.03569 (23942 in / 2349 out tokens)
+Relevance:   tangential — The video is about OpenAI's Skydive voice-driven computer agent; Tesla and SpaceX appear only in speculative closing sections (local inference chips, robots, SpaceX data centers, a Musk token forecast).
+Topic:       none
+Categories:  Autonomous Driving, Humanoid Bots, Market & Competition, SpaceX — AI & Compute
+────────────────────────────────────────────────────────────
+
+The video walks through OpenAI's Skydive, a voice-driven computer-control feature in the ChatGPT Mac app launched December 14, 2026. It covers how real-time video and audio streaming made it far faster than screenshot-based agents, the safety rebuild this required, and why the fastest mode burns a weekly allowance in 2.7 hours. The host argues that cloud metering is a "mainframe stage" and that routine agent work will move to local inference chips, with the same real-time stack eventually carrying over to robots and cars.
+
+## Market & Competition
+1. **Skydive launch and speed claims:** Skydive runs on OpenAI's GPT 6.1 Terra model and, per OpenAI, responds 17 times faster on default and 26 times faster on its fastest setting than existing ChatGPT computer use. The fastest mode clicks over 300 times a minute (five per second). On the OSWorld benchmark, tasks that take a human roughly two hours finish in just under two minutes. It is a Mac-only product available to Pro and Business Premium plans, excluding the EEA, UK and Switzerland. Windows and European availability have no date, and a holiday promotion will give Plus and Business Standard users some free time.
+2. **Architecture shift from screenshots to live streams:** Earlier agents such as Anthropic's Computer Use worked in turns: screenshot, upload, decide, one click. Skydive streams live desktop video and raw audio into the model together, so it can begin acting while the user is still speaking. OpenAI built it on the team and technology from Software Applications Incorporated, bought on October 23, 2025, whose co-founder Ari Weinstein now leads Frontier Interfaces.
+3. **Safety rebuild and its limits:** With no pauses between actions, OpenAI built a two-stage system: a probe that reads the model's internal activations and flags risky actions, then a reasoning monitor that reviews flagged ones. Users can interrupt by touching the mouse or keyboard, and Skydive pauses to ask for review before sending messages or permanently deleting files. The system card shows first-tier biological recall falling to 90.3% from 94.6% for the older safeguard. Human testers found 31 problems, and six of 24 retests fully came back after a patch.
+4. **Compute cost and usage caps:** Streaming video and audio constantly makes the agent far costlier than text chat. The $100 Pro plan and Business Premium include five hours a week, the $200 plan 10 hours, and the $500 plan 25 hours on default but just 2.7 hours in fastest mode. The host warns against buying the $500 plan expecting all-day fastest-mode use. Neither OpenAI nor Cerebras has confirmed what hardware serves Skydive, so the host cautions against assuming a Cerebras link.
+5. **Public-market context:** The host says Anthropic went public on November 19, 2026 at $83 and traded at $127 early on December 14, and that OpenAI remains private. He cites Nvidia's Q3 FY2027 revenue of nearly $116B, with data center revenue near $108B, as evidence of the chip demand agents create.
+
+## Humanoid Bots
+1. **Real-time stack carries over to robots:** The host argues the same components (live video in, spoken instructions, live safety checks, human override) would transfer to humanoid robots and self-driving cars by swapping the screen for cameras and clicks for actuators. He stresses that nothing robotic shipped with Skydive.
+
+## Autonomous Driving
+1. **Local inference as the long-term answer:** The host contends that 85–90% of knowledge work is routine and belongs on local chips, with 10–15% needing cloud reasoning, comparing this to a self-driving car that does not phone the cloud to turn a corner. He sees the current cloud-metered agent era as a "mainframe stage" and points to his book Master Plan.
+
+## SpaceX — AI & Compute
+1. **Agent token demand:** The host cites Elon Musk's forecast that agents will consume 1,000 times more tokens than humans within two to three years. He frames SpaceX's data center scaling and Tesla's local inference chips as chasing that wave, and notes the Tesla–SpaceX merger talks ended on December 7, 2026. He adds that electricity is the shared physical constraint.
+
+Notable quotes and data:
+- Fastest setting clicks over 300 times per minute; OpenAI reports 17x (default) and 26x (fastest) faster than ChatGPT computer use.
+- OSWorld-type tasks: about two hours for a human, under two minutes for Skydive.
+- Weekly caps: 5 hours ($100 Pro / Business Premium), 10 hours ($200 Pro), 25 hours default or 2.7 hours fastest ($500 Pro).
+- First-tier biological safeguard recall fell to 90.3% from 94.6%.
+- OpenAI executive on the launch line: "use your computer at the speed of thought."
+- Host's forecast: digital output speed and quality "explode" over the next 12 to 18 months.
+- Host's framework: 85–90% of knowledge work is routine; 10–15% needs deep cloud reasoning.
+- Musk forecast (as cited by host): agents consuming 1,000x more tokens than humans within two to three years.
