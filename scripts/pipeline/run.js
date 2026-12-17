@@ -645,6 +645,10 @@ async function runCliLocked() {
       done++;
     } catch (err) {
       console.log(`  CLI FAILED: ${err.message} - left for the API path`);
+      if (err.auth) {
+        console.log('  CLI login failed (expired or missing) - stopping; the rest go to the API path. Re-login on the Mac Mini.');
+        break;
+      }
       if (err.limit) {
         console.log('  Subscription usage limit reached - stopping; the rest go to the API path.');
         break;

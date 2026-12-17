@@ -24,10 +24,23 @@ const SYSTEM_PROMPT = 'Follow the instructions in the user message exactly. Resp
 const TIMEOUT_MS = 10 * 60 * 1000;
 
 export class CliError extends Error {
-  constructor(message, { limit = false } = {}) {
+  constructor(message, { limit = false, auth = false } = {}) {
     super(message);
     this.limit = limit; // subscription usage limit hit: stop calling, leave the rest to the API path
+    this.auth = auth;   // login expired or missing: every later call fails too, so stop as well
   }
+}
+
+// Checked before the usage-limit test: the expired-login message ("this login reached
+// its time limit and cannot be renewed") contains "limit" and was mislabelled as a
+// usage limit for 8 days in 2026-12.
+const AUTH_RE = /authenticat|\blog ?in\b|oauth|credential|setup-token|\b401\b/i;
+const LIMIT_RE = /limit|quota|usage/i;
+
+function classify(msg, status) {
+  if (AUTH_RE.test(msg) || status === 401) return { auth: true };
+  if (LIMIT_RE.test(msg) || status === 429) return { limit: true };
+  return {};
 }
 
 export async function completeViaCli(prompt, { model }) {
@@ -56,7 +69,7 @@ export async function completeViaCli(prompt, { model }) {
       child.on('error', e => { clearTimeout(timer); reject(new CliError(`could not start claude: ${e.message}`)); });
       child.on('close', code => {
         clearTimeout(timer);
-        if (code !== 0 && !out.trim()) reject(new CliError(`claude exited ${code}: ${err.trim().slice(0, 500)}`));
+        if (code !== 0 && !out.trim()) reject(new CliError(`claude exited ${code}: ${err.trim().slice(0, 500)}`, classify(err)));
         else resolve(out);
       });
       child.stdin.end(prompt);
@@ -71,8 +84,7 @@ export async function completeViaCli(prompt, { model }) {
 
     if (res.is_error || res.subtype !== 'success') {
       const msg = String(res.result || res.api_error_status || res.subtype || 'unknown error');
-      const limit = /limit|quota|usage/i.test(msg) || res.api_error_status === 429;
-      throw new CliError(`claude returned an error: ${msg.slice(0, 300)}`, { limit });
+      throw new CliError(`claude returned an error: ${msg.slice(0, 300)}`, classify(msg, res.api_error_status));
     }
 
     const u = res.usage || {};
