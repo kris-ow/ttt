@@ -1,0 +1,391 @@
+Channel:     futureaza
+Title:       Optimus Early Tasks Expected in Tesla Factories
+URL:         https://www.youtube.com/watch?v=4D65GjfrIrU
+Published:   2026-12-17 13:00 UTC
+Fetched:     2026-12-17 14:12 UTC
+
+────────────────────────────────────────────────────────────
+
+With Optimus coming up real soon we've got some questions about what the realistic limitations
+of what it can do will actually be. Certainly in the early days we've got some thoughts on
+how simulation works and why it doesn't, often why it doesn't, and what are the actual
+physical hardware limitations that are likely to plague the early humanoid robots. To tackle a
+topic of this magnitude of course I had to rely on my old buddy Scott Walter. Dr. Scott himself
+is in the house and of course because we're here we should remind you that you are permitted
+to subscribe. Yes you can do that. Guys let's have some fun. I'm Brian, welcome to Futuraza.
+Yeah, why not right? That's fun, we have some fun. So I was on a flight and this will come as
+a tremendous shock to you but I struck up a conversation with the guy next to me because
+that's what I always do everywhere I go and he is a PhD student in AI and we had a conversation
+about simulations and I said is it true that simulations fall apart in terms of practicality
+because they fail to capture edge cases and he said that's no longer true it's that now
+they hallucinate too many they spend too much time imagining edge cases that will never happen
+that are too specific and not sufficiently general in your life Scott you've encountered edge cases
+things that you just would look back on and say I was not prepared for that but you were so when
+when it comes to that uh is that you know how much value is there in the simulation of the
+world compared to the real world is it getting better do we think oh it's it's getting better
+and it's always been good because it helps you at least get a rough idea of what's going on in the
+world and there's so many different kinds of simulators and at some point we're always willing
+to accept a certain amount of error in there because it's better than going into having
+absolutely no idea. For teaching robots we can do a fairly good job of simulation for very simple
+things so like you know teaching robots to walk is fairly easy because being able to to model the
+floor that you're on is fairly easy from a physics standpoint but when you start dealing with real
+soft objects and everything else flexible objects and everything it can become more and more
+challenging and it also depends upon kind of the fidelity that needs to be in there so um there
+are you know the classical physics approaches is that we will go down and try to model it
+exactly the way you would have to do it mathematically but that can become very
+expensive and because we need to make approximations of it so if we want to simulate this you know the
+screw of this going going on here you can take kind of a kinematic approximation you say this
+comes down here and as I spin it it's going to move down at a certain rate to get on down
+there and when it goes a certain distance it's going to stop and so you can do these things
+and a lot of physics simulations that are straightforward and it's really not physics
+going on there it's more or less kinematic because we know the pitch of that and everything else
+but what happens if it kind of comes in on the side I may not know what's going on because
+there's a lot of contact going on there with these different things where I can cross
+thread it and everything else and to get this thing correct we would really need to model that
+and um that's something that's very very hard to model in many ways so what everyone's
+going to do and he may have been talking about this idea of these world action models is that
+let's go out and play baseball fine and I throw a ball to you and you're able to catch the ball
+right ideally if you might remember yeah ideally and if you might remember that when you took like
+some of your first physics classes that was like one of the first things that you were taught and
+that was projectile motion and being able to calculate you know if a ball goes through the
+air and everything else where it's going to land and and and that required you know a certain
+amount of calculation and then when you get you know more advanced physics classes they start
+teaching you calculus and stuff like that and the differential equation and how you
+you need to basically solve the differential equation how to do it now if you might remember
+in those classes that you were taught basically you were throwing the ball on literally a flat
+earth we did not assume that the earth was like oh it's flat gravity is always perpendicular
+like this um oh gravity doesn't change the distance either you know it's like it's the same all the
+way enough so you get that that approximation and it's usually like there's no air you know take
+that thing out and and we can kind of calculate where the ball is going to go now you probably
+also and also pi is three yeah yeah you'll do something and then you probably watch a lot
+of major league baseball games and you'll see these fielders just they just the crack of the bat
+they almost know where to go they they're able to chase those balls down stuff like that they'll
+be spin on it the things going around there and they're able to do it and they are not using f
+equals ma or any sort of physics approach there what they don't is that's learned behavior they've
+caught enough balls over the years that they know exactly how they're going to react and so
+they've created in their mind um a model of how the world works especially when it comes to
+catching balls and it's the same thing with picking up different objects and all that
+and so that's called our world model it's it's basically how we understand and perceive the world
+because we've had enough experience so we intuitively know how things are going to work
+you know and a lot of times you'll in many cases a lot of us have like a spider senses
+that you'll see something on the edge of a table and you just get the sense that if someone bumps
+the table that thing's going to roll off you know and and like a lot of times you catch it
+before it happens because we have this innate understanding yet nowhere in there are we applying
+the physics correctly but we had we're guessing really really well and we're able to compensate
+when we do that now what these world action models are doing is taking what a lot of people what i
+like to call the uh doctor strange mode so if you remember in the mcu there was like uh one
+scene where dr strange is like sitting there you know i think he's in the lotus position
+he's floating a little bit and his head's going like that everyone's like what's going
+what's your friend doing over there and he's basically simulating all the possible outcomes
+of the infinity wars you know he goes through like four million different iterations and stuff
+like that trying everything and there's like only one that succeeds you know and basically
+what they described in like 40 seconds right there is exactly what a Monte Carlo simulation
+is it's like it's a great teaching aid that's what it is so so this is basically what these
+world action models are doing is they're generating video of how the scene should evolve
+and they're looking at possible different paths and the thing is you know it's possible they can
+just hallucinate all kinds of weird things um and so i understand that you know that um the engineering
+student you were talking to about that they probably have that concern but at the same time
+you notice in many cases some of them are getting better to keep them kind of like focused
+on exactly how it's going to be and so the idea of a world action model is that you imagine
+what it's going to be like what the next second or two should look like for my robot and i start to
+do that action and if the robot arm starts moving and everything plays out the way what i continue and
+then i imagine the next second the next second and if something happens then i can like whoa
+stop what kind of happened and figure that out so what's happening is they're doing all these
+different different pathways you need to make sure it kind of stays focused on the one that's
+most likely going to be how the scene evolves so okay i don't know if that helped i think it
+did i think it did now on getting back to optimus itself early tasks i know i've seen
+some people who have some really lofty ideas of what it will do but it's reasonable to assume
+that it's going to be deployed as you said in tesla's own factories maybe after that within the
+supply chain stream that's not unusual amazon will partner with their suppliers to help them and
+well i need another eight cents trimmed off that we can't do it we literally can't do it i'll send
+you someone who can what tasks do we expect to see automated with the first round of robots
+okay so i think we just kind of look for the low hanging fruit so uh you know with the
+test of factories there's a lot of people there like i say that are just constantly feeding the
+machine they're they're feeding the beast so it's like there's a lot of material flow push this
+card yep get that load this thing you know pull this thing off the rack and then and drop it over
+there on that fixture for the robot and in many cases they're very menial kind of things that
+you just kind of do that almost all day it's like go over get this put it on there somewhere
+somewhere else and um so these these would be like you know loading sheet metal into the
+spot welding lines things like that going so then there could also be assembly operations
+that could be you know there's just a whole host of them where um a humanoid form let's say
+it's not you could imagine oh i could do that without a non-humanoid form factor you know like
+special pieces of equipment but again we get back down to like the engineering involved in that it
+just doesn't give you the return on investment so if you get something that's very general purpose
+it can just go in there and take it over because a lot of these things are already designed for a
+human form factor you know us and so then it's very easy to kind of slot it into it and then
+if your automation fails a human can go in and take over um and that was like concerned
+in the early days of of industrial robots is that people were spot welding and suddenly the
+robots are going to come in and do the spot welding and there was concerns like what happens if it
+fails and so they had to come up with a lot of the ways that you know a person might be able to come
+in with some other spot welding guns are going in there in case but eventually get to the point
+that has so much confidence in the robots like um you know we're not even designing the cell for
+a person to be able to come in and take over so that's what you might be doing at first
+and there's just so many tasks you can do that do not require high dexterity and then you
+start getting into more you know maybe simple assembly the really tricky one will be at the
+end of the final assembly when you know everyone is like crawling into the car to assemble these
+things now the thing about it is that everyone keeps on worrying about well Optimus is going to
+put all these workers out of work right however I think Lars has been doing a pretty good job
+of actually putting Optimus out of work so when you look at at you know first the the giga casting
+that got rid of like easily half of the body shop right and sometimes actually the toughest part
+of the body shop because it was all the underbody and stuff like that so I mean suddenly we needed
+less robots you know traditional spot welding robots uh just because we got rid of all that
+stuff the unboxing the whole idea of the unboxing is that we don't want people crawling in there
+anymore we just want it to be really really easy and so it might be the point that many of those
+operations which are now way way out in the open you don't need Optimus to necessarily crawl around
+in there uh which you know it's just about how taxing is for for people to do that like eight
+hours a day I mean it's like I had to do something like that around the house I'm sore the next day
+you know it's like you know I had to do that five days a week so the big thing is how repeatable
+is it I'm sure you have seen thousands of factories at this point uh and have you seen
+personally any of the lights out factories where where I have not I have heard about it I mean you
+see a lot of automation which is just it's interesting but um there's there's very few
+examples again it's always like there's this tremendous automation but there's always the
+you know these army ants that have to come around and kind of keep it running and that's us you know
+that are constantly making sure the material is going in the materials that we're maintaining it
+everything else so um you know eventually everyone wants to move closer and closer to these lights
+out factories and then there are examples of them that yeah you can have a factory that sort of the
+people can go home and will run for a while but the next day the lights come on the people have
+to go in and start changing a lot of stuff out so in many cases that's what it is sure now I
+think there is the closest to kind of a lights out factor that I can think of and like you know
+let's go way back to you know Gutenberg in the Gutenberg in his press that was like very very
+manual right and then we started making it more and more uh automated over over the centuries
+but there's still people that had to go around there make stuff but still we do a lot of stuff
+but right now that entire factory sits on the top of your desk oh and there's no one inside
+of that factory that's your printer you know yeah so uh I mean this is what you could end
+up seeing eventually is that that you you have kind of this automation for certain things that
+are so specialized and so good there's like you know you open them there's no people in there
+I haven't checked I will take your vocal pico mites in there let us know let us know
+at your office if you've looked in the copier is there people we have no way of knowing
+so reliability is the name of the game it's the question uh Elon pointed out correctly that
+humans have the ability to heal robots not so much I can I cannot move my fingers 20,000 times today
+but over time of course I could uh there will be issues there uh how do you imagine we're doing in
+terms of cycle life and reliability okay we still have a ways to go um and you know ideally you like
+equipment to you know a lot of times when people buy an equipment they're looking at you know
+anywhere from a three to five year return on investment you know if you do faster that that's
+great a lot of times are hoping this industrial equipment will last like 10 years or or more
+before you completely write it off um the bots aren't anywhere near that but again it comes down
+to return investment that um if the bot like a single bot especially if it's able to do multiple
+tasks um or or multiple shifts could be worth you know 100 to 200,000 in productivity
+so if the bot only costs like 20 or 30 thousand dollars and then you know whatever the the
+operation cost is on top of it um then you could say also what if it breaks down after a year so
+right now most of them would be lucky to make it through a year usually like the meantime between
+failure in many cases is somewhere around a month um now they may be saying that oh you know we
+have these components that have like um meantime between failure of over 10,000 hours which is
+horrible i mean it's like usually you would want the entire machine to be somewhere around 65,000
+or more before you would really consider that to be reliable but this is like a component
+and then if if you've got like 30 of those same components those actuators in there
+what it basically means is you can expect one of them to fail like every week so and and it's
+like one of them fails it's like the whole whole thing is down until you do it so that
+means uh reliability is a big issue and the biggest thing is going to be the hands because
+that's where the rubber meets the road you know i always call it the business end of the bot and
+that's where all the wear and tear is going to be uh and you know a lot of cycle life that's going
+to be on there and it doesn't have the advantage of being able to replicate itself or rebuild
+itself at night like we do um so you're going to start looking at certain components being
+consumables you know one of them is when we were going to factory we're all wearing ppe right you
+know it's very rare that anyone's hands are bare you know it's like you're wearing something that
+to protect your hands for a variety of reasons in some cases there were cuts and bruises and
+everything else um and those are kind of considered consumables i mean a lot of times
+those are things that are disposed at the end of the week or the end of the shift or something
+like that um so you could be seeing the same thing um with the humanoids it's like
+well is there some sort of protective glove that we would put on them to get a little bit more
+lifetime out of them especially if it's tactile because everyone says they're tactile sensors
+they're wearing just make a glove that's got the tactile built into it and if you can make
+it cheap enough i don't care you know um if it costs a hundred bucks and where's that the
+end of the shift i don't care that because i'm consuming all this other stuff you know maybe
+that's fine and then it might really just come down to you just start thinking we have
+a hand that's disposable you know it's like the actuators and everything might be good but
+those tensed i mean so maybe think of some way of being able to unplug them and put in hand so
+we still have a long ways before i would say that we have bots that have the reliability
+that we would like them to have but it doesn't mean they won't be useful in the meantime
+what i would say is that if the robots are not for sale which is the indication we have
+at least initially they'll only be leased determining if it makes financial sense if
+it's an economic case that works is going to take you one month to figure out because
+you know what you're paying per month and you know what you're saving per month
+so it'll be in terms of the balance sheet of an effortless equation to determine in terms of uh
+and i've been saying for maybe a year that perhaps it's very easy to swap it out at the elbow
+or the shoulder i think the elbow might be easier but the idea is that
+and it's not truly a consumable but it's a heavy maintenance item that would go somewhere else
+be refurbished and redeployed and i don't have to if i'm leasing i don't worry about it if i i've
+worked at places where we don't own the copier we lease the copier if it breaks that's not our
+problem the guy comes and fixes it and if he can't he replaces it because it's not our copier
+so in terms of operational issues how close are we to safety to being able to co-habit the space with
+those robots because uh they have sharp edges they have uh strength that may not be uh clearly
+defined we've seen demos where there have been some failures how are we doing on safety
+uh a mixed bag i mean i think i think under everyone understands that the robots
+need to be a little bit safer uh and you'll see some people are um let's say willing to take the
+risks in some cases i've been actually kind of surprised at some risk because we we do see
+humanoids walking around people especially in china occasionally you'll see it in the u.s and
+you'll even see even in conferences in the u.s where people will take your humanoid and start
+walking around the conference floor it's like whoa wait a minute i remember the days going to
+robotic conferences that if the robot was there it wasn't allowed to move and if it was
+moving it was always behind the cage just just just to make sure um so you're kind of seeing
+almost a cavalier attitude because they they can injure you and the one thing about thoughts is you
+can design and this has always been the problem is you could build a human any arm an industrial
+arm like a cobalt arm that is not going to hurt you it's got you know no rough edges is you know
+when it hits you it'll go slow enough and stop stuff like that that's not the part that's going
+to harm you it's what it's holding it's the end of our tooling so sometimes the end of our tooling
+is where the sharp edges are and where it might where the the most velocity is and everything else
+so that's always a danger you can have a safe humanoid but what if the humanoid picks up a
+kitchen knife or tray of hot drinks you know all those other things so from the standpoint of
+safety i think we know how to manage extremely dangerous equipment in factories we do it all
+the time we go in any factory just about everything in there will be able to kill you
+and in some cases they put them behind cages to make sure you don't get too close and the
+reality is the reason why there are cages around robots is not to protect the people
+from the robots is actually to protect the robots of the people because they're attracted to it you
+know like like you know flies to fire um so um then the in in many cases people are
+smart enough to know hey that thing's pretty dangerous stay away from it you know so so if
+you see a press going up and down stuff like that a lot of people get the idea oh i'm not
+going anywhere near that thing and others that that no one's really allowed into a factory floor
+without having gone through some sort of training ahead of time and they have to wear ppe and
+usually they have to be escorted escorted if they're a guest or something like that so we
+kind of know how to maintain this a little so the humanoids that are there can be done in a way
+that there's either barriers up there and there's some standards that are coming up with that i
+actually strongly disagree with because i think it's it's bringing this concept of
+safetyism that you can make something that supposedly checks all the boxes as far as
+safety but it's probably one of the most dangerous things that you come up with
+just because it satisfies a bunch of standards and stuff like that
+in in many cases it has to be common sense and the other thing is that
+um right now the humanoid bots because they're not um they're only dynamically stable
+that means you lose the power they could fall over they could trip they could hurt someone
+everyone's afraid of a liability suit there's a barrier to make sure you can't get anywhere near
+them when they're working and you know and that's fine the question is how do we get them to work
+amongst other people well then we have to come up with these things and one of the safety
+standards is that you've got to have like all these sensors you know festooned with basically
+lidar stuff like that all over the place to see whether a person is coming and it's almost like
+ancient china um that when royalty appears human royalty in this case you need to prostate
+yourself it's part of their culture so robots must bow yeah yeah yeah so so so suddenly the
+robot oh there's someone nearby i've got to stop and i get all the way down i gotta get myself
+into what's a stable position so i do a full squat it'll have something on my back so i make sure i
+have at least three maybe four points of contact so i can't you know roll weebl and wobble like a
+weebl you know so and then when when the royalty has passed then i stand back up and
+keeping going well what happens if the royalty keeps walking by and you're constantly going down
+having to genuflex every time you're not going to be very productive so what that means is that
+the only way for the they keep the robots productive is to keep the humans away from
+them it's like well we're already doing that by putting up barriers in the first place
+and so i'm trying to until you get that lights out factory it's going to be very hard to get
+the efficiency and the result is like the one robot that is claiming that they can that
+they are will be certified they haven't been yet but you know that they're they've got everything
+is designed around that uh the robot comes in at a whopping 284 pounds to accomplish that
+wow 284 without payload with its payload it would be over 300 pounds now as soon as a robot
+weighs that much my that's my definition the robot's not safe i don't care if it's ticked
+all these other boxes it's not it's not going to be so you you've got to think of a ways like how do
+we reduce the the weight of these things because it's really mass and inertia which is the one of
+the safety standards there without making it so heavy and then just this i've akin this do you
+remember the red flag laws for cars no in the old days cars were suited so unsafe because people
+didn't know how to behave around them that the law was you had to have a driver a brakeman
+and a guy with a red flag who was literally walking in front of the car the whole time
+waving it to make sure people knew um that the car was approaching and that and then better
+run for cover or whatever you're supposed to do now that actually was something that the
+rail the railroad lobby did because they were afraid the cars were going to run the railroads
+so they're like what kind of regulations can we come up with to kill the automotive industry
+it's like the same thing's happening right now i suspect with human rights let's come up with
+some of the dumbest safety standards and come up with what i would call the red flag laws of
+robotics in order to slow down their adoption when there's a lot of other people saying let's
+get a little bit of common sense here and how we do now that said we need three things to get the
+robots in our home capability they need to be affordable you and i would be able to afford it
+and they need to be safe and that is the hardest thing is we have not figured out how
+to make them safe enough for the home i believe they are safe enough to go into many industrial
+settings already we know how to manage that and maybe even other kind of settings however
+the only thing that's preventing that like you know if you wonder why well i haven't heard anyone
+like putting bots in like hotels and stuff like that all the hotels want to do that you know
+what's keeping them from going in there what insurance they can't yes exactly they can't get
+the insurance for the bots that that is like one of those things that is kind of preventing
+a lot of taking off of of these in many cases it's actually insurance problem when i went to
+china recently in the u.s i stayed at a hotel my flight got goofed up and they had to put me up
+overnight and they had one of those safety robots rolling around in the parking lot i showed you
+pictures of it and that of course is you know a joke it's a it's an outdoor rumba with a camera
+and then when i got to china of course room service was delivered in a little uh thermal
+box with eyeballs quite the little mr magoo it would just the elevators jam packed it's like
+sorry excuse me coming in and it goes and delivers food but those are very easy to understand i
+understand the scope of damage that can happen in the first case it could scratch a car in the
+second case i i don't know it could trip someone maybe very straightforward but when it comes to
+things that are moving in you know unstable ways uh if you look back at that famous do you love me
+video for boston dynamics one of the things you'll notice is the whole choreographed routine
+is in a lockout zone there are no people permitted in that space during its operation
+and the second thing to notice is it took them so many takes that there wasn't even an audience
+people are just going about their day while it's on take 27 or whatever it may be so those are
+the safety factor is is really is really tricky a question i have for you is all the demos that
+we see we see these amazing demos a lot of them are abbreviated it was very unusual that was
+it figure did the you know the very very long one but those short the 200 hour yep yeah the the
+highly polished ones what are they masking what are we not seeing is it all teleoperation is it
+hardware that could fail after 10 uses what what are they hiding uh exactly and that's the way
+look at it it's not what you're seeing it's what you're not seeing and that's like one of
+the first questions i always ask and you know first you want to see the complete task and are
+there steps that are missing in the task that tells you oh it doesn't have the capability to do that
+uh the other thing is like if they have a lot of different shots are going on there you'll
+figure oh maybe it's like 30 takes in order to get all the little pieces that need to stitch
+it together to get the whole thing just like you know hollywood does that all the time you know
+yeah that's how lee and nissan gets over events times and they take the yeah lee and nissan gets
+over the fence in 17 cuts yeah yeah yeah exactly so so you uh i mean that's kind of normal um and
+then the other thing is like kind of what's happening off camera and whether it's it's it's
+believable or not so um that's why you would want to have really really long take so you can kind
+of tell so recently unitary showed a video where uh the bot was going around and smashing cars uh
+that was in the junkyard and i can believe that their bot was actually like bending metal and
+stuff like that because i've seen another bot from engine ai which is definitely big enough to
+be able to do something like that it was able to jump off of one of the shipping containers
+and do a forward roll you know it did have a little bit of padding well you didn't see is
+whether it could do it a second or third time and how well it was after that what we did see
+is like at a at the unitary conference like a few days later right after that one and one
+up to do a kung fu kick and when it did it its lower leg just came flying off and i don't
+know maybe that was one that had jumped off the storage container because there's a possibility
+that you know some things were broken but the biggest one was showing the bot lifting a car
+and like the first thing was like there's no way the bot's strong enough to lift the car i know i
+know what the payload is of these things and there's no way second it was trying to lift the car
+using the fascia of the bumper and the fascia was almost coming off as it was and second
+is our generation and i mean we we kind of know that when you go to change the tire and you put
+the jack out there and you start jacking it up what happens the car goes up but what happens to
+the tire well the the the shocks compress it stays in the ground for a while right until the
+car goes up enough and then suddenly yeah yeah the shock yeah exactly yeah they decompress that's
+known as the wheel droop and the thing that was happening in this video is like when the
+bot went to lift it up the wheel came immediately off the ground like oh this is interesting you know
+and then you can kind of see the movement and then the thing is again this is what it is it's like
+it's not what they're showing me what's it not showing me what were they not showing me they
+weren't showing me like the rear two-thirds of the car literally and you barely saw the front door
+in the shot a little bit of the a pillar that was it so it's like aha what's what's behind
+there they don't want to see and then when you begin to see the motion it's like oh they put
+it on basically a teeter totter so that's what it was yeah it was like on a seesaw and we know if you
+get the balance point right i could lift it up with my pinky and now i could lift it up with
+one foot off the ground which is what the bot was doing okay so there's all sorts of tells
+you know and basically what i want you to do is when you watch it when you watch the video
+i know i'm like the guy who spoils the magic show at in las vegas it's like i'm always trying to
+figure out how they did it and that's what you do when you look at these things and you just
+say hey you know this is the magic show what are they not showing me and and how are they
+pulling off the strip yeah i love it and when it comes to uh off planet use uh i mean we don't even
+have to go off planet we can talk about just uh you know hazardous waste cleanup uh you know
+other dangerous applications there are a lot of things that that humans probably shouldn't do
+or at least shouldn't do first here's a question for you will robots uh walk on mars in the next
+seven to ten years and i don't mean obviously i mean humanoid robots we already have robots
+on mars seven to ten okay they're not walking by 2030 they are driving on mars that that we know
+we already have robots there they're not walking um there's no reason why they couldn't you know
+within within the next decade i would say that's possible yeah uh we'll probably be trying to do
+them on the moon first uh there's definitely a lot of challenges there but uh yeah i don't
+see why not i mean we've already managed to show that we can put something up there it's just a
+question of priorities and in budgets that's it i think if we wanted to put a humanoid in there
+with the next six years we could do it cal she puts the odds about 50 roughly 50 50 on on
+robots on mars walking by 2035 and i think that's a good over under on that sort of uh prediction
+because um it is all about will and i and the reason i think we're going to lean forward on
+that is mars has been elon's objective since just before day one it's why he created space x was no
+one would pick up the torch when it came to mars exploration it's the forgotten planet
+so i think we gotta gotta gotta work on that we gotta work on mars not you and me i'm not
+i'm not working on mars uh but it's exciting stuff yeah the cal she odds are pretty weird on it
+for humans walking on mars versus humanoids it's worded weird will a human walk on mars before
+will a humanoid walk before a human does and it's uh you know obviously right now it's like 50 50
+but this changes and it's actually by 2035 i don't think a human is going to walk on mars by 2035
+so really the question should be will a robot that looks like a human uh and uh you know remarkable
+split uh if you say i mean don't 50 cents that's not a big premium but uh you can look at this
+and there's all kinds of stuff on here when it comes to robotics when it comes to other things
+uh will arrow environment uh what will they say during their next earnings call
+which companies will be added to the pentagon's chinese military companies lists these are just
+predictions man uh we'll test the optimus be released this year i'd looked at this
+recently and it was already i mean it isn't it isn't that's crazy but yeah there's other ones
+yeah it's kind of kind of fun to look at and uh you know kalchi we're all grown-ups here i think
+maybe maybe at least that's what the analytics say uh if you deposit 25 bucks with uh with
+coupon code azza or just go to kalchi.com slash aza at 25 dollar deposit gets you 55 in credits so
+something like that the details are in the description you can check it out
+it's just kind of interesting well scott i appreciate you coming on sharing all these insights my
+goodness we could do this for days and i know because we've been to events before where we
+kind of did uh i want to thank everyone for tuning in for hanging out everyone else uh you
+know like subscribe what are you doing head over to dr scott's channel find out what he's up to
+probably trouble i mean he's a real troublemaker uh his uh x account will be in the description
+and of course you can subscribe it's just what we do everyone else likes subscribe hit them thumbs
+whatever and stay tuned stay juicy and i cannot wait to hear from your clever robots
+when you figure out a way to work safely with a robot of your own
