@@ -44,6 +44,7 @@ const TESLA_SECTIONS: SectionDef[] = [
     metrics: [
       { key: 'revenue_total', label: 'TOTAL REVENUE', format: 'usd_m' },
       { key: 'gross_margin_pct', label: 'GROSS MARGIN (GAAP)', format: 'pct' },
+      { key: 'operating_income', label: 'INCOME FROM OPERATIONS (GAAP)', format: 'usd_m' },
       { key: 'operating_margin_pct', label: 'OPERATING MARGIN (GAAP)', format: 'pct' },
       { key: 'net_income_gaap', label: 'NET INCOME (GAAP)', format: 'usd_m' },
       { key: 'eps_non_gaap', label: 'EPS (NON-GAAP)', format: 'usd' },
