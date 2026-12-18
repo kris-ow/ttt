@@ -1,0 +1,40 @@
+Channel:     electrified
+Title:       My UNUSUAL Experience With FSD 15.1.2 & New Robotaxi Developments ⚡️
+URL:         https://www.youtube.com/watch?v=CBa_bp2LrX8
+Published:   2026-12-17 23:54 UTC
+Summarized:  2026-12-18 01:01:54 UTC
+Model:       claude-sonnet-5-5 [cli]
+Cost:        $0.00000 (22724 in / 4318 out tokens, subscription)
+Relevance:   core — Hands-on review of FSD 15.1.2 plus robotaxi incidents, expansion signals and California permitting, all directly bearing on Tesla's autonomy and robotaxi thesis.
+Topic:       tesla
+Categories:  Autonomous Driving, Robotaxi
+────────────────────────────────────────────────────────────
+
+The host reviews his first days on FSD 15.1.2 on a Model 3, calling city driving and parking close to flawless apart from a few looping failures. He then covers two Cybercab incidents (Round Rock, TX and Miami Beach), a misleading crash headline, and new signs of robotaxi expansion in Houston, Orlando, Las Vegas and California. His view is that the incidents are speed bumps that won't change the long-term arc, while V15 makes him think Banish could arrive in a future V15 release.
+
+## Autonomous Driving
+1. **FSD 15.1.2 first impressions:** The host got 15.1.2 on his Model 3 on Monday night. He calls the first roughly 5 hours flawless and says it was very smooth around pedestrians, with no brake jittering at intersections. It was occasionally a bit slow or cautious at four-way stops. He says he'd be shocked if this build didn't go wide, and that the smoothness at 15.1 bodes well for the rest of the branch.
+2. **Pothole avoidance and parking:** Pothole avoidance exceeded his expectations. It handled three spots on his gym and pickleball route where he previously had to disengage, though it still crosses some grates and manhole covers. Parking was his biggest positive, roughly 12 for 12 with good handling of lots, pedestrians, lines and reserved spots. Dropping pins in specific lot areas had no effect on where the car parked. Four attempts to teach it a preferred spot in his driveway also failed, and it still parks in the middle.
+3. **Lane selection improvements:** It was the first build to move into the left lane before a left turn off a highway. It also noticed it was in a right-turn-only lane and took the turn, then rerouted. Earlier versions went straight from that lane. The host calls this emergent behavior. It obeyed no-right-on-red signs but failed to turn right on red at a "trucks only, no turn on red" sign.
+4. **Looping failures:** The car got stuck in loops when its chosen destination was blocked, at a closed parking garage door and at gated marina entrances. The host doesn't fault it there, since it likely needed further input. The more disappointing case was a road closure where it circled a block three times before he took over. He says V14 did the same recently, and the car should recognize a repeated closure and choose a new route. He worries about this in unsupervised use, where a passenger might not notice 30 minutes lost.
+5. **Banish outlook:** He now believes Banish could come with a future V15 release because parking is so solid. He expects selecting specific parking spots to come first, plus voice commands like "park here". He also likes the new display options, including the Santa mode with Optimus.
+6. **NHTSA crash-report headline:** He objects to an Electrek headline saying FSD/Autopilot was engaged in a crash that killed a 12-year-old. Under NHTSA's Standing General Order, Tesla must report any crash where FSD or Autopilot was engaged within 30 seconds. He says the report is only a notification and establishes nothing about fault. The reported sequence was the car veering off the road with FSD engaged, then the driver taking over and swerving into another car. He speculates, hypothetically, that the driver may have accidentally disengaged FSD. He calls the headline technically correct but very misleading.
+
+## Robotaxi
+1. **Round Rock Cybercab crash:** A Cybercab hit a median barrier on a multi-lane road in the Austin/Round Rock area. Round Rock PD confirmed a single-vehicle crash with nobody inside and no injuries, and a Tesla representative was on site. The city said the preliminary investigation indicated the Cybercab took evasive action to avoid a potential collision, but the circumstances remain under investigation. The host notes speculation that it was swerving around another vehicle and says this is unconfirmed. He also contrasts an older owner video where FSD was indecisive near a similar guardrail.
+2. **Reported service restrictions (unofficial):** Third-party posts say service was blocked for IKEA, Round Rock and Pflugerville were shut off, and high-speed roads (over 45 mph per one poster) were restricted across Austin. The host stresses nothing official has come from Tesla. He asks how long the restrictions will last and whether deployment will slow.
+3. **Miami Beach Cybercab incident:** A Cybercab drove onto the Ocean Drive beachwalk around 15 mph, with joggers, strollers and cyclists in its path. A cyclist stopped it by blocking it, and police reported no injuries. A Tesla representative drove it off the beachwalk. Police entered via 15th Street and asked Tesla to geofence the area out. The host thinks the witness was being dramatic given how FSD handles pedestrians, but says the real question is whether Tesla's expansion pace changes.
+4. **Houston expansion signals:** Tesla job postings for 24/7 robotaxi fleet support in the Woodlands, Richmond and League City suggest a much larger Houston geofence. The host estimates 850+ square miles versus about 250 now.
+5. **Orlando hub:** Tesla plans a $2.8M robotaxi hub, with a permit to renovate an 88,000 sq ft warehouse owned by Link Logistics. It would have 32 private V4 Superchargers and sits about 10 miles west of the current Orlando geofence, near the airport, Disney and Universal.
+6. **Las Vegas and California permits:** The host says Tesla's Las Vegas permit date implies a launch deadline this week, though Tesla can request an extension. Sawyer Merritt confirmed with California's DMV that Tesla has submitted a driverless testing permit application, which is under review. It covers testing only, not paid rides, and the host expects weeks to months. He notes Waymo took about 7 months for its driverless testing permit.
+7. **Competitive pressure on ride-hail:** A Reddit thread from Uber drivers says Uber is "done in Austin" after Tesla's expansion, citing poor pay and long waits. The host treats this as anecdotal color. His worst case is Tesla pausing a few weeks to implement fixes before resuming service on higher-speed roads.
+
+Notable quotes and data:
+- FSD 15.1.2 parking: about 12 for 12 on first attempts.
+- Round Rock: single-vehicle crash, nobody inside, no injuries; the city said the Cybercab took evasive action (investigation ongoing).
+- Miami Beach: Cybercab at about 15 mph on the beachwalk, no injuries; police asked Tesla to geofence the area out.
+- Houston geofence: about 250 sq miles now versus a potential 850+ (host's estimate).
+- Orlando hub: $2.8M permit, 88,000 sq ft warehouse, 32 V4 Superchargers.
+- Waymo took about 7 months to get its California driverless testing permit.
+- Host: "I'd be shocked if this one didn't go wide."
+- Market close: TSLA up 3.43%; SpaceX closed at $152.41, up 3.53%, versus NDX up 4.39%.
