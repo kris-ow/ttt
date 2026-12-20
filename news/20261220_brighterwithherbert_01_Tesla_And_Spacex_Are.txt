@@ -1,0 +1,551 @@
+Channel:     brighterwithherbert
+Title:       Tesla And SpaceX Are Done Waiting In Line
+URL:         https://www.youtube.com/watch?v=V_wIRGTN0T0
+Published:   2026-12-20 14:30 UTC
+Fetched:     2026-12-20 15:15 UTC
+
+────────────────────────────────────────────────────────────
+
+There's one bottleneck that could decide who wins AI, and Elon wants to own it.
+If true, both Tesla and SpaceX are done waiting in line.
+Everyone else is stuck except Elon.
+Terafab, the chip fab Tesla and SpaceX are building in Texas, reportedly plans to make mostly memory chips.
+About 70 percent of its wafers, according to Nikkei.
+Only 30 percent would go to the AI chips everyone talks about.
+Why memory?
+Brian Wang ran the numbers.
+Every AI company on Earth is waiting in the same line for it, and supply only grows about 30 percent a year.
+By 2028, his math says SpaceX alone would need more than 60 percent of all the high bandwidth memory in the world.
+That's the memory pack right next to every NVIDIA AI chip.
+Now, Brian thinks there's a way around that line.
+It's called high bandwidth flash.
+Basically, it's the flash memory that stores the photos on your phone.
+Stack it up the right way and you can feed an AI chip fast.
+And it doesn't need EUV, the giant ASML machines everyone is waiting on.
+If the plan works, Brian says SpaceX could get to 10 times its compute in about four years.
+Waiting on ASML alone, that would take closer to nine years.
+The catch?
+SpaceX would need two to three times more of this flash than the suppliers plan to make.
+For Tesla investors, this one is close to home.
+Terafabs, roughly $3 billion research fab, sits at Giga Texas.
+The first test chip is targeted for around June next year.
+And every optimist and every cybercap needs memory too.
+So can SpaceX really get enough memory?
+And how much can Terafab actually fix?
+We'll find out from Brian.
+Brian Wang is a futurist thought leader and a popular science blogger with one million readers per month.
+Check out his YouTube channel at NextBigFuture and his blog NextBigFuture.com is ranked number one science news blog.
+Welcome, Brian.
+Great to be here, Herbert.
+I'm always so impressed, Brian, but you do a lot of research and you always come with something that doesn't seem like it's a lot of news or people don't even realize.
+And you dig it up and then so far you've been hitting out of the park, you've been proven correct.
+So here's another.
+Is this a theory, a thesis?
+Is this backed by a lot of data here?
+You're calling this Terafabs memory bet, the reported 70 to 30 split, the Giga Texas lab and the dates that matter through 2028.
+I think this is a report that came from Nikkei and you're going to explain to us what it all means, right?
+Right, right.
+I made the deck, but the 70-30 split was performed by Nikkei and also the other Asian news sources that track Asian technology.
+Yeah, go to the next line.
+Yeah, so we talked about a million wafers per month and you could have like 100 chips depending upon which size of chip is in that wafer, the wafer being the size of a large pizza.
+And the Nikkei breakdown was 70% of the wafers will be memory and 30% will be logic.
+And also, it's likely that the memory will be the first one that they make.
+So they'll test with SRAMs and then they will look to try and get to the high bandwidth memory types that they need for the training and for the inference models.
+So we can go on to the next slide there.
+So SpaceX will try to buy whatever they can.
+So right now they're talking to various companies, you know, there are three major memory companies.
+There's Micron in the U.S., there's Samsung and there's SKHynix.
+So those three share about 92% of the overall market.
+And SKHynix is better with the HBM, the high bandwidth memory that is the most important memory for the large language models.
+So they're trying to buy as much as they can.
+But the issue is that as they expand bigger to, say, 20 gigawatts next year and then another 20 gigawatts the year after that for Earth-based data centers,
+and then they want more memory for for optimists, for cars, for megapods and then for space-based AI,
+then, you know, around 2028, 2029, you start needing more than perhaps even the entire production that they have.
+So then you have to come up with new production.
+So they buy, they build or they, you know, come up with new memory.
+That's what they can do.
+Instead of high bandwidth memory, they can make high bandwidth flash, which has not been produced yet.
+The high flash has been made. That's common.
+You write once, read many times, but the high bandwidth part where you stack it and where you get a lot more bandwidth going into the chip,
+that's what they need for inference and for AI.
+And the advantage of that one is you would not need extreme ultraviolet machines to make it.
+So the extreme ultraviolet is one of the more critical shortages that we have because we only have ASML, the one company that makes those machines.
+They make about 100 per year.
+And then each one of those machines to pay upon the type of memory you're making might only be able to 20,000 to 50,000 wafers,
+again, to pay about what you're printing off of it.
+That means if you have 100, you can make 2 million or 5 million or some number.
+But if I want 5 million total, I would need to get all of the ASML machines and already have most of it spoken for.
+The other part of the extreme ultraviolet machine, this problem, is that all of the extreme ultraviolet machines need a lot of really specialized mirrors.
+Those mirrors need special glass and special polishing in order to reflect the extreme ultraviolet.
+Only one company in the world makes that as a Zeiss.
+And Zeiss was, I think, fought by the Japanese.
+So that prevents ASML from being able to expand their production more than 30 percent per year.
+So it's these critical components that are limiting what's happening.
+OK, so this is all brand new information to me.
+So first of all, you're saying 70, they're going to start terafat, which we all thought was a chip factory, which it is.
+But actually, you're going to start with memory, number one.
+Two, they're going to buy as much as they can from these partners, Samsung, SK, Honex and Micron.
+Then they're going to start building it themselves.
+But then they 20, 29, 30, you say split split because high bandwidth memory goes to training.
+But then they need to create this high bandwidth flash that's going to be used for inference.
+That's right. Right. OK.
+And it's because the high bandwidth flash, the flash can only write once.
+So if I write once the model weights, I don't need to change again.
+I can just read it as many times as I want. Right.
+But if I was to to put in high bandwidth memory where I'm training, I need to change the way they need to rewrite the information over and over again.
+Then I need to have regular name that can be written.
+High bandwidth memory.
+Yeah, right. So the other aspect.
+So these critical constraints around this is what is driving.
+OK, I need to have gigawatts and gigawatts of stuff.
+I need to have then a split of logic and those need to have memory.
+And actually, as the chips get better and better, like Ruben, Blackwell, Ruben, Ruben, Ultra, Feynman, you generally need more memory per chip.
+And then also the the the dynamics of how can I get multiples of what I'm doing?
+Like, if I'm going to make put in twenty billion dollars, maybe one hundred twenty billion dollars into a giant fab.
+Right. You could go to SKHynix, Samsung, Micron, Nanya, the number four Taiwanese company.
+You could go to them and say, I'm going to chip in on your fab.
+I'm going to you. I want you to spend more capex.
+I'm going to give you the capex and then you're going to make more.
+Then there's no real risk of because you're just having them do the same thing again.
+Just more of it. Right.
+So if they just wanted to double up production, they could say, I'm going to pay all you guys for extra fabs.
+You will all make more chips and you will give that production to me because I paid you the capex.
+That is a not uncommon deal in the technology world.
+Cisco, other companies do that with Nanya, the number four player in Taiwan. Right.
+So so that less risk thing.
+But why am I spending all this money and taking some technological risk with the tariff app?
+The reason is they're looking for multiples.
+They're looking to get a five X, a 10 X thing, which means if I do it with high band with flash,
+which is not fully developed yet, Nanya and SKHynix are working on it.
+But it's an open standard.
+They can say, OK, I will make this new technology work even better, scale it up more.
+It's not EUV limited.
+So then I can get a five X, 10 X if I just figure out how to do it better.
+Right. So that's I think the the paths that they're looking to go towards.
+So then high bandwidth flashers, high memory, the high bandwidth flash has more memory.
+So a 36 to 64 gigabyte is high bandwidth memory for on a on one chip or something like that versus 512.
+So you're getting close to 10 times as much for your high bandwidth flash.
+So it's more memory. The read bandwidth can be, you know, it's good enough.
+It's like one tenth of whatever it needs. And the latency is lower.
+But the so they have fewer fewer writing, but the reading is fine.
+So it's good enough for inference and it has certain advantages to be able to store more information and no EUV layers.
+So there's also differences in the high bandwidth memory on my current have the process that only needs one EUV layer.
+So the EUV layer aspects of things is, again, this limiting factor.
+So the less I need of that, then the more I can do.
+So either zero or one. And then also, it's not like the test terafab is inventing this, right?
+You said the SK Honex and Sandex were already on this path also.
+Right. They're already on this path also. That's right.
+But the scale was not as much as what you know, that's right.
+OK. Yeah. So then so then they can look at for the different type of memory.
+They can go for regular dram, Nanya.
+They can join the others taking a chunk of the fab five eight at the building this year, twenty twenty seven.
+And then there's other companies in there already.
+And then they can also work with Sandisk and Koyaksia, which are the Sandisk of the flash memory.
+That's their specialty. Koyaksia also does some other special memory.
+I need to look at it more. They do some NAND wafers and stuff.
+So they're working together on that with with with Sandisk.
+So there's these less known memory companies and other memory types that could fit what SpaceX needs to do better.
+Hey there. Thank you for joining me.
+I've built a website that is the most comprehensive resource for the Tesla and SpaceX investor.
+The prediction room tracks the likelihood of every major catalyst.
+Dive into a library of evidence based charts. Follow CyberCab Rollout.
+See every business post by Elon Musk and more.
+Please check it out. Simply go to brighterfinance.com.
+Thank you very much. Let's get brighter.
+What's the purpose of SpaceX?
+Want to build memory first versus chips?
+Because what are they going to use the memory for in the next year or two?
+So every GPU probably needs like two hundred eighty eight gigabytes of memory.
+Right. Like the the A.I.
+Five eight uses like ninety six gigabytes.
+A.I. Six uses one hundred forty four gigabytes.
+The Ruben uses two hundred eighty eight.
+And then the next one Ruben Ultra probably use five hundred twelve.
+So you you just if I use two twenty thousand chips, I'm looking at, I don't know, exabytes of memory.
+I'm looking at this, you know, significant fractions of what we produce.
+So I just like in order to do all 20 Ruben data centers, you're looking at probably 30 percent of all production of memory.
+Right. So yeah.
+So that goes to this, you know, twenty four Rubens, you know, I'm looking at five point three million chips training.
+But then, you know, like a certain amount for inference and stuff like that.
+I don't think the A.I.
+Nest they got this one totally correct, but it's roughly order the magnitude correct.
+If I go to Ruben Ultra the year after that, I'll need even more memory. Right.
+And then so the GPU side, they have more handles because they're getting a large allocation from Nvidia.
+And they said that they're their partner.
+And then they can the dark GPUs that I had mentioned before, where they can get other GPUs from Microsoft or Google,
+where they would build the data center for them.
+But memory is an issue. And then also memory, if I have more memory, if I so they economize, OK,
+I'll only use 100 gigabytes of memory versus 200. I'm sacrificing performance.
+I'm sacrificing other capabilities when like they're before they're talking about a four point five chip
+that would have twice the amount of memory to get better performance from the system.
+So if I'm short GPUs by having more memory, I can get better performance and better capabilities out of the system.
+So just and just in order to have a full data center, I need to have, you know,
+hundreds of gigabytes per chip times like two and twenty thousand. Right.
+So just it's a lot of stuff that I need in order to hold the information that I'm doing.
+I'm not sure if that's clear. Yeah. Yeah. No, that's great, because obviously this is the challenge.
+Right. All the other data centers won't be able to build as much if that's another road.
+Let me stop. How many GPUs? But also memory. Memory is now the thing, the bottleneck. Yeah. Right.
+So then so the bottlenecks, like I said, the Zeiss Optics, true German sites, mirrors polished for months.
+It caps ASML, then UV machines. And there's two kinds of EU machines.
+There's low N.A. and high N.A., which to discuss, I think how the optics and stuff work on it.
+The low N.A. is for memory. The high N.A. is for the logic.
+And then the number of layers, more for logic, like four or five times more.
+So again, it's fewer EUV machines, cheaper EUV machines to do the memory and easier layers on it.
+And then they have to buy five clean rooms. Wafers is packaging is also limited because they need to do these wafer packages where you put instead of making a full wafer like a Cerberus,
+you make two giant ships that kind of like have a virtual wafer and that's done with packaging.
+So those are also limited. So there's, you know, I need to do a full technology stack of every component within the system, within the wafers, with the stuff.
+Because then if you know what's limited, then you know, OK, here's where they need to spend money.
+So I know they need to spend money on this for the memory.
+But I think there's other things in the stack that are also will be limited.
+So that's a deeper dive for later. Yeah.
+Well, I mean, we've spent many a show already today.
+I think the audience is very aware that a lot of data centers out there can't get past because they don't have power.
+They don't have turbines. We talked about those blades and vanes.
+They can't get the grid. They can't get the gas. OK, we know that.
+Now you're pointing out that, well, there's also the other things now, too, the memory, the SML, the EUVs, the Zeiss optics.
+Right. These things probably not as big of a deal, but the racks and all that probably achievable.
+But, you know, these are things you need to get in numbers.
+Right. If you think that, OK, just as pull a number, the world makes a billion chips, right?
+If I'm going to do hundreds of gigawatts of I guess in space, the entire industry must go grow by five, ten times.
+So it's just where is it binding me first?
+Because I need to say all the memory of the three companies, Samsung, SK High next Micron, you give me it all.
+The reason, you know, it's still not enough. That's why I need to do this.
+And it's probably going to be more than one terafab. It will end up being more than one terafab.
+Yeah, you were predicting that already. It's going to be more than a terafab.
+OK, yeah. What are teraLabs?
+So teraLabs is the three billion dollar facility where they're making that at test.
+Are you calling it teraLabs or are they calling that the teraLabs?
+I call it teraLabs. I know terafab lab. It's a lab that's related to terafab.
+R&D. Yeah, that's I like the terafab lab. OK, right.
+So the thing is there is besides working on all of the processes within a semiconductor fab.
+So you have 12 stations and then the these modules are moving around and they're going
+round and round layer after layer to make the chip. And then they're waiting at each station.
+So the regular semiconductor fabs, TSMC, Micron, they got something that works
+and then they freeze it. They say, OK, I got to 70 percent. I'm not changing anything anymore
+because I don't want to risk it. Right. So then they just for decades, you know,
+last two decades, copy minor changes would be like a huge risk for them to start, you know,
+messing with with it because there's so many steps and so delicate.
+But for Elon Space X, they're saying clearly you could be five times better.
+Like there's these delays where you could be five times better.
+So he's willing to experiment with the processes. It's just like on the rockets.
+He's willing to blow up a lot of rockets and in order to test once a month, once every two weeks,
+he says, get me to a test. I want to advance my knowledge.
+I'm willing to blow it up. I don't care to move forward. The other guys take 20 years
+and they don't blow things up. Right. He says I want to blow stuff up.
+So then he's willing to take risks within the lab in order to say I want to get five
+times, ten times faster. And I'm going to take risks around this thing in this lab,
+breaking things, breaking machines in order to speed up. But the other thing I'll do is
+I'm going to take more risks on getting a new technology, high bandwidth flash,
+free electron lasers, you know, other stuff. So he's, that's why he's willing to,
+it's a, not just a new giant lab where everything's all together.
+He's willing to take risks inside of it in order to get to a 510 X on something.
+And so then the memory seems to be the most solvable, no UVs. It's seemed to be something
+where the other one is to get better scanners, better light sources. That could be a double.
+And then everything else is just throwing money at stuff that just may be underfunded.
+Right. But then the order is based upon priority and memory is most solvable and
+move the needle the most in terms of. Yeah. We know today memory is the biggest
+bottle like today. Yeah. But then on the UV machine side, there's all kinds of stuff with
+the chemicals that they use, which is called the resist. You can do stuff there. The uptime
+getting from 85% to 95% uptime gives another 10% not that huge. And then fewer UV layers,
+if I can reduce from 25 layers to 20, those are design choices they need to work with. And also
+if they can use more of the deep ultraviolet, which is the previous stage technology,
+if they can get away with using that, which China does, China gets away with using the deep
+UV because they don't have extreme ultraviolet yet. So they were pushing that technology.
+But just as you're trying to scale up, there's these choices as question of
+can I get a lot of bang for my buck by doing things differently?
+Yeah. And then here's just a rough estimate where if I'm going to 10 times as much volume
+than we have today, then you need maybe two to three terafabs or expand the current one to a
+higher number. Or if you go to a hundred times more, deep in the 2030s, then you need many, many.
+Terafabs, five to seven terafabs. Oh my God. We can't even get one. Let's work on one first.
+And then you're leaning towards 400 to a thousand scanners, but we have only 100 per year. So then
+how do I increase the production? It may be if they could solve the mirror glass problem from
+Zeiss, then that might be just like the veins and blades of the turbines. That could be something
+that unlocks more UV machines. But they're going to hit every part of the technology in order to
+move forward. And then how much of the Rubens stuff that they need, eventually they need to
+be scaled up and they'll be switching off Rubens and going to Feynman chips. They need a lot of it.
+Most of the production, if they could have it, they would want at least half. We'll see how the
+relationship goes. But the advantage is that SpaceX is currently, the other guys are trying,
+Google is trying to use TPUs. They're clearly trying to get away from NVIDIA. So then that
+means you drop down on NVIDIA's list of who gets chips, because if you're working
+more closely with me, then I don't have to do that.
+So you think they're pretty well locked up for all signs, even with all the drama with
+NVIDIA and Jez and Hoang. It looks like that if SpaceX does have all the NVIDIA Ruben that they
+want for 2027. I don't know what will happen in 28 and 29, but certainly.
+Yeah, yeah. 2028, they should be good. But then they also, moving up to Ruben
+Ultra is a lot harder because that goes to 800 volt architectures and things.
+So there's a bunch of technological challenges that it seems SpaceX is better able to handle,
+that other companies could have it make it difficult because there's more changes
+that have to occur when I go to Ruben Ultra. So yeah, so I think in general,
+the rough estimate is that we should, we're definitely good for 2027.
+2028 and 2029 is where we want to start seeing bang for a buck from terafab in
+order to start helping get to higher production and that kind of stuff.
+And then they're looking at all kinds of memory.
+LPDDR is better for CPUs. And if we're doing more agentic work, that's more important memory.
+So we're stressing every part of the technology stack and need different types.
+And also, I think LPDDR might be more the memory for optimists. And Sami Analysis was saying that
+we may need a lot of memory in each optimist. They talk in general about human and bot.
+So needing a terabyte or something like that might be needed for that.
+But I think SpaceX is going to a lower number, AI5, AI6 using only 96. But I think
+it's not because they didn't want more, it's because they're able to get away with a bit less.
+But I think if they could solve their memory problem, and they say,
+now I can put more memory into my optimist, I think they would choose to do that.
+So we'll see if they have that option, if they can execute on the memory.
+It's a good thing they're starting now.
+Okay, that's right. Yeah. Okay, so then, again, this is just trying to project how many chips
+you'll have, moving from 1.6 to 8 million chips next year for NVIDIA Rubens. And then
+other NVIDIA chips, Ruben Ultras, that they may need three times more, not Rubens, but like
+Feynman chips. They need to keep increasing the production of these chips in order to keep pace,
+assuming that they're building five times more power. And then they'll need more
+memory than all three combined. And you're not getting all three combined
+memory companies' memory. So then looking at what you might be able to build faster,
+might be the flash, so that you can, again, it's just, where am I blocked? Where can I actually
+move the needle with something that can work? So it's more complicated, that's what's happening.
+And then this limitation around the EV with the glass 30% per year, but we want 10 times.
+So if I was to wait for 30% in your increases, you're waiting nine years. And then you're also
+waiting on getting your allocation from the suppliers versus taking control of it and
+being able to drive it forward. So that's, again, the purpose of what they're doing.
+And then just the amounts at the bottom, space power, three gigawatts this year, we're ending
+with going to 13 to 23 gigawatts, adding 20 gigawatts, probably in 2028, they'll get that
+number each year on earth. And then trying to get significant amounts of the space-based AI,
+four gigawatts, 50 gigawatts, 100 gigawatts, hundreds, the more they can build, the better
+they'll be doing things. But then if I'm doing that much, all those chips have to be there. I
+have to launch memory and logic for each one of those. If I go to 300 gigawatts, I'm doing
+15 times more than I'm doing in 2027. Where's all these chips coming from? That's where
+Elon said, I talked to them, I want all the stuff. And then they couldn't stand up.
+Yeah. Yeah. Chips, EUV tools, AI bandwidth, memory, of course. Yeah.
+Yeah. And there's other tools. There's tools from Tokyo Electron. You mentioned just one
+part of it. There's other parts to it. Again, it's something where we'll need to crack open
+and look at all the machines within a fab to figure out where it can get leverage.
+It also will tell you which companies they need to work with. And also, reversely,
+if we know they're working with some company, there's a reason that they're working with
+that company, the reason that they're talking to that company. Like Nanyed, the number four
+memory company, is another Taiwanese company. They're behind a high bandwidth memory. But
+because they're only a $30 billion company, they may be saying, you will make me 10 times bigger.
+Here, have my processes. I will be willing to do more with you. So then the negotiation...
+Yeah. They're willing to license. That's what you said earlier.
+Yeah. Yeah. But the negotiations have not concluded. So they're still talking to all
+these guys. So they need more tools, more scanners, more wafers, everything. Just
+more and more is what they need. I don't think we need to go on to the rest of the deck. Basically,
+just they need more and more is the point. Oh my gosh, this is crazy. So that's interesting.
+So that's the first time I learned that. So the $3 billion research fab by Giga Texas,
+which Tesla owns, Tesla owns the IP, are they making chips or are they making memory?
+They're making both. They're making chips, memory, modules, everything that you need to test or
+pilot or experiment with, they will make it there. So it's one stop shop. So everything they need to
+test, everything you need to try, they'll have all the machines they can do a run. They can be able
+to produce 20,000, 30,000 chips out of that wafers out of that location. So they can... It's
+just like the Cato Road for the batteries, where they can do a gigawatt hour, 10 gigawatt hours.
+Cato Road at full production, if it was just doing stuff, would be like a top 50 battery
+production facility. So same thing here, that $3 billion facility would be a decent size. It's
+not like a toy university facility. It's a major full facility. So they can test everything so
+that when they're done, they can say, okay, we have this line, we tested everything on it.
+It's five times faster. Now we can try and copy that into the terafab. And terafab being
+20 times bigger, they can say, okay, here's our half of it for regular production. And we start
+a new process or two new processes here. And we see how it goes when it does, when you copy it over
+to the five other 10 locations. So they'll have 10 lines each doing 100,000, but they'll be
+the full experimentation at the lab doing new processes, trying to break things, trying to make
+things go faster, trying new technologies. And then they move it into part of the terafab.
+And then they copied over the rest of it.
+Okay, now this might be a dumb question. So forgive me. But right now Micron is a hot company.
+Everybody needs to buy all their memory. Would Tesla, SpaceX, when they make the memory,
+would they sell it or would they keep everything? That's the whole reason they're doing this,
+is to keep everything, right?
+They're keeping everything. Yeah, they need all of it. Down the road, I guess they could start
+producing enough that they could sell to others. When would they not need an AFI chip? In theory,
+an AFI chip would go into an optimist, right? So why would I?
+It's going to be billions before they have extra. I mean, the question is, it's mind boggling to
+think that SpaceX and Tesla, let's call it the two together right now, are actually creating an
+Nvidia. Right. And they're creating a Micron. Right.
+And they're creating, you know, every one of these things you just listed,
+every one of these companies. ASML, yeah, yeah.
+They're ASML, they're creating the EUVs, or instead of the EUVs.
+Well, they're going to have to create EUV machines for it themselves, right?
+Right. They'll work with them, they'll take the initial EUV machine, they'll say,
+okay, let me look at the new light source, the free electron laser. But then pretty quickly,
+they'll say, okay, I doubled up because they got the free electron laser. Now I need to get
+the mirrors and the glass, and they need to make more of those, right? Or they'll say,
+I need an entirely new process. So I don't need EUVs.
+Yeah, right. They don't need EUVs. The reason that is that they're thinking,
+I don't want to go up a thousand times. I need to make these machines, this whole fab,
+on the moon, right? So ultimately, when I'm going there, if it works on Earth,
+and it's fine, but if I can't lift the whole supply chain over there, I still need to make
+something else. I could split it and have both something on Earth and something on the moon,
+but they need to go to entirely new technologies. So that goes to non-EUV machines, that goes to
+there's these parallel electron beam things. There's a bunch of technology that have not
+been scaled yet that could become the solution for the moon. So that again goes to that they
+want to experiment because if I solve for the next five years, they got enough chips and blah,
+blah, blah. But then thinking, I still need to go a thousand times more, I need to do it all on the
+moon. So what can I move over there? Something that has a bunch of dust problems, the moon has
+a bunch of dust issues, that may be not good. So that's also why the other guy was thinking,
+I only need to solve for this 5x for the world, 2x for the world, that's more than
+anyone needs, we're all fine. But he's saying, no, no, no, I need to get, you know, these
+leaps and bounds for this other goal. So that's also why they're not looking at it.
+Yeah, dude, yeah, themselves. Okay, so just walk me through just the risk for SpaceX investors,
+and I guess Tesla investors as well. So 2026, they got, they're going to announce that they
+already have three gigawatts. They got that, that's done. That's rolled out. These are a bunch of
+mini hard data fact data centers. They got the chips, they got the memory, that's done.
+2027, they're shooting for 13 to 23 additional gigawatts. Those are, I don't know how many data
+centers, 24, 24 mini hard data centers, which is crazy, right? But you have your beautiful chart
+that you showed me how they might actually launch one mini hard every month, and then two
+in the second half this year, if they're lucky, whatever next year, and then three.
+Is that 1323 gigawatts? All I heard was the issue is power. But according to Elon,
+they've got 20 gigawatts worth of power. They won't tell us how, but they've got that.
+And then there is the chips, the memory, the chips from Nvidia. But again, I feel like
+Nvidia Ruben chips, they got the first dibs, they got that.
+I think they only have 10 gigawatts of Ruben allocation, because I think that is about 2.2
+million. So I think they have the 2.2 million Ruben chips, I think of that. Then the question
+is, how do they get the next 2.2 million for the next 10 data centers? And then that is where
+I think one way to get it is a bunch of guys who are going to do it, don't get the financing,
+they're not ready to take the chips, and then it basically just takes it.
+The other thing would be, Microsoft, someone takes the chips, because they have the money,
+and they just stick in a warehouse, because that goes to the Microsoft GPU theory,
+that they say, okay, I got a bunch of them sitting here, I'm waiting two years
+for this data center to get done, to get power completed. Yours is done, great. I will pay you
+$30 billion a year.
+So we can start using it now. So you think that they'll get the second half of those
+Nvidia chips through these partners with other data centers who's got the allocation?
+And then is there a limit in memory? If they don't get the memory that they want for 2027,
+this 13 to 23 is at risk?
+I think they have enough memory, but then too, just like the dark GPU,
+there could be dark memory sitting there, that's unused. But then two is, I think,
+for now, for 2027, their memory situation, I think, is good enough. So I think they can,
+I'm not totally sure, but I'm pretty sure that they can handle that.
+And then you also said that they need 80 to 90 EUV machines, but they only make 100 a year.
+That's right.
+Is that a bottleneck for them?
+Yes, it is a bottleneck.
+Do you need that for this year, for 2027, or do you need that for next year's outfit?
+Yeah, you need that for later, because in 2027, until you get to volume production,
+your one EUV machine lets you make 30,000 or 50,000 wafers per month.
+So all my test runs, all my figuring stuff out, and also going to limited production.
+It's like making 125,000 CyberCaps per year. They can do that at that level with one machine.
+The question then is, if CyberCaps are going to 2 million, then I go 18 times,
+I need more machines. I need to have more lines, more stuff to do that.
+And we'll see, I'm sure they need at least 10, 20 machines. I think they asked to buy 100
+over some delivery time, like 30 this year, 30 next year, 30 the year after that.
+But I don't think ASML was giving it to them.
+Right. So then that also goes to, then if I have a full terafab making stuff,
+I only got like five EUV machines, then I want 700,000 wafers. By default,
+I could only make 100,000 high bandwidth memory EUV wafers.
+I have to go to 600,000 wafers of high bandwidth flash, right?
+Or some other solution that could give me my memory, right?
+So again, the harder the EUV thing goes,
+the more they got to go to some other non-VUV solution.
+Solution, gotcha.
+Which you know, Elon's already inventing something like that.
+The best part is no part kind of scenario. EUV machines, how hard is it to make?
+If not, then if it is hard, then we better find a way around this.
+But okay, so 2027, it sounds like to me, from what I just heard,
+half is good to go, very likely less risk.
+But the other half of that 10 to 13 to 23 seems to be like,
+well, only if we could find a dark, only if we find it elsewhere.
+Right, right.
+Memory and chips.
+Well, the other thing is that the better their finances are,
+and the more other people have...
+Trouble.
+Permitting problems, energy problems,
+whatever the issues are, and there's a lot of challenges for a lot of places,
+then the more Elon can say, I've got, you know, in the middle of next year,
+I got four buildings done.
+Give me some chips.
+I'll put them in there.
+We get it going.
+Sure.
+That's why that kind of matches now why Elon says that 20 gigawatts next year,
+he says is the way he said it is, there's a possibility.
+It's non-zero anymore.
+It's not zero possibility.
+There's a possibility.
+It's still just a small percentage chance.
+You know, 1% to 5% chance is going to happen.
+So I don't think anybody should be saying next year they're going to get 20 gigawatts.
+But I think they can say they're going to get 13 gigawatts, 10 more gigawatts next year.
+Right.
+And I'm thinking, I'm pretty comfortable thinking that they can at least get three to five more
+gigawatts beyond that, that because of the financing issues, because of their special
+relationship with NVIDIA, because of, you know, that I think I'm pretty sure that Microsoft
+sounded like that they want to do a deal.
+Pretty sure.
+Yeah.
+So I think that if Microsoft does it, another two gigawatts could be in the bag for that.
+Gotcha.
+Okay.
+This is great.
+This is what I needed.
+Like a very much more concrete analysis of what the chances are for space actually hit the 1320.
+They get 13 gigawatts.
+How much money is that?
+What are we talking revenue wise run rate?
+So it's for it depends.
+Like does they just talked about Grok 4.8, 4.9 and Grok 5.
+So if they catch up to the frontier and they're able to do it all themselves,
+they can monetize that at 200 to $400 billion per gigawatt.
+Because in the, in the various filings for anthropic, they say, and this is analysis
+from Altimeter Capital, Brad Gerstner.
+They think that they, that anthropic is getting $200 billion per gigawatt.
+They're making a hundred billion dollars because they only have a half a gigawatt
+that they can use for inference.
+1.5, two gigawatts is being used for training.
+So if you have 10 gigawatts and you have like five gigawatts for inference and for that,
+then you can in theory get, you know, say $200 billion per, you can get $1 trillion off of that.
+Yeah, I'm going to give that a low chance.
+I think that they're going to, they're not going to get to frontier level for
+till in the middle of next year at the earliest.
+Right.
+And so even if they ever get there, they might be chasing them.
+So if that's the case, they're not going to be able to, you know, get the anthropic level of dollars.
+Right.
+But the Ruben data centers are better than Blackwell.
+So Blackwell is at $50 to $70 billion now per gigawatt.
+So for leasing?
+For leasing.
+Yeah.
+Leasing costs could go up.
+Right.
+But then Ruben are five times more inference.
+So a double triple for leasing Ruben is definitely possible, especially because the first
+million, two million chips, all of the other players say, I must have Ruben.
+I must go there.
+Yeah.
+You said that last time, which is good.
+So you're saying that next year, if they get just only 13 gigawatts, just 13 gigawatts next year,
+but it's all, and they're mostly going to be Nvidia Rubens, the Ruben chips, and therefore
+they might actually get whatever the spot prices, but even that alone might get them.
+You're a little too bullish, but okay.
+Yeah, I'm both on that.
+300 billion is fine with me, but run rate is already three times where they're at December.
+But you're like, there's ways, it's not a zero chance that they can get to a trillion dollars,
+even with just 10 gigawatts.
+Right.
+And if they get to the 20 gigawatts or close to it, then two trillion dollars in play.
+That's crazy.
+I know.
+Don't go there.
+Don't go there.
+I cannot wrap my head around something like that, especially after you just walk through
+what you just did, which is even the 13 to 23, there are 50% of it.
+You said memory, EUV tools, chips.
+They don't, it's not in the bag.
+Lots of things have to go right.
+Lots of things have to go right.
+That's right.
+Yeah.
+And then, but you pointed out that they're thinking about it, that they're going to
+split it.
+They're going to make memory first.
+They're going to make a high bin with flash memory.
+Yeah.
+All that is new info.
+That's all new info.
+Thank you.
+Thank you.
+Appreciate it, Brian.
+See you soon.
+Bye-bye.
+Hey there.
+Thank you for joining me.
+I've built a website that is the most comprehensive resource for the Tesla and SpaceX investor.
+Please check it out.
+Simply go to brighterfinance.com.
+Thank you very much.
+Let's get brighter.

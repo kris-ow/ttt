@@ -1,0 +1,38 @@
+Channel:     brighterwithherbert
+Title:       Tesla And SpaceX Are Done Waiting In Line
+URL:         https://www.youtube.com/watch?v=V_wIRGTN0T0
+Published:   2026-12-20 14:30 UTC
+Summarized:  2026-12-20 15:16:20 UTC
+Model:       claude-sonnet-5-5 [cli]
+Cost:        $0.00000 (27921 in / 4774 out tokens, subscription)
+Relevance:   core — Terafab's chip and memory strategy, built at Giga Texas for Tesla and SpaceX, bears directly on whether SpaceX can hit its 2027 compute targets and on Tesla's Optimus and Cybercab chip needs.
+Topic:       both
+Categories:  SpaceX — AI & Compute, Market & Competition
+────────────────────────────────────────────────────────────
+
+Futurist Brian Wang (NextBigFuture) tells host Herbert that Terafab will reportedly devote about 70% of its wafers to memory and only 30% to logic chips, because memory, not GPUs, is the next hard constraint on AI buildout. He argues SpaceX can sidestep EUV and memory-supplier limits by pursuing high bandwidth flash and building its own fab capacity. He also assesses how much of SpaceX's 2027 compute plan looks secure.
+
+## SpaceX — AI & Compute
+1. **Terafab's 70/30 memory-first split:** The 70% memory / 30% logic wafer split comes from Nikkei and other Asian tech outlets; Wang built the analysis deck around it. Memory is likely to be made first, starting with SRAM tests and then moving toward the high bandwidth memory needed for training and inference. Wang describes the facility's wafer scale as about a million wafers per month.
+2. **Memory is the bottleneck:** Samsung, SK Hynix and Micron hold about 92% of the market, with SK Hynix strongest in HBM. Per Wang, memory supply grows only about 30% a year, and by 2028 SpaceX alone would need more than 60% of global HBM. Buying all it can will not suffice around 2028–2029. Each Nvidia generation needs more memory per chip: Rubin about 288 GB and Rubin Ultra about 512 GB. Wang estimates that outfitting 20 Rubin data centers would consume roughly 30% of all memory production, calling his figures roughly right in order of magnitude.
+3. **High bandwidth flash as the workaround:** HBF stacks ordinary flash for high bandwidth and suits inference because model weights are written once and read many times. Wang says it holds far more per chip (about 512 GB versus 36–64 GB for HBM), has enough read bandwidth, and needs zero or one EUV layer. SK Hynix and others are already working on it as an open standard, but it is not yet produced at scale. Wang says SpaceX would need two to three times more flash than suppliers plan to make. He frames the payoff as a 5–10x gain: waiting on 30% annual EUV supply growth means about nine years to reach 10x, versus about four years via this route. Alternatively, SpaceX could pay memory makers for extra fab capacity (a lower-risk path) or license from smaller players such as Nanya, with negotiations not yet concluded.
+4. **EUV and supply-chain limits:** ASML makes about 100 EUV machines a year, and its growth is capped near 30% annually by the specialized mirrors only Zeiss makes. Low-NA machines serve memory, while logic needs high-NA and four to five times more EUV layers. Wang adds that advanced packaging is also limited. Wang says a 10x volume increase would need two to three Terafabs, and 100x (2030s) five to seven, implying 400–1,000 scanners. He expects SpaceX to need 80–90 EUV machines eventually but not yet in 2027. He believes SpaceX asked ASML for about 100 machines over time and was not given them.
+5. **The $3B Terafab research fab at Giga Texas:** The host describes the roughly $3 billion fab as owned by Tesla, with its IP. Wang says it will make logic, memory and modules for testing and could produce 20,000–30,000 wafers, a serious facility rather than a toy lab. The first test chip is targeted around June next year. Wang says Musk will take process risks (new technologies such as free-electron-laser light sources) that incumbents avoid, then copy proven lines into the full-scale Terafab, which he describes as roughly 20 times bigger. He expects more than one Terafab.
+6. **Why go beyond EUV:** Wang says Musk's long-run goal of a thousand-fold scale-up, including fabs on the Moon, requires non-EUV technologies such as parallel electron-beam lithography. Only entirely new approaches work for that, which explains the appetite for experimentation. The memory built will be kept for internal use, not sold. Wang says that may eventually change, but not until quantities reach the billions.
+7. **How much of SpaceX's 2027 compute looks secure:** Wang says SpaceX has about 3 GW this year and is targeting 13–23 GW in 2027. He is comfortable with about 10 GW added (13 GW total) and thinks 3–5 GW more is plausible. He puts 20 GW at only a 1–5% chance. He believes SpaceX has about 10 GW of Nvidia Rubin allocation (about 2.2 million chips) and may obtain the rest through partners such as Microsoft, whose chips are sitting idle awaiting powered data centers. He thinks memory is adequate for 2027, with Terafab mattering from 2028–2029. The host notes Musk has said there is 20 GW worth of power.
+8. **Monetization:** Wang cites Altimeter Capital analysis that Anthropic earns about $200B per gigawatt, and says Blackwell leases at $50–70B per gigawatt, with Rubin possibly double or triple that. He sees a path to $1T of revenue from 10 GW and $2T from near 20 GW. He rates reaching frontier-level pricing as a low chance, since Grok will not reach frontier until mid-next year at the earliest. The host calls the figures too bullish and notes many things must go right.
+
+## Humanoid Bots
+1. **Optimus memory needs:** Wang says SemiAnalysis suggested each Optimus might need up to a terabyte of memory. He notes AI5 and AI6 chips currently use far less (96 GB and 144 GB), likely because SpaceX and Tesla make do with less, and he expects more memory in Optimus if supply allows.
+
+Notable quotes and data:
+- 70% of Terafab wafers memory, 30% logic (Nikkei).
+- SpaceX would need more than 60% of global HBM by 2028 (Wang's math).
+- Memory supply and ASML output grow about 30% a year; 10x at that rate takes about nine years.
+- ASML makes about 100 EUV machines per year.
+- HBF about 512 GB per chip versus 36–64 GB for HBM; SpaceX needs 2–3x the flash suppliers plan to make.
+- Rubin 288 GB, Rubin Ultra 512 GB of memory per GPU.
+- Terafab research fab: about $3B, at Giga Texas, first test chip around June next year.
+- SpaceX compute: about 3 GW now; 13–23 GW targeted for 2027; Wang puts 20 GW at 1–5% odds.
+- Wang's Nvidia estimate: roughly 10 GW of Rubin allocation (about 2.2M chips).
+- Blackwell leasing $50–70B per GW (Wang).
