@@ -1,0 +1,36 @@
+Channel:     brighterwithherbert
+Title:       Wait… Elon's Next Grok Is Learning HOW Fast?
+URL:         https://www.youtube.com/watch?v=yhd0Up8ntns
+Published:   2026-12-20 19:30 UTC
+Summarized:  2026-12-20 21:09:14 UTC
+Model:       claude-sonnet-5-5 [cli]
+Cost:        $0.00000 (22031 in / 3273 out tokens, subscription)
+Relevance:   core — The video examines SpaceX's Grok model roadmap, training progress, and compute strategy, with Tesla in-car Grok integration and Starlink demand implications.
+Topic:       both
+Categories:  SpaceX — AI & Compute, Electric Vehicles
+────────────────────────────────────────────────────────────
+
+The video walks through Elon Musk's posts from the past week about Grok's training progress, centered on a loss chart showing the next Grok model (1.8 trillion parameters) learning faster than its predecessor. The host argues Grok is closer to frontier labs than at any point this year but still not there, and that the roadmap carries both real slippage risk and real evidence of progress. He ties this to SpaceX's AI revenue mix and to Tesla's in-car Grok features.
+
+## SpaceX — AI & Compute
+1. **Training chart shows faster learning:** Musk posted a chart of NLL (a measure of how wrong the model is at predicting the next piece of code; lower is better). The 1.7 trillion parameter model (becoming Grok 4.8) is the white line; the 1.8 trillion model (becoming Grok 4.9) is the orange line. On Sunday's chart the orange line, about 14% through training, matched a score the white line needed about 70% of training to reach. By Thursday, at roughly halfway, it was under the finish line of the 1.7 model; analyst Cern Basher counts the crossing at about 43% of training. The new model has only 5.9% more parameters. The host notes the chart is one coding test from an unfinished run, and that Cern Basher cautions looping can require extra compute and the relative compute budgets of the two runs are unknown, so efficiency gains cannot yet be quantified.
+2. **Smaller models beating bigger ones:** Musk said the unreleased 1.7 trillion model is the best so far, beating the earlier 2.5 trillion model by a significant margin. The 2.5 trillion model was what Musk described in September as Grok 4.8, to finish training that week. That model never shipped, so Grok 4.8 is about three months late and is now a different, smaller model. Grok 4.7, in the app today, is 2.1 trillion parameters. Musk attributes the 1.8 model's gains to much improved data and looping.
+3. **Roadmap from Thursday night:** The 1.7 trillion model is in reinforcement learning and releases next week as Grok 4.8, which Musk calls a major improvement over 4.7 but not yet a leading model. The looped 1.8 trillion model finishes training next week, then goes to reinforcement learning, with release as Grok 4.9 in about three to four weeks (host: around mid-January); Musk says all signs suggest it will be strong. A looped 3.6 trillion model starts training on Christmas Eve, with double the context length of the 1.8 and hopefully almost double the unique tokens; Musk said he would be surprised if it is not frontier competitive. Musk credits the new C++ stack for driving the model production line well. Grok 5, the 6 to 10 trillion parameter model mentioned in September, was absent from the post and Musk hasn't said what happened to it.
+4. **What looping is:** Grok's own explanation, reposted by Musk, says the model reuses the same middle block of layers multiple times: same weights, more depth. This lets it think harder without getting bigger and could reduce reliance on long chain-of-thought reasoning. Musk said chain of thought still has some value, but much less. The host stresses this is not yet proven at Grok's scale.
+5. **Frontier positioning and SpaceX economics:** Investor Gavin Baker, reposted by Musk, said Grok is seeing dramatically improved loss curves in line with other labs' models, and that a five-player frontier would be a big change from most of 2026. The host says a top-group Grok would let SpaceX's AI business earn more from selling its own intelligence rather than renting out compute to other labs, and that smaller models matching bigger ones means existing data centers yield more intelligence.
+6. **Agent token demand:** Musk quote-tweeted an a16z post that agents burn close to 10 times more tokens than humans, saying agents will use a thousand times more tokens than humans within two to three years and drive communication bandwidth needs up more than a thousand times, which he said bodes well for Starlink as well as SpaceX data centers.
+7. **GrokBot and product traction:** Musk promoted GrokBot (a Grok with its own computer that signs into apps) all week, including building and launching apps with hosting, database and sign-in built in. Examples included an ALS patient with a Neuralink implant using it to build a bed-control app, and a user whose phone bill dropped from $84 to $45 a month after a call handled by the bot. A new code mode makes routines run twice as fast with 30% fewer tokens. Musk said better voice is coming soon. AMD reportedly used GrokBuild agents to cut a GPU diagnostic tool from about a month of work to a week, and Microsoft made Grok generally available across Copilot on December 5th. Musk also denied a Reuters report that SpaceX is building its own AI chip with Broadcom, saying not true without specifying which part.
+8. **Musk's broader AI claims:** Musk posted we are in the singularity after a chart showing roughly 30 of the 100 most-mentioned open math problems solved this year, almost all by AI, versus one to four a year for about 50 years (some claimed solutions are still being checked). He replied that the probability of ASI by the end of 2028 is about 100%, and said in response to a post that AI-assisted coding is advancing, the code reads me. He also quote-tweeted an ARK analysis in which SpaceX wins 80 of 81 AI-race simulations, cautioning that failure should be assumed the default outcome to avoid complacency.
+
+## Electric Vehicles
+1. **Grok and GrokBot in Tesla vehicles:** GrokBots are now available directly in Tesla cars, able to send text messages and check other bots' status. The host says a better Grok improves these products, though how much value Tesla keeps depends on its deals with SpaceX.
+
+Notable quotes and data:
+- "Grok 1.7 trillion is in reinforcement learning and releases next week as Grok 4.8. Major improvement over Grok 4.7 but not yet a leading model." (Musk)
+- Orange line at ~14% of training matched a score the white line needed ~70% to reach; crossed the 1.7 model's final score at ~43% of training (per Cern Basher).
+- 1.8T vs 1.7T parameters: 5.9% more.
+- Grok 4.7: 2.1T parameters; Grok 4.9 expected around mid-January; 3.6T looped model begins training Christmas Eve.
+- Musk: agents will use 1,000x more tokens than humans within two to three years.
+- Musk: failure is the default outcome in order to avoid complacency and entitlement.
+- Routines run twice as fast with 30% fewer tokens in GrokBot's new code mode.
+- Musk on Reuters Broadcom chip report: not true.
