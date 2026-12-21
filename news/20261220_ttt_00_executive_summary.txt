@@ -1,0 +1,60 @@
+Channel:     ttt
+Title:       Daily Tesla Brief (2026-12-20)
+Published:   2026-12-20 00:00 UTC
+Summarized:  2026-12-21 05:37:15 UTC
+Model:       claude-sonnet-5-5 [direct]
+Cost:        $0.04247 (9469 in / 2353 out tokens)
+Sources:     3
+Categories:  Executive Summary
+────────────────────────────────────────────────────────────
+## Brief
+
+- Grok 4.8 (1.7T parameters) releases next week
+- Grok 4.9 (1.8T) targeted around mid-January
+- Terafab to devote 70% of wafers to memory
+- Wang puts SpaceX 20 GW compute at 1–5% odds
+- Used Cybertruck prices up 22% in a month
+- FSD V14.3 Lite reaches AI3 cars in Australia
+
+## Autonomous Driving
+- AI3 Tesla owners in Australia are starting to receive FSD V14.3 Lite, extending FSD availability on older-hardware cars in that market, per Sawyer Merritt.
+
+## Robotaxi
+- A Miami joke post about Cybercab needing a "boat mode" for flooded streets points to Cybercab's presence in Miami, which launched there on 2026-12-10.
+
+## Humanoid Bots
+- Per Brian Wang, SemiAnalysis suggested each Optimus might need up to a terabyte of memory. AI5 and AI6 chips currently carry far less (96 GB and 144 GB), and Wang expects more memory in Optimus if supply allows.
+
+## Electric Vehicles
+- Average used Cybertruck price is up 22% over the last month. A 2024 Cybertruck fetched about $68,000 six months ago and now gets $87,000, about $5,000 more than a new one was going for this fall.
+- One new Model Y buyer, replacing a gas SUV for his work commute, cited FSD as the number one reason for the purchase. This is a single anecdote.
+- Tesla's UI team shipped a new rearview camera feature for Model 3 and Model Y. Only the blind spot camera glows red in split view, and the cameras resize as the left side view changes.
+- GrokBots are now available directly in Tesla cars, able to send text messages and check other bots' status. Per the host, how much value Tesla keeps depends on its deals with SpaceX.
+
+## SpaceX — AI & Compute
+- Musk posted a training chart showing the 1.8T-parameter model learning faster than the 1.7T model. At about 14% of training it matched a score the 1.7T model needed about 70% of training to reach. Per analyst Cern Basher, it crossed the 1.7T model's final score at about 43%. The chart is one coding test from an unfinished run, and the relative compute budgets of the two runs are unknown.
+- Musk says the 1.7T model, now in reinforcement learning, releases next week as Grok 4.8. He calls it a major improvement over Grok 4.7 but "not yet a leading model."
+- The looped 1.8T model finishes training next week and releases as Grok 4.9 in about three to four weeks (host: around mid-January). Musk says all signs suggest it will be strong.
+- A looped 3.6T model starts training on Christmas Eve with double the context length. Musk said he would be surprised if it is not frontier competitive. Grok 5, the 6–10T model mentioned in September, was absent from the roadmap.
+- Grok 4.8 is about three months late. Musk described a 2.5T model as Grok 4.8 in September, but that model never shipped, and Musk says the unreleased 1.7T model beats it by a significant margin.
+- Per Brian Wang, citing Nikkei and other Asian tech outlets, Terafab will devote about 70% of wafers to memory and 30% to logic. Wang describes the facility's scale as about a million wafers per month.
+- Wang's math: memory supply grows only about 30% a year, and SpaceX alone would need more than 60% of global HBM by 2028. He sees high bandwidth flash (about 512 GB per chip versus 36–64 GB for HBM, needing zero or one EUV layer) as the workaround. It is not yet produced at scale, and SpaceX would need two to three times more flash than suppliers plan to make.
+- ASML makes about 100 EUV machines a year, with growth capped near 30% annually. Wang believes SpaceX asked ASML for about 100 machines over time and was not given them.
+- The roughly $3B Terafab research fab at Giga Texas targets a first test chip around June next year. The host describes it as owned by Tesla with its IP. Wang says it could produce 20,000–30,000 wafers and that Musk will take process risks incumbents avoid before copying proven lines into a full-scale Terafab about 20 times bigger.
+- Wang says SpaceX has about 3 GW of compute this year against a 13–23 GW target for 2027. He is comfortable with about 13 GW total, thinks 3–5 GW more is plausible, and puts 20 GW at a 1–5% chance. He estimates about 10 GW of Nvidia Rubin allocation (about 2.2 million chips) and thinks memory is adequate for 2027, with Terafab mattering from 2028–2029.
+- Wang cites Altimeter Capital analysis that Anthropic earns about $200B per gigawatt, and says Blackwell leases at $50–70B per gigawatt. He sees a path to $1T revenue from 10 GW. The host calls the figures too bullish.
+- Musk said agents will use a thousand times more tokens than humans within two to three years, which he said bodes well for Starlink and SpaceX data centers. He also denied a Reuters report that SpaceX is building its own AI chip with Broadcom, saying "not true."
+- Per the host, Microsoft made Grok generally available across Copilot on December 5th, and AMD reportedly used GrokBuild agents to cut a GPU diagnostic tool from about a month of work to a week. A new GrokBot code mode runs routines twice as fast with 30% fewer tokens.
+
+## SpaceX — Starship
+- Sawyer Merritt shared Musk's reaction to the first-ever Starship catch ("Oh my fucking god"), which drew 7.3K likes. The catch was the first tower catch of a Starship upper stage, on Flight 15 (2026-11-13/14). SpaceX also released the next episode of its Starship docuseries "Don't Panic."
+
+## SpaceX — Starlink
+- Starlink Mini 2 is open for pre-order in Australia, New Zealand, the UK and Europe. It offers up to 4.5 hours of connectivity per charge with a quick-swap battery (or USB-C power) and weighs 3.53 lbs (1.6 kg) including battery and kickstand.
+
+Notable quotes and data:
+- "Grok 1.7 trillion is in reinforcement learning and releases next week as Grok 4.8. Major improvement over Grok 4.7 but not yet a leading model." (Musk)
+- 1.8T model has only 5.9% more parameters than the 1.7T model. Grok 4.7 is 2.1T.
+- 70% of Terafab wafers memory, 30% logic (Nikkei, per Wang).
+- SpaceX compute: about 3 GW now, 13–23 GW targeted for 2027.
+- Used Cybertruck average price up 22% in a month.
