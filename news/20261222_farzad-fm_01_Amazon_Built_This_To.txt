@@ -1,0 +1,370 @@
+Channel:     farzad-fm
+Title:       Amazon Built This to Escape Nvidia's Prices
+URL:         https://www.youtube.com/watch?v=NEHm-C7hqOw
+Published:   2026-12-22 12:00 UTC
+Fetched:     2026-12-22 13:08 UTC
+
+────────────────────────────────────────────────────────────
+
+For the last few years, the AI chip business has basically belonged to NVIDIA.
+In November 2026, NVIDIA reported over $100 billion in data center revenue in one quarter,
+with company-wide gross margins near 75%.
+If you ran AI, you paid NVIDIA's prices.
+But chip research firm Semic analysis put out an ex-post on November 26, 2026.
+The post said, Amazon's Tranium 3 Ultra server has demonstrated 2.28 times better perf per
+dollar than even NVIDIA's GB300 NVL72 on its agentic inference benchmark.
+So let's translate that.
+Tranium 3 is Amazon's own custom AI chip built for AWS.
+Perf per dollar means how much AI work you get for each dollar.
+On that test, Amazon got more than double.
+That's huge.
+And Semic analysis measured AI agents, where one session can run tens or hundreds of back
+and forth turns, compared with a handful in a simple chat.
+I think this is a massive clue.
+As models get good enough, my bet is whoever delivers intelligence cheapest wins.
+So how does a chip from the company that delivers your paper towels beat NVIDIA's GB300 on
+cost in this test?
+And does that change who wins AI?
+Because Amazon isn't just experimenting here.
+In December 2026, Amazon said it's installing an AI chip about every 14 seconds.
+Still, one benchmark leaves out a lot of real trade-offs.
+Now let's look inside Tranium 3 and see whether that cost advantage actually holds up.
+To see how Amazon pulled that off, let's start with what an AI chip actually does
+all day.
+Because a normal GPU carries a lot of extra hardware for other jobs.
+Real quick before we keep going.
+Since becoming a new dad, I track my health a lot more closely than I used to.
+I'm paying attention to all of it now.
+But the part I really dread is the admin.
+Finding a doctor, filling out the forms, all the back and forth just to get an appointment
+on the calendar.
+I hate taking time out of my day for that.
+That's why I'm glad today's video is sponsored by ZocDoc.
+ZocDoc is a free website and app where you find and book doctors yourself.
+You can search by specialty, by a symptom, or by your insurance.
+And providers on ZocDoc accept more than 10,000 insurance plans.
+You can compare doctor profiles, read verified reviews from real patients, and see open appointment
+times before you book.
+And the part I like most?
+The average way to see a doctor in the US is 31 days.
+But ZocDoc appointments typically happen within 24 to 72 hours, sometimes even the
+same day.
+You choose the doctor and the time that work for you.
+Ready to be seen this year?
+Head to ZocDoc.com slash Farzod to take back control of your healthcare journey.
+It's fast, easy, and free.
+The link is in the description and the pinned comment.
+Okay, so what is an AI chip actually doing all day?
+Mostly one job over and over, multiplying giant grids of numbers together and adding
+up the totals.
+Every single word an AI writes comes out of billions of those tiny multiplications.
+Now think about why NVIDIA GPUs ran AI first.
+A GPU started out drawing video game pixels, so it packs flexible cores for almost any job
+you throw at it.
+That's great for variety, except you're paying in chip space and power for scheduling hardware
+that straight matrix math barely touches.
+So when people talk about perf per dollar, it's really just one plain question.
+How much useful AI work do you get out of a machine for every dollar spent buying
+it and keeping it powered?
+And that bill jumps fast once you stop chatting and run an agent.
+Semi-analysis built its open source agent x-test in 2026 from nearly 400 real Claude
+code sessions.
+Let's say your coding agent runs a typical step there.
+It reads about 140,000 input tokens and writes around 440 output tokens.
+Later turns reuse over 90% of your earlier context.
+That's why raw speed on a spec sheet stops deciding your bill.
+When an agent loops through dozens of steps, cutting the cost per token changes the
+whole game.
+So how did Amazon ever learn to design its own chips?
+Because a decade ago, nobody expected an online store to build AI silicon.
+The real wake up call happened at Google in 2013.
+Google ran the math on voice search and ran into a huge problem if people talked to
+it for just three minutes a day.
+In that case, Google projected it would need to double its data centers just to keep up.
+Instead, a team led by Norm Joe P built a stripped down matrix chip called the Tensor
+Processing Unit or TPU in 15 months.
+By 2015, those first TPUs were running live in Google data centers and the results proved
+custom AI chips could work.
+Google's 2017 paper reported that its first TPU ran 15 times faster than an NVIDIA K80
+GPU die with nearly 30 times better performance per watt.
+Meanwhile, engineers Nafeya Bushara, Billy Beelich, and Ronan Bone quietly started a
+chip company in Israel in 2011 with its engineering in Yoknaim.
+They named it Annaporna Labs after the Himalayan peak because the climb was so steep.
+But they weren't chasing AI.
+While everyone else built smartphone chips, Bushara told Amazon Science in July 2022
+that they bet on neglected data centers.
+So Amazon executive Peter DeSantis led Amazon's buyout of Annaporna Labs in January 2015.
+AWS reports put that deal around $350 million.
+Instead of swinging for an AI chip on day one, Amazon practiced on the boring plumbing inside
+your cloud servers first.
+Annaporna built AWS Nitro cards to offload networking and security across every new EC2
+server over the last decade.
+In November 2018 in Las Vegas, AWS announced Graviton server CPUs and Inferentia for
+AI inference.
+In December 2020, Andy Jassy announced Amazon's first AI training chip, Tranium.
+That came three weeks after Apple unveiled its custom M1 Mac chip in November 2020 in
+Cupertino, California, built on more than a decade of Apple's iPhone, iPad, and Watch
+chips.
+Amazon was running the same playbook.
+Spend years getting good at chips, then build the big one yourself.
+Inside Annaporna Labs in Austin, Texas, engineers put bare Tranium 3 boards onto
+crowded hardware benches and power them up right after the chip gets soldered down.
+We're powering on the card for the first time after the chip got soldered onto the
+board. So we're going to see if it made it out cleanly or if it's all mangled
+underneath.
+I really like to celebrate the little moments because I think they're important.
+All those add up to the big successes.
+Because Amazon spent years shipping Nitro and Graviton chips first, it already knew
+how to build silicon at scale.
+You don't pull off Tranium 3 overnight.
+So once that Tranium 3 card powers on, what is actually inside the chip that cuts
+AI costs down?
+The main idea goes back to a computer science paper in Pittsburgh in December 1978.
+At Carnegie Mellon University in Pittsburgh, Pennsylvania, H.T.
+Kung and Charles Leicerson coined the term systolic array, borrowing the word
+systole from a beating heart.
+Think about what slows an AI chip down.
+The math itself is cheap, while pulling numbers out of main memory burns the real
+power. Think of an automobile assembly line, which is Kung's own comparison from
+his January 1982 engineering paper.
+Each number leaves memory once, pulses from one tiny calculator straight to its
+neighbor, like a heartbeat, and gets reused across the whole grid.
+Decades later in 2021, Kung summed up the core benefit.
+It's in power. The reason you want to do that is because you want to minimize
+IO for the same amount of computation you do.
+That 1978 heartbeat sits right inside Tranium 3, which AWS made generally
+available on December 2nd, 2025, as its first three nanometer AI chip.
+Each chip packs eight neuron cores built ground up for matrix tiles.
+Inside every core sits a systolic grid of over 16,000 tiny calculators pulsing
+together at over 2 billion beats a second.
+And right beside the compute dies, Amazon places four towers of high
+bandwidth memory, or HBM.
+Each stack is a pile of memory chips with every layer shaved 40% thinner and
+wired straight through with thousands of tiny vertical connections.
+That gives each Tranium 3 chip 144 gigabytes of memory and nearly
+five terabytes per second of bandwidth.
+Still, one chip can't hold a giant frontier model and long agent memories
+by itself. When a model gets split across racks over ordinary data center
+cables, chips waste way too much time waiting for data to cross the hall.
+So AWS links up to 144 Tranium 3 chips across two liquid cooled racks
+into one TRN3 ultra server.
+Using custom neuron switch silicon, all 144 chips share one memory
+pool of almost 21 terabytes.
+So chip number one can grab data sitting on chip 144, almost like it's
+its own, instead of shipping it across the building.
+If you're enjoying this video so far and want to support the channel,
+the quickest thing you can do is clicking subscribe.
+It's completely free and goes a very long way.
+Thanks so much.
+And semi-analysis noted in December 2025 that AWS also builds an air cooled
+64 chip version spread across two racks for data centers that aren't
+ready for liquid cooling.
+And that air cooled version is the one semi-analysis tested.
+In an Amazon profile of its Austin lab, lead architect Ron Diamant
+said they designed the full system first and worked backward to the chip.
+At re-invent in December 2026, he explained why one chip covers both jobs.
+As the model learns to take on longer horizon tasks, its answers grow
+longer and inference needs more and more chips.
+That's one of the reasons that we've built training to run both training
+and inference very efficiently.
+So you don't have to guess how big each pool should be.
+The same chip does both so you can shift capacity whenever the balance moves.
+So that's the hardware.
+A 1978 systolic heartbeat scaled to 144 chips acting like one computer.
+Yet each traineeum three chip has only 17% of the theoretical four bit
+compute of one Blackwell ultra GPU, the Nvidia chip inside GB 300.
+So how could Amazon system built from chips with way less raw math
+power beat GB 300 by 2.28 times per dollar?
+Because two forces control an AI agent's cost, what you pay for the
+hardware and what the chip actually waits on during a long task.
+Start with the price tag.
+Remember Nvidia's nearly 75% company wide gross margins from November 2026.
+When a cloud rents you Nvidia's liquid cooled NVL 72 racks, you pay
+Nvidia's markup plus the cloud's markup on top.
+In November, 2026, semi-analysis CEO, Dylan Patel,
+explained how those margins stack up.
+If you take a megawatt of compute outside of China, um,
+there's multiple layers of margin stacking.
+First of all, Nvidia's making, you know, um, you know,
+$7 million of profit per megawatt that gets deployed.
+In addition, the cloud provider is making another seven to $10 million of
+profit if it's selling at today's pricing.
+Because Amazon designs the chip, the server, the network, and the data center
+itself, it skips that outside GPU markup.
+Amazon's custom chip business covering Tranium, Graviton, and Nitro passed a
+$25 billion annual run rate in the second quarter of 2026.
+In October, 2026, CEO Andy Jassy said customers using Amazon's custom
+Silicon saved over $2 billion in the third quarter alone.
+But look closer at that 2.28 times result because it flips what you'd
+assume in two big ways.
+Running your AI agent takes two steps.
+First is pre-fill, where the chip reads your huge stack of context all at once,
+which needs raw math power.
+Second is decode, where it writes words one by one waiting on memory bandwidth.
+So in semi-analysis's November 27th, 2026 breakdown, Tranium 3 actually
+lagged NVIDIA's GB300 on time to first token in some cases.
+Yet Tranium 3 won on decode cost.
+It packs about 61% of GB300's memory bandwidth at roughly 30% of the
+modeled ownership cost.
+At one typical streaming speed, semi-analysis modeled a cloud's profit
+margin at roughly 74% on Tranium 3 versus 53% on GB300.
+Yet semi-analysis put a huge caveat right inside that same November 27th
+article. That air-cooled Tranium 3 system beat every other tested chip
+on performance per dollar, except NVIDIA's newest platform, Vera Rubin.
+Vera Rubin started shipping in August, 2026 and pulled in nearly
+$20 billion in its first quarter.
+AWS even launched Vera Rubin servers on EC2 on December 1st, 2026.
+And the rivalry gets even stranger.
+AWS and NVIDIA announced on December 2nd, 2025 that Amazon's
+upcoming Tranium 4 is being designed to work with NVIDIA's own
+NVLink Fusion technology.
+And in August, 2026, AWS said it plans to deploy 2 million more
+NVIDIA GPUs in 2027 and 2028.
+Yet Andy Jassy confirmed in October, 2026 that Amazon intends to
+sell Tranium outside AWS in late 2027.
+So Amazon wins on model decode costs by skipping NVIDIA's margin.
+Yet Vera Rubin fights right back and AWS still buys millions of GPUs.
+Why doesn't everyone just switch to custom silicon tomorrow?
+Because cheap silicon doesn't save you money if your team loses
+months fighting software.
+For nearly two decades, millions of developers have built around
+CUDA, NVIDIA's software ecosystem that makes new models run right out
+of the box.
+At GTC in March, 2026, NVIDIA CEO Jensen Huang made his case for
+flexible GPUs.
+NVIDIA's architecture is fungible for all of that, and we're
+incredible for all of that.
+That allows us to be the lowest cost, the highest confidence
+platform, because when you're building these systems, as I
+mentioned, a trillion dollars is an enormous amount of
+infrastructure.
+Huang made that point even sharper at Stanford University in
+March, 2024.
+He argued NVIDIA's flexibility and deployment speed are so strong
+that even free rival chips aren't cheap enough.
+Real tests back up part of that warning.
+And in October, 2026, Semic analysis said Tranium software was
+nowhere close to CUDA's maturity, flagging bugs and a 27-minute
+compile time on one model.
+And you have to weigh other real limits too.
+Semic analysis's Agent X methodology notes it's synthetic
+tests measure serving speed, not model accuracy.
+Until Amazon's planned late 2027 rollout outside AWS, you
+can only use Tranium through AWS and AWS AI factories, while
+NVIDIA runs on every major cloud.
+Even Anthropic hedged in April, 2026, signing a deal with
+Google and Broadcom for multiple gigawatts of TPU
+capacity starting in 2027.
+Still, Amazon is closing that software gap fast.
+AWS open sourced Torch Noron in October, 2026, with Metas
+PyTorch team.
+So your engineers can run standard PyTorch on Tranium
+without rewriting everything.
+Semic analysis even called Tranium's profiler by far the
+industry leader, better than NVIDIA's and AMD's.
+And at AYWS re-invent in Las Vegas on December 1st, 2026,
+Amazon went right after that decode speed gap.
+It unveiled Tranium 3 SAR, pairing Tranium 3 with a
+separate SRAM based chip that takes over decoding.
+On Amazon's new URGO coding model, output speed jumped
+from over 400 tokens a second to up to 2,200 tokens a
+second.
+Amazon also raised its Tranium 4 targets for the second
+half of 2027 to 10 times the compute and five times the
+memory bandwidth of Tranium 3.
+Amazon said AI agents on Tranium finished months of
+circuit design in about a week, and the circuit came
+out nearly 30% more energy efficient.
+So CUDA still leads on ease of use, yet AYWS is closing
+the gap fast.
+Now, if you want to see what cheap intelligence means
+for your job and the economy, that's what the book
+Abundance or Collapse explores.
+It's linked in the description.
+So zoom out from Amazon and NVIDIA, because this
+hardware fight is reshaping the whole AI race.
+In 2026, Amazon guided to about $220 billion in cash
+capital spending, while Alphabet, Microsoft, and
+Meta each projected more than $130 billion too.
+Yet building custom chips is brutal.
+Microsoft's next Maya chip was reported to slip
+from 2025 into 2026 before Maya 200 went into
+service in January 2026.
+Semi-analysis reported in July 2026 that Meta
+scrapped its Olympus chip after paying over $2.5
+billion for Revos.
+Meanwhile, Google introduced four TPU systems in
+2026, and an open AI unveiled its jalapeno chip
+with Broadcom in June 2026, months after committing
+to two gigawatts of Tranium.
+And Amazon's real proof is already running at scale.
+AWS activated Project Rainier in October 2025
+across multiple United States data centers,
+including St.
+Joseph County near New Carlisle, Indiana.
+By April 2026, Enthropic confirmed Claude ran on
+over 1 million Tranium II chips overall.
+When Enthropic went public on NASDAQ on November
+19th, 2026, its prospectus listed about $900
+billion in purchase commitments and leases,
+nearly all for compute and infrastructure.
+Still, Epoch AI estimated Nvidia's chips made up
+63% of the AI computing power sold or shipped
+in the second quarter of 2026.
+Google came next at 25% and Amazon sat at 5%.
+Now think about what all this chip competition
+does for you when you open an AI app.
+In September 2026, Epoch AI found that fixed level
+AI prices fell roughly 13 times every year since
+2023.
+On PhD level science questions, prices dropped
+over 700 times in under 18 months.
+Epoch AI compared that to a $50,000 new car
+falling to $69.
+So if cheaper chips drop AI prices that fast,
+won't companies buy fewer chips?
+English economist William Stanley Jevons
+answered that back in 1865.
+Looking at how more efficient steam engines
+had pushed coal use up, Jevons wrote in The
+Coal Question that economical fuel expands
+total consumption.
+Look at what happened in May 2026.
+Google CEO Sundar Pichai reported Google's
+monthly volume topped three quadrillion tokens,
+over 300 times higher than two years earlier.
+So let's answer the question we started with.
+How did the company that delivers your paper
+towels beat Nvidia's GB300 on cost?
+And does that change who wins AI?
+Amazon spent 10 years building custom
+chips from the rack backward.
+It put an idea from 1978 at the heart of its
+chip, built the whole system together with it,
+and skipped paying into Nvidia's nearly 75%
+company wide margins.
+On the decode side of this test, that was
+enough to win on cost.
+Does that mean Nvidia's run is over?
+No.
+Nvidia's Vera Rubin is already shipping,
+CUDA is still way more mature, and AWS still
+plans to deploy 2 million more Nvidia GPUs.
+Still, I think the race just shifted.
+My bet is that as models get good enough,
+owning the full stack from chips to servers
+to power decides who sells intelligence cheapest.
+And Amazon just proved it belongs there.
+YouTube has this new crazy algorithm where it
+knows exactly what video you would like to
+watch next based on AI and all of your viewing
+behavior.
+And the algorithm says that this video is the
+perfect video for you.
+It's different for everybody watching right now.
+Check this video out and I bet you might love it.
+Thank you so much for watching.
+I hope this video was informative and helpful
+and we'll see you on the next one.
+Take it easy everybody.
+Bye-bye.
