@@ -1,0 +1,246 @@
+Channel:     investingagainstthegrain
+Title:       The AI Civil War: Anthropic vs Nvidia and the "Declaude" Backlash
+URL:         https://www.youtube.com/watch?v=Lq5nF-xa6yQ
+Published:   2026-12-28 17:00 UTC
+Fetched:     2026-12-28 18:07 UTC
+
+────────────────────────────────────────────────────────────
+
+Let's talk about the civil war that might be happening right now.
+And I don't mean Republicans versus Democrats, although that's a whole other mess.
+Let's talk about the civil war in AI, potentially between NVIDIA and anthropic,
+or really the rest of AI and anthropic.
+It's funny because anthropic continues to try to take the crown from open AI
+for being like the villain in AI, which is funny.
+But take a look at this.
+NVIDIA posted the following, trying to restrict research confuses us.
+And this is a clip from when Lex Friedman interviewed Jensen a few months ago,
+before all the drama with Jensen happened.
+And NVIDIA posted this just the other day, like yesterday.
+Okay, now what's this about?
+Well, let's take a look.
+So this is Sam.
+He's part of the safety team over at anthropic.
+So this is going to be a bit wild.
+And I'll tell you what I think about it, how I see it.
+But it's going to be really interesting.
+Have your own takeaway, okay?
+My takeaway may not be right.
+So you have to have your own takeaway.
+But this will be probably the biggest thing happening to AI over the next week.
+So you're going to want to know about this,
+because this is going to start to create some division.
+And like I said, a potential civil war.
+So let's get into it.
+Sam says, we're expanding our safeguards on the use of cloud for AI research.
+Starting with our next Opus model, we'll block research on LLM pre-training.
+These blocks will be visible,
+and block work will fall back to an earlier cloud model automatically in our apps.
+API developers can opt in to the fallback.
+Since Fable 5.2, we've also made training changes
+that slow how quickly our publicly released models improve at LLM research.
+Both measures are designed to keep these models from advancing substantially
+beyond the capabilities of Opus 5.5 in this area.
+I don't take this decision lightly, and I know it won't be popular.
+Well, he's right about that.
+Some legitimate research will be blocked, and sometimes unrelated work too.
+We're working hard to make these blocks more accurate over time
+and reduce false positive.
+But the pace of AI development is accelerating,
+and I think that requires us to act.
+Alright, here comes the fear.
+In particular, models are getting increasingly capable of discovering compute multipliers.
+Algorithms that allow developers to build even more powerful models
+with the same amount of compute.
+If compute compilers, or multipliers, excuse me,
+became trivial to discover, the risk of powerful AI would spread fast.
+I don't want Claude to help build dangerous models without safeguards
+that others could use to build bioweapons or launch cyberattacks.
+I don't want, lots of eyes here.
+I don't want Claude to feed an intelligence explosion
+that humans can't control or help authoritarian governments
+close the gap with democracies.
+To be clear, we aren't blocking all AI research.
+Just some.
+Just the ones that compete against us.
+Sorry, I'm throwing my bias in here.
+Everyday coding isn't targeted, neither is non-LLM machine learning
+in areas like finance, recommendation systems, or fraud prevention.
+Our own research models don't have these limits.
+Our own research models don't have these limits.
+The same risks apply to us,
+but when our models help us find a compute multiplier,
+we do our best to guard it, test what we build with it,
+and slow down when we need to.
+When a release model helps someone else find one,
+we can't do any of that.
+In parallel, we're almost done.
+In parallel, we're taking steps to manage our own risk,
+delaying our next major pre-training run by at least six weeks,
+testing a two-week waiting period
+before we use our next frontier model
+on capabilities work,
+and embedding external evaluators
+to help assess our safety and scrutiny, security.
+We would prefer that steps like these are backed by laws
+and apply to every frontier developer,
+including us.
+I want Claude to keep getting more useful
+and I also want AI development to move
+at a pace that AI safety can keep up with.
+This is our attempt to do both.
+I think the risk of accelerating AI development
+will be much lower if each developer
+tackles these concerns head-on.
+I've set out more of my thinking here
+and he has a whole blog about it.
+Okay, so here's the type...
+So here's the problem with this, okay?
+So this is all masked in A
+and it might be completely benevolent, right?
+It may not be nefarious,
+but you have to look at things with a kind of squinty eye
+because they're not banning the rule
+that they're going to ban everybody else from for themselves.
+So they're going to be allowed to research LM
+to LM training, but no one else will.
+And at first, you might say,
+hey, well, this is cool.
+Like it's their technology.
+They can do what they want with it.
+They don't have to share that with everyone else.
+Well, we'll talk about that in a second
+because I have an analogy to share with you.
+And that was my initial thought too.
+It's like, well, they're a private company.
+It's their technology.
+They're allowed to use it how they want to use it.
+They're allowed to safeguard how they want to use it.
+But here are the type of things that they'll prevent.
+One, you won't be able to do things like saying,
+how should I design a tokenizer for a new model?
+You won't be able to ask questions like,
+what's a good optimizer and learning rate schedule
+for pre-training on this data set?
+You can't say, how do I scale this architecture
+so it trains more efficiently?
+A question like, can you help me debug
+or improve my pre-training code in data pipeline?
+None of that would be cogent for the cloud models.
+If you ask a question like that,
+it would degrade you to a worse model.
+Those same questions, if you're anthropic,
+you won't be beholden to the same rules.
+You won't be restricted at all.
+Now, OpenAI is using the whole nefarious actors
+out there trying to prevent them.
+That's why we're doing this.
+Here's the problem.
+If it was so bad to do, why are you doing it?
+You're saying that you're the police of the world
+that you can be trusted with that type of responsibility
+but no one else.
+And that's a little weird and it's a little hard
+because if I give you this example,
+imagine you open up an account with say,
+Goldman Sachs or JP Morgan, right?
+And you're a retail investor
+and you just open up a normal retail brokerage account.
+I'm giving you this example.
+And let's say that you can buy and sell stocks, right?
+You can trade options.
+You can do whatever you want.
+Same as everyone else, okay?
+But JP Morgan, Goldman Sachs,
+they quietly change the system or they tell you,
+hey, we don't really trust you with your trading
+or what you're doing.
+So what we're going to do is your retail orders,
+we're going to deliberately slow them down.
+We're going to execute them slower.
+We're not going to give you the same fills that we get.
+And we're going to make sure that whatever you do,
+whatever you trade, whatever you do,
+we're going to kind of slow things down
+so that whenever you're trading,
+like maybe we keep you safer.
+We make sure that you're not taking on too much risk, right?
+We're going to kind of just pigeonhole you.
+So you get worse fills, you get worse liquidity.
+You don't get first in line.
+And by the way, we're just going to give you extra bubble wrapping
+that you may not want.
+But for us, we're not going to have any of those bubble wrappings.
+We're going to be first in line.
+We're going to have faster fills, better liquidity, everything.
+And that's for our trading team.
+And that's for our investment team internally.
+But everyone else, you get the worst crap.
+That wouldn't really be fair, would it?
+That'd be a bit off.
+Now, I don't know if that's the best analogy,
+but that's what it makes me think.
+So my opinion on this is,
+I would love to think that they're doing something
+for benevolent reasons that they truly aren't doing anything
+to have regulatory capture or to try to slow down
+their competitors.
+Because that's at the end of the day what this is really doing.
+You're slowing down anybody who might use CLAW
+to help train their own models.
+Now, I guess I understand that everyone should be able
+to stay on their own feet.
+But it's much like anybody can go and buy a Tesla
+and strip it down, try to figure out how it works.
+Right?
+It's kind of like that.
+So this is where it's a bit odd.
+Anyways, this is creating the division.
+And that's why NVIDIA put that post.
+And let's see if we can get the post back up here again.
+But this is why NVIDIA post is saying,
+trying to restrict research confuses us.
+And this goes back to what Jensen said in that interview.
+Now, this has resulted, funny enough,
+in a huge kind of, I don't know,
+what's where I'm looking for.
+This has resulted in a clapback, I guess, by the industry.
+And now, there are calls for a declawed,
+they're spreading across the AI community.
+So look at this Polymarket.
+Breaking.
+Calls to declawed spread across the AI community
+after anthropic restricts plausibility
+to help develop new AI models.
+All right, so it's funny because now
+David Sachs is talking about it.
+You got Elon Musk kind of criticizing and talking about it.
+But Elon's talking about a little more sanitized.
+Why?
+Because Anthropic is a big customer there.
+So of course they were.
+So it's interesting to see where we're at here.
+There's a good chance that this further divides people
+or companies like NVIDIA, Anthropic.
+It further divides potentially SpaceX to Anthropic.
+But here's the problem.
+SpaceX needs Anthropic.
+Anthropic needs SpaceX.
+Anthropic needs NVIDIA.
+And NVIDIA needs Anthropic.
+So all these are tied.
+And the last thing that NVIDIA wants
+is Anthropic to go and standardize on AMD
+or with Google and TPUs.
+Last thing SpaceX wants is Anthropic
+to go and start building their own data centers
+and completely leave.
+At the end of the day,
+this is more of a philosophical discussion.
+And they just want to make sure
+that open source is not blocked.
+And this will essentially slow down open source.
+But from an anthropic perspective,
+you got to love this pushback.
+Because this is just validating
+that you are the best out there.

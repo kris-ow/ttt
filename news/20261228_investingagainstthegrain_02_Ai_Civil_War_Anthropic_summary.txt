@@ -1,0 +1,26 @@
+Channel:     investingagainstthegrain
+Title:       The AI Civil War: Anthropic vs Nvidia and the "Declaude" Backlash
+URL:         https://www.youtube.com/watch?v=Lq5nF-xa6yQ
+Published:   2026-12-28 17:00 UTC
+Summarized:  2026-12-28 18:07:27 UTC
+Model:       claude-sonnet-5-5 [cli]
+Cost:        $0.00000 (18330 in / 1746 out tokens, subscription)
+Relevance:   tangential — The video is mainly about Anthropic's restrictions on LLM pre-training research and the resulting NVIDIA/industry backlash, with only a thin hook through Elon Musk's comments and SpaceX's reliance on Anthropic as a compute customer.
+Topic:       none
+Categories:  SpaceX — AI & Compute
+────────────────────────────────────────────────────────────
+
+The video covers Anthropic's announcement that it will block its public Claude models from assisting with LLM pre-training research, and the backlash from NVIDIA and others in the AI community. The host argues the policy looks like competitive protection, since Anthropic's own research models are exempt, and that the dispute may strain relationships among interdependent players, including SpaceX.
+
+## SpaceX — AI & Compute
+1. **Anthropic's pre-training research block:** A member of Anthropic's safety team says that starting with the next Opus model, Claude will block research on LLM pre-training. Blocked work falls back automatically to an earlier model in Anthropic's apps, and API developers can opt in to the fallback. Anthropic also says training changes since an earlier release have slowed how quickly its public models improve at LLM research. The stated aim is to keep them from advancing substantially beyond Opus 5.5 in this area. The stated rationale is that models are getting better at discovering compute multipliers, which could spread powerful AI risk quickly. Everyday coding and non-LLM machine learning (finance, recommendation systems, fraud prevention) are not targeted. Anthropic acknowledges that some legitimate research will be blocked.
+2. **Anthropic's own safeguards:** Anthropic says it is delaying its next major pre-training run by at least six weeks, testing a two-week waiting period before using its next frontier model on capabilities work, and embedding external evaluators. It says it would prefer these steps be backed by law and apply to all frontier developers.
+3. **The host's critique:** The host notes that Anthropic's internal research models are not subject to the same limits, and he suspects the policy could amount to regulatory capture or slowing competitors, while allowing that the motives may be benevolent. He compares it to a brokerage secretly slowing retail orders while its own traders get priority fills. He also concedes the counterargument that it is Anthropic's technology and it can set its own rules.
+4. **Industry backlash and SpaceX angle:** NVIDIA posted a clip of Jensen Huang from an earlier Lex Fridman interview with the caption that trying to restrict research confuses it. The host says calls to "Declaude" are spreading across the AI community, and that David Sacks and Elon Musk have commented, with Musk's criticism more muted because, per the host, Anthropic is a big customer there. The host argues the dispute could further divide Anthropic from NVIDIA and SpaceX, but that the parties are mutually dependent. NVIDIA does not want Anthropic to move to AMD or Google TPUs, and SpaceX does not want Anthropic to build its own data centers. He frames the core issue as a philosophical one over keeping open source from being blocked.
+
+Notable quotes and data:
+- Anthropic's stated goal: keep public models from advancing substantially beyond Opus 5.5 in LLM research capability.
+- Anthropic is delaying its next major pre-training run by at least six weeks and testing a two-week waiting period before using its next frontier model on capabilities work.
+- NVIDIA's post: "trying to restrict research confuses us."
+- Host: "we aren't blocking all AI research. Just some. Just the ones that compete against us."
+- Host's view: "SpaceX needs Anthropic. Anthropic needs SpaceX."
