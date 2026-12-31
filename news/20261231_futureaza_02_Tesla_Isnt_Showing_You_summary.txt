@@ -1,0 +1,33 @@
+Channel:     futureaza
+Title:       Tesla Isn't Showing You Reality. It's Rebuilding It!
+URL:         https://www.youtube.com/watch?v=a2Be-ooPOL4
+Published:   2026-12-31 19:00 UTC
+Summarized:  2026-12-31 20:08:40 UTC
+Model:       claude-sonnet-5-5 [cli]
+Cost:        $0.00000 (21232 in / 2039 out tokens, subscription)
+Relevance:   core — The video examines Tesla FSD v15's Reality View, how its perception and visualization stack works, and new parking features, all directly relevant to the autonomous-driving thesis.
+Topic:       tesla
+Categories:  Autonomous Driving, Robotaxi
+────────────────────────────────────────────────────────────
+
+The host and guest John (Dr. Know it all) discuss the Reality View introduced in Tesla FSD v15, which rebuilds the driving scene from scratch rather than overlaying camera imagery. John argues this is technically impressive but less useful than showing what the car is attending to or planning, and the pair also cover new parking controls in v15.2.
+
+## Autonomous Driving
+1. **Reality View is a generative reconstruction:** John says the display does not map camera imagery onto recognized objects. His speculation, built on information from Elon Musk and Tesla's AI leadership, is that FSD v15 has about 10 billion parameters, with roughly 3 billion forming the perception stack. That stack compresses the camera inputs into a latent space (a compressed representation of the world). Tesla found about a sixth of its compute was left over after driving, so it added a small diffusion model of about 1 billion parameters that reconstructs the scene from that latent space.
+2. **Errors are expected and non-critical:** Because the reconstruction model is small and must run very fast, it makes mistakes. Examples: a Sinclair gas station sign rendered briefly as a 7-Eleven, and bare trees drawn with leaves when green foliage sits behind them. The host notes that earlier visualizations drew trains as strings of semis, and argues the car only needs to know not to hit the object. John calls these compression errors that are close enough and not safety-critical.
+3. **Training-engine origin:** John says Reality View derives from Tesla's training network, which runs on a large data-center cluster and builds a pixel-accurate reconstruction of what each camera would see. Tesla can take a problem scenario from a customer car, such as a car-wash loop, and generate a million variations (time of day, weather, vehicles ahead, whether the wash is open) to train the next FSD version. He calls shrinking this to run on in-car hardware impressive engineering.
+4. **Usefulness critique:** John prefers the v14 visualization because it showed what the car was paying attention to. He wants to see what the car is thinking and what it will do next, and suggests boxes around relevant objects, or grayscale/blur for everything else. He views the current display as cool but not particularly useful over the long run. The turn-direction chevrons are a small step toward showing intent.
+5. **Visual progression:** The snow overlay appeared on roads in v15.1.6 and extended to cars and houses in v15.2, which John sees as evidence Tesla is iterating on the feature. Stop signs also render as candy cane poles in the holiday theme.
+6. **v15.2 parking control:** The car shows a blue ghost car marking its intended parking spot, and the driver can tap the screen to move the target. John says the car reversed into a space behind him almost immediately after a tap at Costco. The garage/carport case still doesn't shift the target far enough, in his experience.
+7. **Looping behavior:** In a busy Costco lot the car got stuck in a loop of pulling out and back in as people walked by. On v15.1.6, the host's car also looped at a car wash, rolling forward and back a couple of feet for about a minute.
+
+## Robotaxi
+1. **Prediction-market note:** The host cites a Kalshi market on which state gets Tesla robotaxi before 2028, with Georgia at 51%, and notes Tesla test vehicles have been seen in Atlanta. He also mentions a market on Elon Musk being out as CEO before 2027. This is a sponsor segment.
+
+Notable quotes and data:
+- FSD v15 is about 10 billion parameters per John's estimate, with about 3 billion for perception, roughly a third of the stack.
+- The reconstruction model is about 1 billion parameters, using about a sixth of leftover compute.
+- John: "What is the car, not what is the car perceiving, but what is it thinking about? That's what I want to know."
+- The v15.1.6 snow overlay covered roads only; v15.2 added cars and houses.
+- Kalshi market: Georgia at 51% for Tesla robotaxi availability before 2028.
+- John and the host plan to attend CES together.

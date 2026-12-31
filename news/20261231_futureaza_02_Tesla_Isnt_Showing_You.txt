@@ -1,0 +1,375 @@
+Channel:     futureaza
+Title:       Tesla Isn't Showing You Reality. It's Rebuilding It!
+URL:         https://www.youtube.com/watch?v=a2Be-ooPOL4
+Published:   2026-12-31 19:00 UTC
+Fetched:     2026-12-31 20:08 UTC
+
+────────────────────────────────────────────────────────────
+
+Tesla version 15 introduced reality view, which is a pretty interesting bit of code.
+At first, I assumed it would just take what it sees on the cameras and map them over objects
+it sees that it interprets and just map them over objects it interprets.
+But no, it is rebuilding the entire scene from scratch.
+And there's some pretty weird mistakes in there, not critical ones, but fascinating
+ones.
+We're going to have a chat about that.
+Who do I know that knows a thing or two about computers and machine learning?
+Why that'd be Dr. Know it all.
+Of course, Dr. Know it all has a heck of a channel.
+We will get to that in a minute.
+But first, I should just mention I'm Brian.
+Welcome.
+The future has.
+So, John, we were having a chat about this and I was sharing a really fun goof that
+I saw.
+And you said, I know a thing or two about that.
+And I thought this guy, this guy knows this guy, how would he know it's only like he knows
+at all?
+He knows several, several things, none of them relevant to this discussion.
+But we'll find out what he does know.
+You can also find him on YouTube.
+Look at that over a hundred thousand subscribers.
+Very exciting stuff.
+I did have someone say big deal.
+My wife made a channel about doing, you know, food reviews and she's got a hundred thousand.
+Cool.
+That's great.
+We don't do that.
+So, congratulations.
+Taking the easier way.
+Yeah, exactly.
+Yes.
+Taking the easier way and done food reviews.
+Yes.
+And believe me, it sounds easy, but I've tried showing more cleavage and it loses me subscribers.
+John, I'm doing something wrong.
+Like this more.
+A critical piece of the puzzle.
+Yeah.
+But you guys can always check out my only fan.
+It's just the one guy.
+It's just the one.
+Very generous.
+Yeah.
+But so mean.
+So mean.
+But, you know, it's worth it.
+Oh, John, the story I told you was, and I'm going to try and show clips of this now, which
+I haven't shot yet.
+I'll go out and shoot them later today.
+There's a Sinclair gas station in my town where when you inch past it, the green sign with
+a white border and red lettering briefly, the car says, um, seven 11.
+Yeah, that's a seven.
+And it looks, it's, it's definitely unmistakably a seven 11 sign.
+That's a mistake.
+I would make someone saying, oh, you saw them.
+At the gas state, which one would be like, uh, seven 11.
+Nope.
+This is Sinclair.
+Yeah.
+Yeah.
+That one, that one.
+What's going on?
+What are we talking about here?
+Yeah.
+So, well, so first of all, for, because Sinclair's are actually not that common most places east
+of the Rockies.
+So Sinclair has a dinosaur and it is, um, I think more people are probably familiar with
+the seven 11 sign, but they share a lot of the same colors.
+And of course there's a dinosaur that's green and this anyway.
+So you could see how you could morph those two things into each other.
+So the basic thing that's going on is that I think a lot of people with this reality view
+think that what's happening is that you're taking like a picture of, I don't know.
+Oh, here I've got dune good prop.
+So I've got, I've got this, right?
+And so I'm going to have my camera, which is going to reproduce this book cover.
+And it's going to then show it to you on the view.
+That is exactly the way our cameras are working right now.
+And as we're communicating, cause you're not morphing into a dinosaur, at least I hope
+not.
+Otherwise I've been taking some interesting, um, things instead of cold medicine.
+Yeah, exactly.
+Maybe I've been taking too much Cody and cough medicine in that case.
+So anyway, uh, what's happening is that, and, and I, this is my speculation of course,
+but it's built on a lot of information from Elon Musk and the shock, Ellis, want me and
+other people, but there's approximately version 15 of Tesla's full self-driving is about
+10 billion parameters, which is the little tuning knobs that you use to, uh, you know,
+take the photons in it and come up with the decision of turning right or breaking or something
+like that.
+And after about 3 billion parameters, that's the first part of it is that's the perception
+part.
+So that's taking all of the cameras, all eight or nine of the cameras and combining that
+information into understanding the, what's going on in the world around you in a three
+dimensional sense of like, there's a car there and it's about, you know, 20 meters away.
+And there's a light post over there and there's a curb there and there's a person walking
+over here.
+Those kinds of things are done in approximately 3 billion.
+So about a third of the stack.
+And then the rest of it is figuring out what to do and telling the car what to do.
+And what they do is they kind of siphon off that information at the 3 billion parameter
+mark after the perception stack has worked.
+And what that is, is what's called a latent space, which is a compressed representation
+of reality.
+So you're taking all of this information and just imagine if you're driving, right?
+You're not looking at every single leaf or pine needle on every single tree because
+you would be overwhelmed.
+You're taking in information and compressing that down into like, this is the stuff that's
+interesting to me.
+This is what's not interesting to me.
+And this is what I need to care about to drive properly.
+Car is doing more or less the same thing.
+So it's compressing this down.
+And then what Tesla discovered was they're like, oh, we've got approximately a sixth
+of our compute left over after we do all the actual driving.
+So with that, what we can do is make a little teeny model, which is about a billion parameters
+that reconstructs reality from that latent space representation.
+Now does it do it perfectly?
+Obviously not.
+If anybody who's driven it knows, because you see, especially with signs and things
+and dinosaurs turning into seven 11s, that it's reconstructing it.
+But it's only able to do so much because it has to operate very, very rapidly.
+And it has to do it with a very, very small model of a billion parameters is a, is a pretty
+small diffusion model these days.
+So that's the reason why you see weird stuff like that.
+I've had a very interesting experience recently because the trees, it's, it's, you know, it's
+almost January and the trees are bare.
+They don't have any leaves on them.
+And yet as I drive by some of the trees, there's also trees that are like live Oaks
+and things that have permanent leaves on them.
+So they don't, they don't drop their leaves.
+And oftentimes I'm seeing in the reality view that the tree in front of the one with, so
+there's a tree with some green and then there's a tree in front of it with no leaves on it.
+And the reality view will actually put leaves on the tree.
+It will have some green on it as if it's, I see green, I see green because there's green
+behind it.
+It's close enough.
+And the reality is this is close enough.
+These are not safety critical items.
+I know on the previous visualization, uh, trains were rendered as semis, long semis,
+groups of semis, and people made fun of it.
+And I said, look, whether it's a semi or a train, don't hit it.
+Don't interact with that object.
+Exactly.
+It doesn't all, it knows enough.
+Well, now it knows that it's a train.
+It knows what it is.
+Uh, and I, I call it the same thing.
+In my memory, in my own personal memory, when I get something wrong by a street or an entire
+month or something, I just call it a compression error.
+You know, I'm not going to, I'm not going to log all of that data.
+It's too much.
+I just compressed it.
+There are people, uh, that I see once a year and I don't remember what they look
+like.
+And my compression algorithm makes them look like a celebrity say, Oh, you look kind
+of like this celebrity.
+And then I see him.
+I'm like, yeah, you really don't, but it's close enough.
+I reckon it works for, for, for my, I don't crash into them.
+How about that?
+So my system works just as well.
+So now, uh, when we're talking about this, uh, this interpretation of space, uh, you
+were saying that you don't necessarily find it helpful.
+Is that, is that, is that accurate?
+Yes.
+It's, it's really cool.
+I candy.
+And of course, the first time you see it, I'm sure your family, you just
+had that experience with your family.
+You're just like, whoa, this is crazy that it's reconstructing reality here.
+And it is, it's very cool.
+But what I actually think that version 14, even with the, with the trucks going
+by instead of the trains was more valuable because what it was showing us was what the
+car was paying attention to.
+Now what we're seeing is a reconstruction of everything.
+What I really care about is what is the, not what the car is seeing, but what is
+the car thinking about?
+So what is the stuff that you're like, Hey, I don't want to hit that.
+Or Hey, I'm thinking about that right now.
+So what I have suggested is perhaps boxes around things that it cares about or using
+a gray scale where everything else is kind of gray scale or even blurred out.
+And it brings things into color and into the foreground that it's looking at, um,
+because the way you would really, exactly.
+Yeah.
+I mean, it's, it's the kind of thing where.
+What matters more than reconstructing the reality, which, and by the way, I'm going
+to get back to how it's doing that because it's actually really cool.
+What, what they siphoned this off of, but what is more important than that.
+And there's a little inkling of it right now with the chevrons that show you like
+which direction you might be turning or something, um, is, is like, what is the
+car, not what is the car perceiving, but what is it thinking about?
+That's what I want to know.
+What is it going to do next?
+That's what I care about much more than what is it seeing in the world?
+And we just saw Tesla do that with the parking feature with 15.2, where you can
+actually, you know, it'll show you like a little blue ghost car where it's going
+to park itself. Um, and you can actually move that around if you want to.
+So I didn't know you find the right way you can.
+Oh yeah. Yeah. Yeah.
+So if you see one, uh, I do in my, in my car port, what do I do?
+Slide it forward?
+Um, I, so the garage car port thing is still not perfect in my experience because
+it won't move it over quite far enough, but especially, but you can do that.
+You can actually, I just touched the screen and it creates like a little
+like target there and then you can sort of move it around.
+Um, but especially if you go to the parking lot, like if you go to the grocery
+store or something and it's trying to park at one spot and you're like, no, no,
+no park over here and you just like, you know, touch your finger to that spot.
+And it immediately shifts over and starts to park there.
+So, and it's very cool because I did one, um, at one point when I was
+testing it, I was at Costco and it was driving past one to go to another
+spot and I actually, uh, tapped on the one that was just behind us and it
+immediately turned around and reversed in.
+So it, it was did like this and it just backed it.
+And I was like, Oh, that's very cool.
+So it didn't take it half a second to like re it didn't, you know, go around
+and try to, you know, do it on the flip side and try again.
+So, uh, it then got caught in an infinite politeness loop, which was very funny.
+It was at Costco and it kept trying to back out of the spot and people would
+get in the way and it would pull back in and then they would get out of the
+way and it pull out and more people would come, it was like doing this
+over and over again.
+I was like, well, that's not very workable.
+I did have 15 one six at the time and I went to the car wash and, uh, it pulled
+up, it stopped, it backed up two feet.
+It stopped and pulled forward to, and I was in this like one and a half, two
+foot and I recorded it for a good minute.
+It's probably showing now, but I was like, what is going on here?
+And eventually I, cause I got there before the car wash opened and then
+I was there in the loop long enough that the car wash opened.
+I was like, well, I'm just going to watch my car now.
+Yeah, exactly.
+So I was like, Oh, well, but yeah, it's interesting how you can still
+see it getting trapped in these loops.
+So I wanted to backtrack because the reality of you, the, the genesis
+of that is actually Tesla's training network.
+They, um, they created, and this is running on a big, big honkin
+set of computers, not even one, you know, it's a whole, it's a
+whole part of a data center.
+Um, yeah, it's, it's, so it's not just a teeny, weeny little thing in a car.
+And what they've created is a pixel accurate representation of reality.
+So they're reconstructing reality much more accurately than what
+we're seeing on the, on the view.
+Um, and that according to them is pixel accurate of what every
+camera would be seeing.
+And that, what that allows them to do is let's say there's a weird
+situation where you're stuck in this infinite loop, the car wash, they
+can pull that data from you.
+They can put it into this engine and then they can spin out a million
+varieties, like a different time of day, the different weather, a
+different car in front of you is a car wash open or close, right?
+They can manipulate any of those details and create these pixel accurate
+representations and train the next version of full self driving on that
+particular thing to make it not do that next time, hopefully.
+So that, that's where this all comes from.
+And it's very impressive engineering chops that they were able to
+shrink it down into a little thing that runs on almost like a phone.
+I mean, it's almost that little of an amount of horsepower that it's
+running on and it's able to reconstruct that reality of you, which is,
+which is very cool, but my contention is super cool.
+Not particularly useful over the long run.
+Well, let me ask you this.
+What if I put snow on top of everything?
+Now that is cool because they do that.
+The jingle all the way thing is that was awesome.
+And, and I was like, damn, that just shows how good this is.
+Cause it, and what's really cool is that the first version, which was
+like 15 dot one dot six, I think didn't put, it puts no on the roads,
+but not on the cars or the houses.
+And the next version, 15 dot two actually puts it on the top of
+the cars and then the houses.
+So you can see them actually developing it and making it better.
+So that just shows that they can manipulate the really sad part is I
+keep looking out the window going like, man, reality is so boring compared
+to this beautiful world that it's reconstructing here.
+Well, and the stop signs are now candy cane poles.
+There you go.
+So yeah, you can walk past you are elves.
+I know, which is great.
+So no, I spent all the time in my house.
+Oh, there you go.
+That's right there.
+They're actually for real elves.
+There you go.
+Oh yeah.
+Again, I think maybe I'm not the only one taking the
+codeine cough medicine in that case.
+So there you go.
+Right.
+Right.
+Uh, one year we decided we were at a liquidator and they had a
+bunch of strawberry shortcake markers on clearance for $5 per box and each box.
+So we bought three boxes and we entered into a, uh, Christmas parade and we
+got Amazon elf costumes, uh, you know, it's just like a fun onesie kind of thing.
+And we went walk through the parade handing out strawberry shortcake markers.
+Uh, that is super relevant to this story.
+I've decided, uh, so maybe I have in the sense that you can
+reconstruct, you can reconstruct reality in, inside these cars, uh, which is very
+cool, but the usefulness of it aspect, I don't know.
+Um, so my question for the audiences, have you seen it?
+Have you seen the, the reality view, the reconstructions, all that, uh,
+this is about the end of the year.
+This might even be into the beginning of the new year.
+Um, there's going to be a lot of predictions going around this year.
+So what I would say is if you guys haven't seen it, uh, this is a Cal sheet.
+Cal sheet is a channel sponsor.
+They're the reason I'm able to do so many of these mental, truly insane
+trips all over the world.
+Uh, well, well, you know, it was fun up until a few days before the end of the
+year, they still had a lot of, uh, like this one, Elon out as CEO before 27.
+Uh, and we're recording this on the 30th.
+So guys, you got 36 hours to make a very bold 93 and a half X, uh, prediction.
+But yeah, which state will Tesla robot tax be available
+before 28 Georgia, Louisiana.
+That's I like Georgia being at 51%.
+Thank you.
+Thank you guys.
+I'd like it to win.
+I'd like to see you've got test vehicles, don't you?
+Yes, they are in Atlanta.
+Yeah.
+They have been seen the best optimist released this year.
+Yeah, that's a no.
+I think we can go with the wisdom of the crowd there.
+If you're in the U S uh, and you use my code cal sheet.com slash
+Azad easy eight, uh, that, uh, would get you a $50 bonus.
+If you, uh, use make $25 in predictions within the first week.
+Um, turns out if you're international, it doesn't apply because, uh, a lot
+of governments have laws saying you can't give people money to do
+something like this.
+And that great.
+Okay.
+That's yeah, that's fine.
+It's, ah, I get it.
+I get it.
+I don't have to like it, John.
+So, uh, anything I miss John, anything I missed before the comments.
+No, I think we should probably, yeah, we should probably look at the
+comments and maybe revisit this topic in the future.
+If there are questions about exactly how this works and everything,
+I'd be happy to know.
+Yeah.
+John and I will both be at CES.
+I will do my best to wrangle him.
+See if we can make some collab content while we're there.
+I think that would be a lot more interesting than some of the things
+I would cover by myself.
+Uh, we'll see how it goes.
+Uh, it's a, it's a very small event.
+I expect we'll be bumping into each other constantly.
+It's an intimate event with only 50,000 of your closest friends per day.
+I think it's way more than 50,000.
+I mean, it's probably a half million.
+It's the biggest trade show in the U S it not only fills the Vegas convention
+center, but all of the main hotel ballrooms beyond that.
+It's a real monster.
+So guys, what do we miss?
+What do we misunderstand?
+I'll leave it in the comments below and everyone else stay tuned,
+stay juicy.
+And I cannot wait to hear from you.
+Clever robots.
+When you subscribe, that's right.
+I got it in.
+Just remembers last second.
+So good.
