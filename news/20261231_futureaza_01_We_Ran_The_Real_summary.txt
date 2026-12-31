@@ -1,0 +1,42 @@
+Channel:     futureaza
+Title:       We Ran the Real Cybercab Numbers
+URL:         https://www.youtube.com/watch?v=MlvPSn-LPJA
+Published:   2026-12-31 13:00 UTC
+Summarized:  2026-12-31 14:14:45 UTC
+Model:       claude-sonnet-5-5 [cli]
+Cost:        $0.00000 (24657 in / 4371 out tokens, subscription)
+Relevance:   core — Builds and stress-tests a per-vehicle unit-economics model for Cybercab, both Tesla-operated and third-party fleet-owner, which bears directly on the robotaxi thesis.
+Topic:       tesla
+Categories:  Robotaxi
+────────────────────────────────────────────────────────────
+
+Host Brian and Cern Basher walk through an adjustable Cybercab unit-economics model that Basher plans to publish on his website. They set assumptions for utilization, fares, costs and Tesla's platform take, then show how profit changes. The thesis is that Tesla-operated Cybercabs can be highly profitable, while a fleet owner's return depends heavily on Tesla's revenue share, overhead, and price per mile, utilization and speed.
+
+## Robotaxi
+
+1. **Utilization framework:** Utilization is expressed as the share of the day a vehicle is in service. At 50%, the car is in service 12 hours a day, with roughly 6.3 hours spent on paid miles. At 75%, paid miles are still under 40% of the 24-hour day, empty miles are 26%, loading and unloading 10%, and idle time 25%. Basher argues even 75% is not extreme once all this is counted.
+
+2. **Empty miles and trip assumptions:** Empty miles are set at 67% of paid miles. Basher calls this the "mama bear" figure: Uber, Lyft and Waymo are closer to 50%, but he thinks Waymo's figure would rise to 60–65% with more saturation. Loading and unloading is three minutes each, the average trip is five miles, and surge pricing is excluded. Average speed started at 25 mph and the host argued it was too high, so they used 20 mph.
+
+3. **Fares and vehicle cost:** The model uses a current-style fare of about $3 base plus $1.40 per mile, which gives about $10 for a five-mile trip. Vehicle cost starts at about $30,000 plus a $1,450 destination fee, then is set to $35,000 to cover taxes and registration. Other inputs are a $2,000 residual value, a 500,000-mile battery life, an 8% interest rate, 80% financing over five years, a 48 kWh battery and 270 miles of range.
+
+4. **Operating cost inputs:** Electricity is set at 20 cents per kWh, since charging is not a plain wall outlet and Megapacks may be needed to shave peaks. Parking is $500 a month. Insurance began at 3 cents per mile (about $180 a month), which the host called unreasonably generous, and was raised to 10 cents per mile ($600 a month). Cleaning happens every 10 trips, takes 60 minutes at $20 an hour, and assumes no cleaning robots. Tires cost $2,000 a set with 60,000-mile life, which Basher defends because of gentle acceleration, braking and turning. Maintenance and other operating costs are $600 a year each, EV registration and taxes are $1,365, and Tesla's own opex is 10% with a 25% tax rate. Advertising, entertainment and inference revenue are effectively zeroed out.
+
+5. **Tesla-owned fleet results:** At 50% utilization, running cost is about 63 cents per mile including empty miles, with a payback of about 1.4 years. On a million vehicles, Basher says this would be about $20 billion of net income for Tesla under these assumptions. At 20% utilization, net profit is about $4,000 per vehicle per year (about 10% of revenue). At 75%, it is about $33,000 per vehicle per year at roughly a 23% margin, even with a $28,000 cleaning expense. Both men think the cleaning figure, around $18,000 a year at 50% utilization, is implausibly high and probably absorbs general overhead. Basher says Tesla would be strongly incentivized to cut that cost. He also sets overhead covering remote support and depot at about $19,000 per vehicle per year as a deliberately conservative placeholder.
+
+6. **Sensitivity analysis:** Price per mile matters most: 20% higher adds about $7,600 per vehicle per year. A 20% increase in utilization adds about $5,000, in speed about $4,500, and in base fare about $3,000. Basher's takeaway is that charging more per mile, using the vehicle more and driving faster make more money. He suggests average speeds could rise in the long run if roads become mostly autonomous.
+
+7. **Fleet-owner economics:** With Tesla taking 35% of revenue, the first run left essentially no net profit for the owner. Both agree that a 35% share should cover cleaning, so cleaning is zeroed out. The owner then earns about a 15% margin, around $14,500 a year at 50% utilization, with a roughly two-year payback. Basher says many early estimates left out the platform fee or assumed very low insurance. The host raises a question about the $300-a-month FSD charge, and Basher suggests it could be folded into Tesla's share.
+
+8. **Open issues on Tesla's side:** When placeholder depot and remote-support costs were added at about $18,000 a year each, Tesla's profit on the fleet-owner model turned negative. Basher says this needs refinement, possibly using Uber's economics as guidance, and that scale should drive these costs down. The host notes that Uber has historically taken about half the fare (he cites a roughly $250 ride where he says the driver got half) and asks whether Tesla's assumed take is too low. Basher says he is no Uber expert but that removing the driver is a big cost advantage for Tesla.
+
+Notable quotes and data:
+- Utilization of 50% means 12 hours in service per day, with about 6.3 hours of paid driving.
+- Empty miles: 67% of paid miles. Basher says Uber, Lyft and Waymo are nearer 50%.
+- At 75% utilization, paid miles are under 40% of the day, empty miles 26%, loading and unloading 10%, idle 25%.
+- Vehicle price assumption: $35,000 including taxes and registration, with a $1,450 destination fee on a self-delivering car.
+- Tesla-owned case: 63 cents per mile running cost, 1.4-year payback, and about $20B net income on one million vehicles.
+- Net profit per vehicle per year: about $4,000 at 20% utilization and about $33,000 at 75%.
+- Sensitivity (+20%): price per mile +$7,600, utilization +$5,000, speed +$4,500, base fare +$3,000 per vehicle per year.
+- Fleet-owner case with Tesla taking 35% and cleaning included: about $14,500 a year at 50% utilization, with a two-year payback.
+- Basher on the model's purpose: "It's easy... to pick apart this model", and the host says the beauty is that users can put in their own numbers.

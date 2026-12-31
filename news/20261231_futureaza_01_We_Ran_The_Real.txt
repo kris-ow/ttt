@@ -1,0 +1,749 @@
+Channel:     futureaza
+Title:       We Ran the Real Cybercab Numbers
+URL:         https://www.youtube.com/watch?v=MlvPSn-LPJA
+Published:   2026-12-31 13:00 UTC
+Fetched:     2026-12-31 14:14 UTC
+
+────────────────────────────────────────────────────────────
+
+CyberCab is going to be free and it's going to make you a million dollars.
+I feel like one of those might not be accurate.
+Some people have very pessimistic outlooks on how much money will make.
+It'll make none at all.
+You're going to lose your shirt.
+Well, I've got a bunch of shirts.
+I'm not worried about that.
+Some of the other end of the spectrum.
+We get some that are very very rosy, but what if you could configure
+it yourself and make your own assumptions?
+That's what we're trying to do here.
+I brought on one of the more optimistic people.
+Cern Basher is joining us.
+We're going to go through a model that he handily put together
+so you can make your own assumptions and figure it out from there.
+Let's see what the real numbers might look like for CyberCab as a fleet owner.
+I'm Brian.
+Welcome to Futuraza.
+Cern, so good to have you back.
+I always enjoy having you on.
+We get to the meat of things and that's what's important.
+So thank you for being here.
+It's my pleasure to be here and I see that I'm still in my Cernbert
+character, so I apologize for that, but I guess having that power
+has kind of gone to my head.
+Yes.
+When Herbert is away, the Cernbert will play is how that works.
+Herbert enjoying some much deserved, much needed time off to recharge
+his batteries.
+Oops.
+Did I disclose he's a robot?
+Ah, it happens.
+So Cern, you put together.
+Well, we've talked two years ago.
+We talked a year ago.
+I don't know when the last time we talked was, but I think it
+was in 25.
+We looked at your model and the real problem with it was it's
+in a little box on your computer.
+So you've taken that box and you've made it more available
+and now it looks a little something like this.
+So let's see what we're seeing here.
+We've got some assumptions we can put in.
+We do.
+We do and then we can look at a bunch of different pretty
+charts to see.
+So let's go through a few things.
+Well, let's start with utilization.
+Is 14.4 hours a day realistic?
+That seems like it definitely captures both peaks.
+Is that realistic?
+Yeah.
+So let's look at that.
+Actually, let's look at a chart here.
+So if you look at the hours and use each day, so I express
+utilization as percentages.
+So for example, the easiest one to look at is 50%.
+That means the vehicle is in the robotaxi fleet for 12 hours
+of the day.
+Now you could look at that in one of two ways.
+You could say the other 12 hours of the day.
+It's not in the fleet.
+It's parked in Tesla's garage or your garage if it's your
+vehicle or you could say that the vehicle is sitting on
+the side of the road for 12 hours a day.
+It's in service.
+It's just not getting any passengers.
+Right.
+So depending on how you wanted to interpret that but down
+here, I try to make it even more explicit.
+Let's say for utilization of 50%.
+Okay, so it's in service for 12 hours and this 12 hours
+here where it's not doing anything.
+What percentage of that time then is spent driving and
+earning money paid miles in that case about 6.3 hours?
+What percentage of it is empty miles?
+You have to assume that there's some percentage of miles
+deadhead miles.
+Yes.
+And then the other part is the loading and unloading time.
+And so I've got all that expressed here.
+So what assumption do you think is reasonable for empty
+miles as a percentage of the paid miles?
+I've got 67%.
+I think that's reasonable.
+We know that with Uber and Lyft, it's closer to 50%.
+We know that with Waymo, it's closer to 50%.
+But Uber and Lyft, you have to factor in coming from
+my house and going to my house may not be convenient.
+And with the Uber and Lyft network, there's a lot of
+perverse incentives behind the scenes trying to gamify
+the drivers for not maximum utilization, but maximum
+profit for the company and that results in poor utilization.
+On Waymo side, I think their problem is a lack of
+saturation.
+If the market were more saturated, if there were more
+Waymo's out there, I think 50% that they're seeing today
+would climb to 60-65%.
+So I think if it's not, I wouldn't say it's too low.
+I wouldn't say it's too high.
+I'd say it's mama bear.
+Okay.
+And just to show you that if we increase utilization,
+let's say up to, you know, 75%, it means that paid
+miles are still less than 40% of the total time
+of the vehicle in the 24 hour day.
+Empty miles is 26%.
+Unloading and loading is 10%.
+And the rest of the time idle time is 25% just sitting
+there doing nothing.
+So even a 75% utilization, which sounds super high,
+in reality, it's not that crazy when you consider the
+amount of paid miles.
+So I feel that I do think you're loading and unloading
+miles are very generous.
+I think most will be below that, but every now and
+then you're going to get that one passenger who
+for whatever reason takes 10 minutes to get out of the
+car or get into the car, especially if it comes to
+anything with luggage or a store where you've got more
+than just what's on your person.
+But even without that, I've seen people get to their
+Uber, open the door and then have a conversation
+with their friend before leaving.
+How do you get in the car?
+I believe Tesla gives you seven minutes when you get
+the car to get in.
+I'm not sure how much time they give you to get out
+before they start to agitate or charge you for it.
+I think in this model, I think I've got three minutes
+for unloading and loading each.
+So that's where that junk comes in after a day.
+In terms of trips per day, obviously it's driven by
+a number of factors, but the average speed is a big
+one in this model.
+I'm using 25 miles an hour and you can see if you
+took it up to 35 how that increases the number of
+trips and if you're able to go 45, maybe a rural
+situation, you might get more trips.
+Does the 25 include time stopped at lights?
+This would be the average speed.
+Yes.
+Okay, so I think the 25 is too high.
+It might be so we can drive this down as low as
+low as actually zero, but we can go down as low
+as five miles an hour.
+I think five is unreasonably low.
+Let's do 20.
+Okay, so 20 miles an hour.
+Say the speed limits 30 and you're in motion most
+you know, most of the time.
+Yeah, and then what makes up the fare?
+We've got base fare and we've got fare based on mileage.
+The model also has something where you could charge
+for idle time if Tesla so chose.
+What we'll do in a second here is deselect that
+so that they're not charging for idle time.
+But you can see here for a day 50% utilization,
+you're looking at almost $300 a day of revenue.
+Well, we need to take out the idle time in here.
+On how many paid miles is that?
+The number of paid miles here is 214.
+So that's total miles.
+So 121.
+Yeah, I think I'm sorry.
+I'm just trying to find the best place to show
+that it's here somewhere.
+There's so much actually to the site.
+I don't know exactly where to go quickly to get that
+but the total miles at 50% utilization is 214.
+I believe that's the total miles in a day.
+So two-thirds of that would be yeah, 141.
+Let's just go to the input page really quick.
+So we've got a whole bunch of different things
+that we can dial up dial down.
+We've got the utilization we just talked about.
+We've got charging riders for idle time.
+Let's not do that.
+So we're going to deselect that.
+We can put in base fare.
+We can do a dollar base fare, a dollar per mile
+or where it's currently around $3 base fare
+and $1.40 a mile or we can put it on our own figures.
+And then we've got assumptions then for costs
+as well as some other things.
+So average trip.
+What's a good average trip distance?
+Five miles or well with a geo fence.
+I think five is fine.
+You'll have a lot of ones and a lot of eight, but yeah,
+I think five is fine.
+Okay.
+And I've got 20 miles per hour average speed.
+I've got 67% empty miles as a percent of paid trip distance.
+So in other words, if you're traveling a hundred miles total
+trip distance, 67 additional miles of that are empty.
+Okay.
+Or you could go one for one.
+You could put this at a hundred and say for every mile
+you drive, you get a mile that's not paid.
+Okay.
+Are you happy with the 67%?
+Yep, absolutely.
+Okay.
+Loading and unloading time, minutes per trip, three.
+Again, we can dial it up or down.
+I do have a surge pricing factor in here.
+The default is one where there's no surge pricing kick
+in that.
+So we'll set it there.
+And then reasonable for the sake of the for the sake
+of simplicity, there will be surge pricing, but it's
+also less predictable.
+Let's leave it out.
+Okay.
+Vehicle price.
+If we're looking at, you know, a Tesla vehicle that they
+make themselves, it'll be less than 30,000.
+If we're looking at something, somebody can buy might be
+around 30.
+Okay.
+Destination fee.
+Right.
+Well, I think it's 30 including that isn't, or is it
+31 with a destination fee?
+No, there's a destination fee on a car that delivers itself.
+Yeah, I think it's 1450.
+Okay.
+So 31 140, I think is what we need to put in there.
+Okay, we can do that.
+Now the vehicle price, do we include the taxes and registration
+on that because it's not going to be 31 for out the door.
+Yep.
+If you want, then what do you want to put their 30 33 34?
+Let's put 35 to be safe.
+Okay.
+Residual Valley.
+What would you like to assume the vehicle's worth at the
+end of its life at the end?
+I think two is great because we're going to drive it to
+death and that's probably the value of the battery.
+Okay.
+And I've got a 600,000 mile battery.
+How long do you think you'd like to assume there?
+Why don't we do 500 just to be safe?
+Okay.
+And then interest rate if you're borrowing money to buy
+the car, what interest rate would you like to assume?
+No idea.
+No idea.
+I think someone with exceptional credit can get 6% right
+now, but I do not know.
+Okay, let's put it at eight.
+Just respond to eight.
+Sure.
+Okay.
+And the share of the price borrowed might be might be 80%.
+Yeah, it's right.
+We're trying to make numbers that work even if they're just
+demonstrative.
+Yes, but five years.
+Sure.
+Battery size 48.
+I think that's what we're going with.
+Range per charge 270.
+And the electricity cost.
+What would you like to assume for that?
+Well, we've got a couple of tricks there.
+Because it's not going to be $0.10 at the end of the day.
+$0.10 is the base rate before you get to any of the add-ons,
+any of the surges, any of the peaks that can drive it up.
+And we've got all the charging equipment, which is bespoke,
+which is not something you can just plug into your wall.
+So I would say 20 would be a good minimum just because
+of the way public chargers work and especially if you're
+going to have to put megapacks at those sites to, you know,
+shave the peaks.
+It's going to be real tricky in terms of keeping those
+costs down.
+Parking.
+How much would you like to assume for parking?
+Obviously, this is going to be a huge variable because if
+it's in a city like New York, it's going to be very expensive.
+Sure.
+If it's in other cities, other smaller cities, parking
+might be very, very low.
+So what would you like to assume in this scenario?
+Well, I wanted to ask you a question about that.
+Let's say it's in Seattle or Portland or, you know, a
+medium-sized city.
+Do they need to pay for parking?
+Can they just go out and hang out on a street and have a
+very small depot?
+If you look at the number of cars at an enterprise lot
+assigned to an enterprise lot compared to the number of
+parking spaces, you'll see they don't have enough
+parking.
+Of course not.
+The cars are always out.
+That's the objective.
+So I wonder, so I think 500.
+I'd say let's leave it at 500.
+It is too high for parking, but you've got your depot
+costs and whatnot.
+So let's just leave it at that just because.
+Okay, and insurance per mile driven.
+This is expressed on a per mile basis.
+How many miles did we say it's driving in a month?
+4,500?
+Well, it depends on the.
+Yeah, the.
+If you go back to here.
+We've got, you know, 214 a day.
+So 6,000 miles a month.
+Yeah.
+I so and three cents on that would be 180 dollars
+something like that.
+Yeah.
+I have never seen commercial insurance that cheap.
+I don't know what commercial insurance is, but I think
+three cents a mile is.
+Extreme is unreasonably generous.
+Yeah, and this isn't the default option.
+I think I was playing around with something
+and this got set at a lower number.
+But if you want, we can put in the 10 cents a mile.
+So $600 a month.
+Yeah, I maybe yeah, maybe I don't I just don't know.
+Commercial insurance is expensive.
+Trips per cleaning boy, how many trips does the vehicle
+take before you have to clean it?
+It really depends doesn't it?
+Yeah, I do not I I would guess that an Uber driver can
+do a whole shift without a serious cleaning usually and
+that's 10.
+So I think that's fair.
+Okay, and then the time per clean up got 15 minutes.
+How you think it might be longer?
+Well, I think you have to go there.
+You have to line up.
+You have to get through the queue and then yeah, and
+I'm assuming that's kind of part of the deadhead miles
+that's kind of factored in.
+This is kind of at the cleaning site.
+How long it takes?
+Oh, I'd say I'd say 60 to be safe.
+Okay, and then cleaning labor.
+I've got 20 an hour.
+This is assuming no robots.
+Eventually, there'll be a cleaning robot.
+It'll probably make sure this down sure set of four
+tires $2,000 for a set fair tire life 60,000 miles.
+I think these are designed for 60 to 80.
+So a lot of people will argue with you and they are wrong
+and I'll tell you the reasons why is this is these tires
+are made for this car.
+These cars are made for this application.
+These tires will wear evenly and slowly because the acceleration
+is very gentle.
+The braking is very gentle.
+The turning is very gentle and the diameter at the outside
+diameter means there's physically more rubber on the
+road meaning longer life 60,000 is reasonable.
+Okay, and then I've got some other sort of plug ones of
+other maintenance costs of 600 a year and other operating
+costs of 600 a year.
+It's kind of a catch-all for other things that we didn't
+consider.
+Does those sound reasonable to you?
+Well for other maintenance, sure, but other operating costs.
+I don't know what's in that bucket.
+Yeah, this is kind of the things that wouldn't you wouldn't
+include like it wouldn't be the depot stuff or the remote
+support to just be other expenses of whatever it might be.
+And of course, EV registration and taxes is going to vary
+too depending on the market you're in, but I've got 1365
+there for you.
+It's going to vary substantially and we don't know
+what it'll be.
+So I think that's fine.
+I've discovered if I move that a certain way it changes.
+Yeah.
+Okay.
+Okay.
+So you're happy with that?
+635 and all right.
+And then if we flip over here in terms of other revenue,
+I've got the means the mechanism to charge for advertising
+curated experiences entertainment.
+I've basically zeroed those out of put them at one cent
+per trip.
+So basically they're immaterial, but if we wanted to
+map that out we could sure and also using that as inference
+compute and I've got that at a very very low number.
+So that it's not meaningful either a bit.
+That's also there if we're running grok to mess or something
+from the vehicles, we could include that and then for Tesla
+I've got operating expenses in addition to all this of 10%
+on top and then taxes of 25.
+Okay.
+Okay.
+All right.
+Those are the assumptions.
+Let's go now to look at if we had a Tesla owned CyberCAD.
+Oh, but I've got I've got some questions on those fees.
+I've got some thoughts on it.
+Did we include the 300 a month for FSD?
+In this case, we're looking at at Tesla running the fleet
+itself, but then we can put in a spot and I'll show you
+where that is in a second.
+I think it's in the fleet on our screen where we can put
+in an FSD.
+We may have to put that in other for now.
+I'm not sure that may have gotten I don't see it here.
+It may have gotten taken out.
+You could also argue that it becomes part of the Tesla
+share percentage.
+So if we don't have an FSD line, you could we could increase
+the Tesla share to reflect that amount.
+Right.
+So in the fleet owner number, I've got Tesla taking 35%
+of the revenue.
+So you could say well, this also includes the FSD charge.
+Okay.
+Okay.
+So that's another way to kind of build it in.
+The cost of the cleaning depot.
+I didn't see that.
+Well, that's kind of the operating expenses in here.
+I'll show you for Tesla owned vehicles what this looks like
+and maybe we need to add the bigger number for other overhead.
+I was I was playing around with this this morning and I
+was I was taking out the cost of the depot and remote
+support for the fleet owner and it looks like it may have
+also gotten taken out in the Tesla side.
+So if you want, let's plug in a bigger number here for
+operating expenses.
+What's the reasonable number 20%?
+What is this?
+What is this including?
+Because if it's well in the depot, we don't know because
+the depots cost millions of dollars and they're amortized
+across hundreds thousands of vehicles.
+Yeah, and this is we're looking at this is a unit economic
+model.
+So we're looking at per vehicle.
+So clearly the larger number of vehicles is going to drive
+a lot of these costs down.
+You get an economy of scale.
+So if we if we say that the overhead includes the remote
+support and depot, that's you know, $19,000 per vehicle per
+year in this particular model with a set of assumptions
+that we have.
+So that that doesn't sound unreasonable to me.
+I think over time, it'll be less than that.
+But if we want to try to load this model up and be
+conservative, that's one way to do it.
+So one of my concerns that I've seen with a number of
+models is that they believe that Tesla will have the
+ability to operate for a fraction of what Uber operates
+for Uber for years was taking half the fare literally half
+that well, we take 10%.
+Yeah, no, you don't you're taking half of the fare.
+I did a drive from Drake was going to drive me from
+Ocala back to Tampa to fly out now to Orlando to fly
+out and he couldn't he got sick.
+He is I just taken Uber here some money and I think it
+was $250 and the driver literally got half of that
+which is obscene yet Uber was barely making any money.
+And at the end, this is a few years ago Uber only turned
+profitable recently while stealing half of much much
+bigger fares than what we expect to see out of the
+cybercap. So my question is is Uber just that woefully
+inefficient or are there elements of the platform fee
+that we're not taking into account?
+It's a good question.
+I don't know that I'm necessarily an expert on the
+ins and outs of Uber's model.
+Certainly eliminating the driver obviously gives Tesla
+a big leg up, right?
+That's a big part of the cost that disappears.
+So Tesla should be able to operate, you know, very
+efficiently and certainly as we know anything about
+Tesla, they'll drive down these costs.
+Like for example, here the cleaning costs.
+This seems insane to me that you'd spend $18,000 per
+year per car to clean it.
+If that's the case, you're giving Tesla a massive
+incentive to figure out ways of driving that cost
+down.
+Right, right, right.
+Otherwise, there would be third-party competitors.
+That'll get you for 20 bucks a day instead of 50.
+Yeah.
+Yeah.
+So I think our assumption there was probably way too
+conservative and maybe it makes up for some extra
+costs in other areas that we aren't fully considered.
+It's easy, you know, to pick apart this model and
+say, oh, certain you're crazy.
+The overhead is going to be 30% instead of 20.
+Well, well, and that's the beauty of your model is
+people can say that and then go put in their
+numbers because I guarantee you every one of these
+numbers is too high and too low.
+It just depends who you ask.
+It depends on the time of day.
+Depends on the market.
+It depends on the point in time.
+It depends on how many vehicles has in the fleet.
+It's on their state.
+Yeah.
+Yeah.
+Well, I'm going to tell you right now in Seattle,
+Tesla can charge anything they want and they're
+going to be cheaper than Uber.
+Yeah, because it's crazy.
+Now, if you look at this here on the screen,
+so the fare for a five-mile trip is about $10.
+The running cost per mile 63 cents with the empty
+miles included, right?
+That's higher than what Elon thinks that they can
+get to the payback time on the vehicles 1.4 years
+and on a million vehicles.
+That's about $20 billion in net income for Tesla
+given our set of assumptions.
+Okay, and the market value if you think yeah about
+surge pricing surge pricing will drive fat number mean
+it might double it.
+Yeah.
+And now what I did here is given an easy way to
+change the utilization assumptions.
+Let's say instead of 50 we go down to 40.
+You can see what that does to profit.
+So if we go all the way down to let's say 20%
+utilization, you get a net profit of about $4,000
+per vehicle per year.
+It's about 10% of the revenue.
+If you can drive utilization up to let's say 75%
+now you're looking at net profit of about $33,000
+per vehicle per year and the margin on that's about
+23% again with our huge cleaning expense now of $28,000.
+Okay, now cleaning obviously is driven by utilization,
+right?
+The more rides you give the more the use the
+vehicle has the cleaning costs will go up, but
+that seems like an insane number to me.
+It does.
+It does.
+I, I think that might be just absorbing some
+general overhead into that number.
+Yeah.
+I mean the overhead box bar, I can still see, but
+yeah, and there are little conservative.
+Yeah, there are little things that you said just
+go into overhead accounting.
+Yeah.
+If your state has a vehicle certification, great.
+Yes, send it off for that.
+Gosh, you might have to send a person in the car.
+Oh, I just realized that's just this just to do
+the paperwork when you get there.
+Right.
+Hopefully, hopefully not.
+Yeah, that's how we're that's how we're set up.
+I don't know what to tell you.
+Yeah.
+Now this is kind of interesting thing here that
+we can do is we can see what assumptions matter
+the most.
+What is this model sensitive to?
+And as you can imagine, price per mile is a huge
+sensitivity factor.
+So if it was 20% higher, it would result in an extra
+$7,600 per vehicle per year in profit.
+If utilization was 20% higher, right, that results
+in $5,000 extra in profit.
+If the speed was faster, that would result in
+four and a half thousand dollars, 20% faster, four
+and a half thousand dollars extra.
+If the base fair was 20% higher, that's a $3,000
+benefit.
+So it's kind of a quick way to kind of see what
+really matters.
+It's really the obvious, right?
+If you charge more per mile, if you use the
+vehicles more and if you go faster, you make
+more money.
+It's that simple.
+So what I hear you saying is Elon, switch them
+all to Mad Max.
+Got it, Chris.
+Right.
+And eventually have a close following distance
+and eventually, hopefully you don't need stop signs
+and traffic lights if all the vehicles are
+autonomous.
+So the average speed in the long run could be
+quite a bit higher.
+But for the foreseeable future, that's not
+going to happen.
+Yeah, we have too many meat bags on the road
+and meat bags aren't going away anytime soon.
+What I could see, especially in a country like
+China, is designated autonomy only cities.
+Look, if you want to drive, go somewhere else.
+I don't know what to tell you.
+This is, this is not your zone.
+But yeah, that will be, that will take some
+time.
+Yeah.
+And then we can flip over to the fleet owner
+side of this.
+This is where the vehicle still makes that
+same revenue, but now you're giving 35% of
+it to Tesla.
+And what we wanted to do is sit at tech and
+make sure that that's, that's reasonable.
+But you can see in this particular scenario,
+it results in essentially no net profit
+to the vehicle owner.
+Okay.
+And I've got overhead here of 13%.
+We've got cleaning, which is 20% of the
+revenue.
+Again, it seems kind of crazy.
+Okay.
+And you know what?
+I think if Tesla's share is 35, it should
+include the cleaning.
+So that 20% becomes your margin.
+Okay.
+So they're running the whole thing and taking 35.
+All right.
+So in that case, let's go back to cleaning.
+And we can just kind of zero this out.
+Yeah.
+I guess that maybe the labor is zero.
+That'll, that'll do it.
+I think maybe it's put one minute here just
+to make sure.
+So I think we'll see the cleaning drop away.
+Yeah.
+There you go.
+There you go.
+And then that profit is about 15%,
+$14,500 per year at 50% utilization.
+Two-year payback.
+I think that's reasonable.
+Yeah.
+And for, and this leaves enough because the, a lot
+of the early estimates I was seeing forgot the platform
+fee or, or, or said, oh, well insurance will be probably,
+you know, 30, 40, 50 bucks a month.
+I'm like, what?
+It won't, it won't.
+That's.
+And this is where it looks like I've got some work
+to do because I've got depot stuff and remote support
+here for Tesla to see what their profit is.
+And right now this is zeroed out.
+I think we have to put this back on this input screen here,
+which right now they're at zero.
+How much do you think it would just as a, you know,
+a rough number for this analysis, the cost per vehicle
+per day for the depot?
+I've never measured things on the, on per vehicle
+per day basis.
+So I don't know.
+Yeah.
+I don't know.
+And then we just put something in and we'll just
+kind of see an remote support that says 50 bucks
+per vehicle as well.
+See what that does to it, right?
+You get pretty big numbers, right?
+$18,000 a year, $18,000 a year for both of those
+and that drives Tesla's profit down to a negative
+number.
+So clearly if they're getting paid $32,000 on your
+vehicle, right, and with these levels of cost,
+it's not going to work.
+So there's some refining I think in thinking to do
+there in terms of what that's likely to be and
+maybe we can lean on, on Uber's economics for some
+initial guidance there.
+Yes.
+So this is where scale matters.
+Yes.
+In the intro what I'd said half jokingly was that
+I have seen people who with a straight face say
+the consumers fair will be 10 pennies a mile
+and you're going to make five grand a month and
+I and I say I don't I don't know what planet
+you're talking from.
+I don't know if pennies mean something different
+there, but how can people find this?
+It's not publicly available yet.
+I still have some work to do to sort of test this
+and make sure that it's working properly.
+Sure.
+Sure.
+But I do intend to put it on my website,
+serenbasher.com at some point in the near
+future and about that when I do it.
+Great.
+And so what people should do is follow you on
+X and I'll put the link in the description for
+that and I'll put the link in the description
+for serenbasher.com.
+Although guys, I mean, I just said it.
+So there are I appreciate you taking the time
+because this is kind of a big one.
+This is kind of deep and I'm glad we got through
+some of the bigger questions.
+I don't know how much inference should be expected
+in the future.
+I don't think that should be part of your business
+case or my business case.
+Just consider it something that could be a nice
+bonus down the road.
+And at the same time, it's like, well, you guys
+didn't even talk about premium connectivity.
+Okay, so another 30 cents a day.
+My apologies for not wrapping that in.
+It's in there forever entertainment, but right now
+it's basically zeroed out in the model.
+You can see it's really just trip revenue
+that's driving it.
+Yeah, you get we will when this is available.
+We will get it to you.
+You can play with it yourself and have all
+that fun.
+So guys, what do we miss?
+What do we misunderstand?
+Leave it in them comments below.
+Wherever else like subscribe do what you do.
+Stay tuned.
+Stay juicy and I kind of wait to hear from you
+clever robots when you got your own slice of gold.
+Thanks Brian.
